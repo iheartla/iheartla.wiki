@@ -20,7 +20,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
                         Type of output languages
-  --GUI                 Editor for {}
+  --GUI                 Editor for I heart LA
 ```
 
 The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically.
