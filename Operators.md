@@ -1,0 +1,109 @@
+In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators here.
+
+# Power
+We use two special rules to differentiate transpose and inverse matrix from the normal power.
+```
+power_operator = factor {hspace} '^T'
+    | factor {hspace} '^(-1)'
+    | factor {hspace} '^' {hspace} factor
+    ;
+```
+For the first rule, if ```T``` hasn't been defined, then it means transpose operator, otherwise it's regarded as the normal power.
+
+For the second rule, ```factor``` is supposed to be a matrix.
+
+For the general rule, the power ```factor``` must be scalar type.
+
+# Norm
+Our grammar for norm support additional subscript and superscript.
+```
+norm_operator = ('||' {hspace} expression {hspace} '||'
+    | '‖' {hspace} expression {hspace} '‖'
+    | '|' {hspace} expression {hspace} '|')
+    [
+    ( '_' (integer|'F'|'*'|'∞'|identifier_alone) '^' factor)
+    | ( '_' (integer|'F'|'*'|'∞'|identifier) )
+    | ( '_(' (integer|'F'|'*'|'∞'|identifier) ')' ['^' factor])
+    | ( '^' factor ['_' (integer|identifier|'*'|'∞')] )
+    ]
+    ;
+```
+
+If ```expression``` is a scalar, then norm will be the absolute value.
+
+If ```expression``` is a vector, the subscript and superscript can appear together. If ```v``` is ```n``` vector and ```M``` is a ```n×n``` matrix, then the expression ```||v||_M``` is translated as ```sort(vᵀ * M * v)```.
+
+If ```expression``` is a matrix, the subscript can only be ```F``` or ```∞```, representing the ```frobenius norm``` and the ```nuclear norm```.
+
+# Products
+We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```. 
+```
+inner_product_operator = (('<' {hspace} expression {hspace} ',' {hspace} expression {hspace} '>')
+    | ('⟨' {hspace} expression {hspace} ',' {hspace} expression {hspace} '⟩'))
+    {'_' identifier}
+    ;
+frobenius_product_operator = factor {hspace} ':' {hspace} factor;
+hadamard_product_operator = factor {hspace} '○' {hspace} factor;
+cross_product_operator = factor {hspace} '×' {hspace} factor;
+kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
+dot_product_operator = factor {hspace} '⋅' {hspace} factor;
+```
+Most of these products have similar grammar while inner product supports additional subscript. For expression like ```c = <a, b>_M```, if ```a``` and ```b``` are ```n``` vectors and ```M``` is ```n×n``` matrix then ```c``` is a scalar ```c = bᵀ * M * a```
+
+For ```inner product```, ```cross product``` and ```dot product```, the two ```factors``` must be vectors with same dimension. For ```cross product```, the dimension must be ```3```.
+
+For ```frobenius product```, ```hadamard product``` and ```kronecker product```, they can be either vectors or matrices with same dimensions.
+
+# Transpose Operator
+```
+trans_operator = factor 'ᵀ';
+```
+We support two methods to define transpose operator. Either normal ```^T``` in ```power``` operator or a unicode ```ᵀ```
+
+
+# Solver Operator
+This operator allows users to solve an linear equation.
+```
+solver_operator = identifier {hspace} '\' {hspace} identifier;
+```
+The following example will calculate ```x``` that satisfies ```Ax = B```.
+```
+x = B \ A 
+where
+A: ℝ ^ (2 × 2): a matrix
+B: ℝ ^ (2 × 2): a matrix 
+```
+
+# Integral Operator
+Integral operator can only output code for Numpy and Latex. We support two ways to specify the upper bound and lower bound for integration.
+```
+integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} ('d'|'∂') identifier_alone;
+
+domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
+```
+In the following example, ```b``` and ```c``` are the same. The variable is ```i``` and the integrand is ```i*a```. The limits of the integral are ```1``` and ```2```.
+```
+b = int_[1, 2] ia ∂i
+c = int_1^2 ia ∂i
+where 
+a: scalar
+```
+
+# Optimization Operator
+Optimization operator can only output code for Numpy and Latex. 
+```
+optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' 
+{hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} 
+SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
+```
+In this example, ```i``` is the variable with real type, the object function is ```3i+a```, the optimization contains two constraints, ```i>4``` and ```i<9```, ```b``` is set as the minimized value.
+```
+b = min_(i ∈ ℝ) 3i+a
+s.t.
+i > 4
+i < 9 
+
+where 
+
+a: scalar 
+```
