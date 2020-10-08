@@ -1,4 +1,4 @@
-Welcome to the I heart LA wiki!
+Welcome to the ```I heart LA``` wiki!
 
 If you encounter any bugs, please create an issue!
 
