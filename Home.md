@@ -27,7 +27,7 @@ The GUI will show up as long as ```--GUI``` option exists. In this case, if ther
 
 ## The GUI
 
-In order to make our tool easy for developers to use, we also provide a user friendly GUI. We provide several menus: ”File” enables developers to open and save the source code and the output language code. ”Edit” supports common operations like copy, paste, cut, redo and undo. ”Run” sup- ports compiling. ”Languages” is used to switch between output languages like C++ and Python.
+In order to make our tool easy for developers to use, we also provide a user friendly GUI. We provide several menus: ```File``` enables developers to open and save the source code and the output language code. ```Edit``` supports common operations like copy, paste, cut, redo and undo. ```Run``` supports compiling. ```Languages``` is used to switch between output languages like C++ and Python.
 
 <img src="assets/GUI.png" width=850px>
 
