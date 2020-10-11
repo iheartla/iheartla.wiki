@@ -12,7 +12,7 @@ b_i: ℝ
 or this:
 
 ```
-A = { 1 if (i,j) ∈ E
+A_ij = { 1 if (i,j) ∈ E
       0 otherwise
 where
 A: ℝ^(n,n)
