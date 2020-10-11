@@ -1,3 +1,5 @@
+# I❤️LA: Compilable Markdown for Math
+
 Welcome to the I❤️LA wiki! I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) from snippets like this:
 
 ```
@@ -7,12 +9,23 @@ a_i: ℝ
 b_i: ℝ
 ```
 
+or this:
+
+```
+A = { 1 if (i,j) ∈ E
+      0 otherwise
+where
+A: ℝ^(n,n)
+E: { ℤ × ℤ }
+n: ℤ
+```
+
 If you encounter any bugs, please create an issue!
 
-# How to use I❤️LA
+## How to use I❤️LA
 We provide two ways to use I❤️LA: the command line and the GUI.
 
-## The command line
+### The command line
 The -h and –help parameters provide full usage information:
 ```
 $ python3 linear_algebra.py -h
@@ -32,7 +45,7 @@ optional arguments:
 
 The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically.
 
-## The GUI
+### The GUI
 
 In order to make our tool easy for developers to use, we also provide a user friendly GUI. We provide several menus: ```File``` enables developers to open and save the source code and the output language code. ```Edit``` supports common operations like copy, paste, cut, redo and undo. ```Run``` supports compiling. ```Languages``` is used to switch between output languages like C++ and Python.
 
