@@ -13,11 +13,29 @@ or this:
 
 ```
 A_ij = { 1 if (i,j) ∈ E
-      0 otherwise
+         0 otherwise
 where
 A: ℝ^(n,n)
 E: { ℤ × ℤ }
 n: ℤ
+```
+
+or this:
+
+```
+T = [ t^3 t^2 t 1 ]
+P = [ P1
+      P2
+      P3
+      P4 ]
+M = [ -1  3 -3  1
+       3 -6  3  0
+      -3  3  0  0
+       1  0  0  0 ]
+T M P
+where
+t: ℝ
+P: ℝ^(4,d)
 ```
 
 If you encounter any bugs, please create an issue!
