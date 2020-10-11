@@ -1,9 +1,16 @@
-Welcome to the ```I heart LA``` wiki!
+Welcome to the I❤️LA wiki! I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) from snippets like this:
+
+```
+∑_i a_i b_i
+where
+a: ℝ^n
+b: ℝ^n
+```
 
 If you encounter any bugs, please create an issue!
 
-# How to use our tool
-We provide two ways to use our tool: the command line and the GUI.
+# How to use I❤️LA
+We provide two ways to use I❤️LA: the command line and the GUI.
 
 ## The command line
 The -h and –help parameters provide full usage information:
