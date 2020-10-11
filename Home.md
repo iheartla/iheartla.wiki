@@ -3,8 +3,8 @@ Welcome to the I❤️LA wiki! I❤️LA is a compilable markdown for math. It c
 ```
 ∑_i a_i b_i
 where
-a: ℝ^n
-b: ℝ^n
+a_i: ℝ
+b_i: ℝ
 ```
 
 If you encounter any bugs, please create an issue!
