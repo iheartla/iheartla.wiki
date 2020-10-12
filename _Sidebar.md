@@ -1,7 +1,7 @@
-<img src="assets/la.png" width=200px>
+[![I❤️LA](assets/la.png)](Home)
 
-[Home](Home)
-[Installation](Installation)
+- [Home](Home)
+- [Installation](Installation)
 
 ## Grammar
 
