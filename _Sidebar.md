@@ -1,6 +1,7 @@
 <img src="assets/la.png" width=200px>
 
 [Home](Home)
+[Installation](Installation)
 
 ## Grammar
 
