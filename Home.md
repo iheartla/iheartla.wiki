@@ -55,7 +55,7 @@ optional arguments:
   --GUI                 Editor for I heart LA
 ```
 
-The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen``` and ```-o latex```. You can output more than one languages using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
+The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen``` and ```-o latex```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
 
 ### The GUI
 
