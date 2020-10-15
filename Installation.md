@@ -16,7 +16,7 @@ If you are developing I❤️LA, the test suite needs a working C++ compiler and
 
 ## Output Dependencies
 
-To use the code output to the various backends, you will need:
+To use the code output for the various backends, you will need:
 
 * LaTeX: A working tex distribution with `xelatex` and `pdfcrop`
 * Python: NumPy and SciPy
