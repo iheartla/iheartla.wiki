@@ -34,8 +34,11 @@ P: ℝ^(4 × d)
 
 If you encounter any bugs, please create an issue!
 
+## How to get I❤️LA
+Download a [release](https://github.com/pressureless/linear_algebra/releases) or following the [installation instructions](Installation).
+
 ## How to use I❤️LA
-We provide two ways to use I❤️LA: the command line and the GUI.
+There are two ways to use I❤️LA: the command line and the GUI.
 
 ### The command line
 The -h and –help parameters provide full usage information:
