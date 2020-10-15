@@ -44,18 +44,19 @@ There are two ways to use I❤️LA: the command line and the GUI.
 The -h and –help parameters provide full usage information:
 ```
 $ python3 linear_algebra.py -h
-usage: linear_algebra.py [-h] [-o OUTPUT] [--GUI] [input [input ...]]
+usage: linear_algebra.py [-h] [-o {numpy,eigen,latex}] [--GUI]
+                         [input [input ...]]
 
-I heart LA
+I Heart LA
 
 positional arguments:
-  input
+  input                 The I Heart LA files to compile.
 
 optional arguments:
   -h, --help            show this help message and exit
-  -o OUTPUT, --output OUTPUT
-                        Type of output languages
-  --GUI                 Editor for I heart LA
+  -o {numpy,eigen,latex}, --output {numpy,eigen,latex}
+                        The output language
+  --GUI                 Launch the GUI editor
 ```
 
 The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen``` and ```-o latex```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
