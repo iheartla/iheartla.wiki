@@ -26,4 +26,4 @@ To use the code output for the various backends, you will need:
 
 ## Unicode Fonts
 
-`DejaVu Sans Mono` is a font with good Unicode support. You can download it [here](https://dejavu-fonts.github.io/Download.html). The I❤️LA GUI will use it if installed.
+`DejaVu Sans Mono` is a font with good Unicode support. Windows users should install it. You can download it [here](https://dejavu-fonts.github.io/Download.html). The I❤️LA GUI will use it if installed.
