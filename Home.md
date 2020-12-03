@@ -70,3 +70,24 @@ In order to make our tool easy for developers to use, we also provide a user fri
 The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like the keywords, the parameters in the where block, the numbers with different colors. The ```middle panel``` shows the output languages, it uses different colors style to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing compile error, then the highlighted source code of Latex will show up. 
 
 The ```bottom panel``` shows important messages indicating whether the code compiles successfully or failed with some reasons. The ```status bar``` also contains two parts: the left part shows the compiling status and the right part shows the combined line number and column number.
+
+
+### Unicode
+
+Unicode characters should be first-class, and entering them isn't that difficult in most environments these days. We would like our GUI to make it easy, too.
+
+On macOS, you can set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc.
+
+Vim has digraphs: https://github.com/vim/vim/blob/master/runtime/doc/digraph.txt
+
+Emacs has a TeX input mode, among other ways to enter Unicode characters: https://www.emacswiki.org/emacs/UnicodeEncoding
+
+We would like to hear from Windows users.
+
+Our GUI editor's substitutions are a work in progress. The current list is:
+{'R': 'ℝ', 'Z': 'ℤ', 'x': '×', 'times': '×', 'inf': '∞', 'in': '∈', 'sum': '∑',
+'had': '○', 'kro': '⨂', 'dot': '⋅', 'T': 'ᵀ', 'par': '∂', 'emp': '∅',
+'arr': '→', 'int': '∫', 'dbl': '‖', 'pi': 'π', 'sig': 'σ', 'rho': 'ρ',
+'phi': 'ϕ', 'the': 'θ'}
+
+In the latest release, you access them by typing \sum\ for ∑. In the next release (or if you run from source), you type \sum as in TeX (no more trailing \).
