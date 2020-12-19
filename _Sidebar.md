@@ -1,4 +1,4 @@
-[![I❤️LA](assets/la.png)](Home)
+[![I❤️LA](assets/identity-hearts.png)](Home)
 
 - [Home](Home)
 - [Installation](Installation)
