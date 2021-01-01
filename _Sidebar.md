@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Gallery](https://pressureless.github.io/gallery/)
 
 ## Grammar
 
