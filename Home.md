@@ -38,7 +38,7 @@ If you encounter any bugs, please create an issue!
 Download a [release](https://github.com/pressureless/linear_algebra/releases) or following the [installation instructions](Installation).
 
 ## How to use I❤️LA
-There are two ways to use I❤️LA: the command line and the GUI. You can see several demos [here](https://pressureless.github.io/gallery/)
+There are two ways to use I❤️LA: the command line and the GUI. You can see several demos [here](https://i-heart-la.github.io/gallery/)
 
 ### The command line
 The -h and –help parameters provide full usage information:
