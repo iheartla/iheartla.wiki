@@ -15,8 +15,8 @@ The parameter for all the four functions can only be ```scalar value```.
 
 # Functions that need an import directive
 
-For now, we only support the ```trigonometry``` library, here is the list of them.
-```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```
+For now, we only support two libraries: ```trigonometry``` and ```linearalgebra```. Here is the list of functions in ```trigonometry```:
+```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```. Here is the list of functions in ```linearalgebra ```: ```trace``` or ```tr```, ```diag```, ```vec```, ```det```, ```rank``` and ```inv```.
 
 In order to use them, we need to import them at the beginning of the input file.
 ```
@@ -29,7 +29,7 @@ from trigonometry: sin
 
 The grammar for those functions is very similar, here we only list two representatives.
 ```
-sin_func = 'sin' {'^' integer} '(' {hspace} expression {hspace} ')';
+sin_func = 'sin' {('^' integer) | unicode_integer} '(' {hspace} expression {hspace} ')';
 atan2_func = 'atan2' '(' {hspace} expression {hspace} params_separator {hspace} expression {hspace} ')';
 ```
 Atan2 function requires two parameters while other functions all require one parameter as sin function.
