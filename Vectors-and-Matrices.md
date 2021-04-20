@@ -1,4 +1,14 @@
-Vectors and matrices are the core parts in our language. Vectors are just special matrices with column dimension be ```1```, so we use matrices as examples in this page. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
+Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
+# Vector
+The grammar for vector is as follows.
+```
+vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
+```
+The ```expression``` here can be scalar or vector. In the following example, ```b``` is a new vector with size as ```4```.
+```
+a = (1, 2, 3)
+b = (a, 4)
+```
 # Dense matrix
 The grammar for dense matrix is as follows.
 ```
@@ -93,14 +103,14 @@ sparse_if_condition
     | if_condition  {hspace} ':' {hspace} statement
     ;
 ```
-Sparse matrix use if conditions to specify values. In the following example, we define a ```10×10``` sparse matrix ```G```. Parameter ```E``` is a set with 2 dimensions. If the row index and column index are in the set, the value in ```G``` will be the addition of elements with the same indices from matrix ```P``` and ```J```. Otherwise the value is set as ```0```.
+Sparse matrix use if conditions to specify values. When defining a sparse matrix, the dimensions have to be specified in the where block. In the following example, we declare a ```10×10``` sparse matrix ```G``` in the where block and define its content in the statement. Parameter ```E``` is a set with 2 dimensions. If the row index and column index are in the set, the value in ```G``` will be the addition of elements with the same indices from matrix ```P``` and ```J```. Otherwise the value is set as ```0```.
 ```
 G_ij = { P_ij + J_ij  if  ( i , j ) ∈ E
 0 otherwise
-is 10  × 10
 
 where
 
+G: ℝ ^ (10 × 10): a matrix
 P: ℝ ^ (4 × 4): a matrix
 J: ℝ ^ (4 × 4): a matrix
 E: { ℤ × ℤ } 
