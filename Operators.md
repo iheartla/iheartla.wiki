@@ -1,11 +1,11 @@
-In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators here.
+In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix is a little different due to the usage of ```hspace```, please check the source code for more details.
 
 # Power
 We use two special rules to differentiate transpose and inverse matrix from the normal power.
 ```
 power_operator = factor {hspace} '^T'
-    | factor {hspace} '^(-1)'
-    | factor {hspace} '^' {hspace} factor
+    | factor {hspace} ('^(-1)' | '⁻¹')
+    | factor {hspace} ('^' factor | unicode_integer)
     ;
 ```
 For the first rule, if ```T``` hasn't been defined, then it means transpose operator, otherwise it's regarded as the normal power.
