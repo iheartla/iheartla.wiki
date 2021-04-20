@@ -15,11 +15,26 @@ For some languages like Python with Numpy, we even create ```a helper function``
 
 The output Eigen code is as follows. The user can directly compile and run the code. It will print the return value of the generated function.
 ```C++
+/*
+C = A + B 
+
+where
+
+A: matrix(3, 2) 
+B: matrix(3, 2)
+*/
 #include <Eigen/Core>
 #include <Eigen/Dense>
 #include <Eigen/Sparse>
 #include <iostream>
 #include <set>
+
+struct myExpressionResultType {
+    Eigen::Matrix<double, 3, 2> C;
+    myExpressionResultType(const Eigen::Matrix<double, 3, 2> & C)
+    : C(C)
+    {}
+};
 
 /**
  * myExpression
@@ -28,13 +43,13 @@ The output Eigen code is as follows. The user can directly compile and run the c
  * @param B  matrix(3, 2)
  * @return C
  */
-Eigen::Matrix<double, 3, 2> myExpression(
+myExpressionResultType myExpression(
     const Eigen::Matrix<double, 3, 2> & A,
     const Eigen::Matrix<double, 3, 2> & B)
 {
     Eigen::Matrix<double, 3, 2> C = A + B;
 
-    return C;
+    return myExpressionResultType(C);
 }
 
 
@@ -48,17 +63,26 @@ void generateRandomData(Eigen::Matrix<double, 3, 2> & A,
 
 int main(int argc, char *argv[])
 {
+    srand((int)time(NULL));
     Eigen::Matrix<double, 3, 2> A;
     Eigen::Matrix<double, 3, 2> B;
     generateRandomData(A, B);
-    Eigen::Matrix<double, 3, 2> func_value = myExpression(A, B);
-    std::cout<<"func_value:\n"<<func_value<<std::endl;
+    myExpressionResultType func_value = myExpression(A, B);
+    std::cout<<"return value:\n"<<func_value.C<<std::endl;
     return 0;
 }
 ```
 
 Similar to Eigen, the output Numpy code is as follows.
 ```Python
+"""
+C = A + B 
+
+where
+
+A: matrix(3, 2) 
+B: matrix(3, 2)
+"""
 import numpy as np
 import scipy
 import scipy.linalg
@@ -67,20 +91,25 @@ from scipy.integrate import quad
 from scipy.optimize import minimize
 
 
+class myExpressionResultType:
+    def __init__( self, C):
+        self.C = C
+
+
 def myExpression(A, B):
     """
     :param :A : matrix(3, 2)
     :param :B : matrix(3, 2)
     """
-    A = np.asarray(A, dtype=np.floating)
-    B = np.asarray(B, dtype=np.floating)
+    A = np.asarray(A, dtype=np.float64)
+    B = np.asarray(B, dtype=np.float64)
 
     assert A.shape == (3, 2)
     assert B.shape == (3, 2)
 
     C = A + B
 
-    return C
+    return myExpressionResultType(C)
 
 
 def generateRandomData():
@@ -94,7 +123,7 @@ if __name__ == '__main__':
     print("A:", A)
     print("B:", B)
     func_value = myExpression(A, B)
-    print("func_value: ", func_value)
+    print("return value: ", func_value.C)
 ```
 
 And here is the Latex ouput.
