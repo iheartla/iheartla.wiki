@@ -2,7 +2,7 @@ We'll show many grammar rules, please refer the source code for more details.
 
 # The skeleton of a valid input
 
-The input file consists of four parts: ```directives```, ```statement```, the keyword ```where``` and ```parameters```. We take the following example to show the usage.
+The input file consists of four parts: ```directives```, ```statement```, the keyword ```where/given``` and ```parameters```. We take the following example to show the usage.
 ```
 from trigonometry: sin
 
