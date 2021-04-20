@@ -43,5 +43,5 @@ The way to call a function in our language is straightforward.
 ```
 function_operator = func_id '(' {{hspace} expression {{hspace} params_separator {hspace} expression}} {hspace}')';
 ```
-In our language, whether an identifier is a function or not is decided according to the ```where``` block.
+In our language, whether an identifier is a function or not is decided according to the parameter block. ```f(a)``` is function call with parameter ```a``` if ```f``` is defined as a function type in the parameter block, otherwise it's just a multiplication which is the same as ```f (a)```.
 
