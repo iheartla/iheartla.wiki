@@ -77,7 +77,7 @@ B: ℝ ^ (2 × 2): a matrix
 # Integral Operator
 Integral operator can only output code for Numpy and Latex. We support two ways to specify the upper bound and lower bound for integration.
 ```
-integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} ('d'|'∂') identifier_alone;
+integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} '∂' identifier_alone;
 
 domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
 ```
