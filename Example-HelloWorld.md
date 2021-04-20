@@ -11,7 +11,7 @@ B: matrix(3, 2)
 
 Different statement in ```I❤️LA``` should be separated by a line or a semicolon, so are the parameters. When compiling the source code, ```I❤️LA``` will use the file name as the name of the output function. ```I❤️LA``` will wrap all the symbols on the left hand side together and return a struct in C++ or a class object in Python.
 
-For some languages like Python with Numpy, we even create ```a helper function``` that generates corresponding random data as the parameters, thus we can call the output function with those parameters in main function. It will teach the user how to use the function. ```The random data may not satisfy all the constraints, you can run multiple times to generate valid parameters``` For this example, we will provide all the generated code while we will only show the output function for other examples.
+For some languages like Python with Numpy, we even create ```a helper function``` that generates corresponding random data as the parameters, thus we can call the output function with those parameters in main function. It will teach the user how to use the function. ```The random data may not satisfy all the constraints, you can run multiple times to generate valid parameters``` For this example, we will provide all the generated code while we will only show the output function for other examples. Since the project is still under development, the generated output may be different in future, please refer to the most recent source code.
 
 The output Eigen code is as follows. The user can directly compile and run the code. It will print the return value of the generated function.
 ```C++
