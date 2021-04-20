@@ -1,4 +1,4 @@
-We support six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Sequence``` and ```Function```.
+We support six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Function``` and ```Sequence```.
 
 # Scalar
 Scalar is be defined as follows.
@@ -63,15 +63,17 @@ b: { ℤ^2 }: a 2 dimensional set with int type
 c: { ℤ² } : a 2 dimensional set with int type
 ```
 # Sequence
-We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
+We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifier with subscript to specify a sequence.
 
 The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
 
-We can define sequence parameters ```A```,```B```,```C``` inside ```where``` block as follows, ```A``` and ```B``` have the same length.
+We can define sequence parameters ```A```,```B```,```C```,```D```,```E``` inside ```where``` block as follows, ```A``` and ```B``` have the same length. ```D``` and ```E``` have the same length
 ```
 A_i: matrix(n, n) : a sequence of matrice
-B_i: ℝ^n : a sequence of vectors
+B_i: ℝ^n : a sequence of vector
 C_j: scalar : a sequence of scalar
+D_k: { ℤ² } : a sequence of set
+E_k: ℤ -> ℤ : a sequence of function
 ```
 
 
