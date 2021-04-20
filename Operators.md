@@ -1,4 +1,4 @@
-In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix is a little different due to the usage of ```hspace```, please check the source code for more details.
+In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
 
 # Power
 We use two special rules to differentiate transpose and inverse matrix from the normal power.
