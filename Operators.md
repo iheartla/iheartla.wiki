@@ -43,9 +43,9 @@ inner_product_operator = (('<' {hspace} expression {hspace} ',' {hspace} express
     {'_' identifier}
     ;
 frobenius_product_operator = factor {hspace} ':' {hspace} factor;
-hadamard_product_operator = factor {hspace} '○' {hspace} factor;
+hadamard_product_operator = factor {hspace} '∘' {hspace} factor;
 cross_product_operator = factor {hspace} '×' {hspace} factor;
-kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
+kronecker_product_operator = factor {hspace} '⊗' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
 Most of these products have similar grammar while inner product supports additional subscript. For expression like ```c = <a, b>_M```, if ```a``` and ```b``` are ```n``` vectors and ```M``` is ```n×n``` matrix then ```c``` is a scalar ```c = bᵀ * M * a```
