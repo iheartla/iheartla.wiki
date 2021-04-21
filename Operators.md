@@ -4,9 +4,9 @@ In addition to the normal operators like addition, subtraction, multiplication, 
 We use two special rules to differentiate transpose and inverse matrix from the normal power.
 ```
 power_operator = factor {hspace} '^T'
-    | factor {hspace} ('^(-1)' | '⁻¹')
-    | factor {hspace} ('^' factor | unicode_integer)
-    ;
+               | factor {hspace} ('^(-1)' | '⁻¹')
+               | factor {hspace} ('^' factor | unicode_integer)
+               ;
 ```
 For the first rule, if ```T``` hasn't been defined, then it means transpose operator, otherwise it's regarded as the normal power.
 
@@ -65,7 +65,8 @@ We support two methods to define transpose operator. Either normal ```^T``` in `
 This operator allows users to solve an linear equation.
 ```
 solver_operator = factor {hspace} '\' {hspace} factor
-                 | factor {hspace} ('^(-1)' | '⁻¹') {hspace} factor;
+                | factor {hspace} ('^(-1)' | '⁻¹') {hspace} factor
+                ;
 ```
 The following example will calculate ```x``` that satisfies ```Ax = B```.
 ```
