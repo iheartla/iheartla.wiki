@@ -5,8 +5,8 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  π  | Math PI  |   
 |  ℝ  | Real type  |   
 |  ℤ  | Integer type  |   
-|  ○  | Hadamard product operator  |   
-|  ⨂ | Kronecker product operator  |   
+|  ∘  | Hadamard product operator  |   
+|  ⊗ | Kronecker product operator  |   
 |  ⋅ | Dot product operator  |   
 | ⟨ ⟩ | Inner product operator  |   
 |  ∑ | Summation operator  |   
