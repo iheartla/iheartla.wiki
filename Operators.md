@@ -64,7 +64,8 @@ We support two methods to define transpose operator. Either normal ```^T``` in `
 # Solver Operator
 This operator allows users to solve an linear equation.
 ```
-solver_operator = identifier {hspace} '\' {hspace} identifier;
+solver_operator = factor {hspace} '\' {hspace} factor
+                 | factor {hspace} ('^(-1)' | '⁻¹') {hspace} factor;
 ```
 The following example will calculate ```x``` that satisfies ```Ax = B```.
 ```
