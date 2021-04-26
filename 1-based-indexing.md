@@ -9,11 +9,12 @@ c: ℤ^(4×4) index: an integer matrix
 
 Parameters as index type can not be used in multiplication. If they are used in addition operator, the other operand must be integer type and the result is still an index type. If they are used in subtraction operator, the other operand can be either index type or not. The subtraction of two index type will generate a non-index type value.
 
-In the following example, ```d```, ```e``` are valid index type while ```f``` will generate an error. 
+In the following example, ```d```, ```e``` are valid index type while ```f``` is an integer value. ```g``` will generate an error.
 ```
-d = a - 1
+d = a + 1
 e = a - c
 f = a - b
+g = a + b
 where
 a: ℤ index : an index value
 b: ℤ index: an index value
