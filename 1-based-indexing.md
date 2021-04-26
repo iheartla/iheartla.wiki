@@ -1,1 +1,1 @@
-I❤️LA uses 1-based indexing. If users want to use . In the parameter block, we can append a keyword ```index``` to the data type.
+I❤️LA uses 1-based indexing. If a parameter is used as an index, we provide a way to let users decide whether it will keep the original indexing. In the parameter block, we can append a keyword ```index``` to the data type.
