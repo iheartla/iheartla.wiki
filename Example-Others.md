@@ -15,23 +15,28 @@ a: scalar
 ```
 The output Numpy code is as follows.
 ```Python
+class myExpressionResultType:
+    def __init__( self, b, c, d):
+        self.b = b
+        self.c = c
+        self.d = d
+
+
 def myExpression(a):
     """
     :param :a : scalar
     """
-
-
     assert np.ndim(a) == 0
 
     b = quad(lambda i: i * a, 1, 2)[0]
 
     c = quad(lambda j: quad(lambda i: i * a, 1, 2)[0], 0, 3)[0]
 
-    _cons_0 = ({'type': 'ineq', 'fun': lambda i: i-4},{'type': 'ineq', 'fun': lambda i: 9-i})
-    _target_0 = lambda i: -(3 * i[0] + a)
-    d = minimize(_target_0, 0, constraints=_cons_0).x[0]
+    cons_0 = ({'type': 'ineq', 'fun': lambda i: i-4},{'type': 'ineq', 'fun': lambda i: 9-i})
+    target_0 = lambda i: -(3 * i[0] + a)
+    d = minimize(target_0, 0, constraints=cons_0).x[0]
 
-    return d
+    return myExpressionResultType(b, c, d)
 ```
 Here is the Latex ouput.
 ```Latex
@@ -40,25 +45,32 @@ Here is the Latex ouput.
 \usepackage[bb=boondox]{mathalfa}
 \usepackage{mathtools}
 \usepackage{amssymb}
+\usepackage{ctex}
+\setmainfont{Linux Libertine O}
 \DeclareMathOperator*{\argmax}{arg\,max}
 \DeclareMathOperator*{\argmin}{arg\,min}
+\usepackage[paperheight=8in,paperwidth=4in,margin=.3in,heightrounded]{geometry}
 \begin{document}
-\[
-b = \int_{1}^{2} i \cdot a di\]
-\[
-c = \int_{0}^{3} \int_{1}^{2} i \cdot a di dj\]
-\[
-\begin{aligned} d = \argmax_{i \in \mathbb{{R}}} \quad & 3 \cdot i + a \\
-\textrm{s.t.} \quad &i > 4\\
- & i < 9
-\end{aligned}
-\]
 
-where
-
-\begin{itemize}
-\item $a \in \mathbb{{R}}$
-\end{itemize}
+\begin{center}
+\resizebox{\textwidth}{!} 
+{
+\begin{minipage}[c]{\textwidth}
+\begin{align*}
+\mathit{b} & = \int_{1}^{2} \mathit{i}\mathit{a} d\mathit{i} \\
+\mathit{c} & = \int_{0}^{3} \int_{1}^{2} \mathit{i}\mathit{a} d\mathit{i} d\mathit{j} \\
+\begin{aligned} \mathit{d} = \argmax_{\mathit{i} \in \mathbb{R}} \quad & 3\mathit{i} + \mathit{a} \\
+\textrm{s.t.} \quad &\mathit{i} > 4\\
+ & \mathit{i} < 9
+\end{aligned} \\
+\intertext{where} 
+\mathit{a} & \in \mathbb{R} \\
+\\
+\end{align*}
+\end{minipage}
+}
+\end{center}
 
 \end{document}
+
 ```
