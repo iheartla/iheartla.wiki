@@ -9,50 +9,60 @@ A: ℝ ^ (3 × 3): a matrix
 
 The output Eigen code is as follows.
 ```C++
+struct myExpressionResultType {
+    Eigen::Matrix<double, 3, 3> Q;
+    myExpressionResultType(const Eigen::Matrix<double, 3, 3> & Q)
+    : Q(Q)
+    {}
+};
+
 /**
  * myExpression
  *
  * @param A  ℝ ^ (3 × 3): a matrix
  * @return Q
  */
-Eigen::Matrix<double, 3, 3> myExpression(const Eigen::Matrix<double, 3, 3> & A)
+myExpressionResultType myExpression(const Eigen::Matrix<double, 3, 3> & A)
 {
-
-
     Eigen::Matrix<double, 3, 3> Q = A;
 
-    for( int i=0; i<3; i++){
-        double _sum_0 = 0;
-        for(int j=0; j<Q.rows(); j++){
-            if(j != 1)
-                _sum_0 += Q(i, j);
+    for( int i=1; i<=3; i++){
+        double sum_0 = 0;
+        for(int j=1; j<=Q.cols(); j++){
+            if(j != 1){
+                sum_0 += Q(i-1, j-1);
+            }
         }
-        Q(i, i) = _sum_0;
+        Q(i-1, i-1) = sum_0;
     }
-
-    return Q;
+    return myExpressionResultType(Q);
 }
 ```
 The output Numpy code is as follows.
 ```Python
+class myExpressionResultType:
+    def __init__( self, Q):
+        self.Q = Q
+
+
 def myExpression(A):
     """
     :param :A : ℝ ^ (3 × 3): a matrix
     """
-    A = np.asarray(A, dtype=np.floating)
+    A = np.asarray(A, dtype=np.float64)
 
     assert A.shape == (3, 3)
 
     Q = A
 
-    for i in range(3):
-        _sum_0 = 0
-        for j in range(len(Q)):
+    for i in range(1, 3+1):
+        sum_0 = 0
+        for j in range(1, len(Q)+1):
             if(j != 1):
-                _sum_0 += Q[i][j]
-        Q[i][i] = _sum_0
+                sum_0 += Q[i-1, j-1]
+        Q[i-1][i-1] = sum_0
 
-    return Q
+    return myExpressionResultType(Q)
 ```
 Here is the Latex ouput.
 ```Latex
@@ -61,20 +71,28 @@ Here is the Latex ouput.
 \usepackage[bb=boondox]{mathalfa}
 \usepackage{mathtools}
 \usepackage{amssymb}
+\usepackage{ctex}
+\setmainfont{Linux Libertine O}
 \DeclareMathOperator*{\argmax}{arg\,max}
 \DeclareMathOperator*{\argmin}{arg\,min}
+\usepackage[paperheight=8in,paperwidth=4in,margin=.3in,heightrounded]{geometry}
 \begin{document}
-\[
-Q = A\]
-\[
-Q_{i,i} = \sum_{j != 1} Q_{i,j}
-\]
 
-where
-
-\begin{itemize}
-\item $A \in \mathbb{R}^{ 3 \times 3 }:$a matrix
-\end{itemize}
+\begin{center}
+\resizebox{\textwidth}{!} 
+{
+\begin{minipage}[c]{\textwidth}
+\begin{align*}
+\mathit{Q} & = \mathit{A} \\
+\mathit{Q}_{\mathit{i}, \mathit{i}} & = \sum_{\mathit{j} != 1} \mathit{Q}_{\mathit{i}, \mathit{j}} \\
+\intertext{where} 
+\mathit{A} & \in \mathbb{R}^{ 3 \times 3 } \text{ a matrix} \\
+\\
+\end{align*}
+\end{minipage}
+}
+\end{center}
 
 \end{document}
+
 ```
