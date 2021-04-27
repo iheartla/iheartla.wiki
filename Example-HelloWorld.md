@@ -133,19 +133,27 @@ And here is the Latex ouput.
 \usepackage[bb=boondox]{mathalfa}
 \usepackage{mathtools}
 \usepackage{amssymb}
+\usepackage{ctex}
+\setmainfont{Linux Libertine O}
 \DeclareMathOperator*{\argmax}{arg\,max}
 \DeclareMathOperator*{\argmin}{arg\,min}
+\usepackage[paperheight=8in,paperwidth=4in,margin=.3in,heightrounded]{geometry}
 \begin{document}
-\[
-C = A + B
-\]
 
-where
-
-\begin{itemize}
-\item $A \in \mathbb{R}^{ 3 \times 2 }$
-\item $B \in \mathbb{R}^{ 3 \times 2 }$
-\end{itemize}
+\begin{center}
+\resizebox{\textwidth}{!} 
+{
+\begin{minipage}[c]{\textwidth}
+\begin{align*}
+\mathit{C} & = \mathit{A} + \mathit{B} \\
+\intertext{where} 
+\mathit{A} & \in \mathbb{R}^{ 3 \times 2 } \\
+\mathit{B} & \in \mathbb{R}^{ 3 \times 2 } \\
+\\
+\end{align*}
+\end{minipage}
+}
+\end{center}
 
 \end{document}
 ```
