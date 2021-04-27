@@ -3,9 +3,9 @@ In this example, we'll show how to use different products.
 A = <T , P>
 B = <T , P>_M
 C = M : N
-D = M ○ N
+D = M ∘ N
 E = T × P
-F = M ⨂ N
+F = M ⊗ N
 G = T ⋅ P
 
 where 
@@ -18,6 +18,31 @@ N: ℝ ^ (3×3): a matrix
 
 The output Eigen code is as follows.
 ```C++
+struct myExpressionResultType {
+    double A;
+    double B;
+    double C;
+    Eigen::Matrix<double, 3, 3> D;
+    Eigen::Matrix<double, 3, 1> E;
+    Eigen::Matrix<double, 9, 9> F;
+    double G;
+    myExpressionResultType(const double & A,
+               const double & B,
+               const double & C,
+               const Eigen::Matrix<double, 3, 3> & D,
+               const Eigen::Matrix<double, 3, 1> & E,
+               const Eigen::Matrix<double, 9, 9> & F,
+               const double & G)
+    : A(A),
+    B(B),
+    C(C),
+    D(D),
+    E(E),
+    F(F),
+    G(G)
+    {}
+};
+
 /**
  * myExpression
  *
@@ -27,39 +52,48 @@ The output Eigen code is as follows.
  * @param N  ℝ ^ (3×3): a matrix
  * @return G
  */
-double myExpression(
+myExpressionResultType myExpression(
     const Eigen::Matrix<double, 3, 1> & T,
     const Eigen::Matrix<double, 3, 1> & P,
     const Eigen::Matrix<double, 3, 3> & M,
     const Eigen::Matrix<double, 3, 3> & N)
 {
-
-
-    double A = T.dot(P);
+    double A = (T).dot(P);
 
     double B = (P).transpose() * (M) * (T);
 
-    double C = (M).cwiseProduct(N).sum();;
+    double C = (M).cwiseProduct(N).sum();
 
     Eigen::Matrix<double, 3, 3> D = (M).cwiseProduct(N);
 
     Eigen::Matrix<double, 3, 1> E = (T).cross(P);
 
-    Eigen::Matrix<double, 9, 9> _kron_0;
-    for( int _i_0=0; _i_0<3; _i_0++){
-        for( int _j_0=0; _j_0<3; _j_0++){
-            _kron_0.block(_i_0*3,_j_0*3,3,3) = (M)(_i_0, _j_0)*(N);
+    Eigen::Matrix<double, 9, 9> kron_0;
+    for( int i_0=0; i_0<3; i_0++){
+        for( int j_0=0; j_0<3; j_0++){
+            kron_0.block(i_0*3,j_0*3,3,3) = (M)(i_0, j_0)*(N);
         }
     }
-    Eigen::Matrix<double, 9, 9> F = _kron_0;
+    Eigen::Matrix<double, 9, 9> F = kron_0;
 
     double G = (T).dot(P);
 
-    return G;
+    return myExpressionResultType(A, B, C, D, E, F, G);
 }
 ```
 The output Numpy code is as follows.
 ```Python
+class myExpressionResultType:
+    def __init__( self, A, B, C, D, E, F, G):
+        self.A = A
+        self.B = B
+        self.C = C
+        self.D = D
+        self.E = E
+        self.F = F
+        self.G = G
+
+
 def myExpression(T, P, M, N):
     """
     :param :T : ℝ ^ 3: a vector
@@ -67,11 +101,13 @@ def myExpression(T, P, M, N):
     :param :M : ℝ ^ (3×3): a matrix
     :param :N : ℝ ^ (3×3): a matrix
     """
-    T = np.asarray(T, dtype=np.floating)
-    P = np.asarray(P, dtype=np.floating)
-    M = np.asarray(M, dtype=np.floating)
-    N = np.asarray(N, dtype=np.floating)
+    T = np.asarray(T, dtype=np.float64)
+    P = np.asarray(P, dtype=np.float64)
+    M = np.asarray(M, dtype=np.float64)
+    N = np.asarray(N, dtype=np.float64)
 
+    assert T.shape == (3,)
+    assert P.shape == (3,)
     assert M.shape == (3, 3)
     assert N.shape == (3, 3)
 
@@ -87,9 +123,9 @@ def myExpression(T, P, M, N):
 
     F = np.kron(M, N)
 
-    G = np.dot(T, P)
+    G = np.dot((T).ravel(), (P).ravel())
 
-    return G
+    return myExpressionResultType(A, B, C, D, E, F, G)
 ```
 Here is the Latex ouput.
 ```Latex
@@ -98,33 +134,35 @@ Here is the Latex ouput.
 \usepackage[bb=boondox]{mathalfa}
 \usepackage{mathtools}
 \usepackage{amssymb}
+\usepackage{ctex}
+\setmainfont{Linux Libertine O}
 \DeclareMathOperator*{\argmax}{arg\,max}
 \DeclareMathOperator*{\argmin}{arg\,min}
+\usepackage[paperheight=8in,paperwidth=4in,margin=.3in,heightrounded]{geometry}
 \begin{document}
-\[
-A = \langle\ T , P\rangle\]
-\[
-B = {\langle\ T , P\rangle}_M\]
-\[
-C = M : N\]
-\[
-D = M \circ N\]
-\[
-E = T × P\]
-\[
-F = M \otimes N\]
-\[
-G = T \cdot P
-\]
 
-where
-
-\begin{itemize}
-\item $T \in \mathbb{R}^{ 3}:$a vector
-\item $P \in \mathbb{R}^{ 3}:$a vector
-\item $M \in \mathbb{R}^{ 3 \times 3 }:$a matrix
-\item $N \in \mathbb{R}^{ 3 \times 3 }:$a matrix
-\end{itemize}
+\begin{center}
+\resizebox{\textwidth}{!} 
+{
+\begin{minipage}[c]{\textwidth}
+\begin{align*}
+\mathit{A} & = \langle \mathit{T} , \mathit{P}\rangle \\
+\mathit{B} & = {\langle \mathit{T} , \mathit{P}\rangle}_\mathit{M} \\
+\mathit{C} & = \mathit{M} : \mathit{N} \\
+\mathit{D} & = \mathit{M} \circ \mathit{N} \\
+\mathit{E} & = \mathit{T} × \mathit{P} \\
+\mathit{F} & = \mathit{M} \otimes \mathit{N} \\
+\mathit{G} & = \mathit{T} \cdot \mathit{P} \\
+\intertext{where} 
+\mathit{T} & \in \mathbb{R}^{ 3} \text{ a vector} \\
+\mathit{P} & \in \mathbb{R}^{ 3} \text{ a vector} \\
+\mathit{M} & \in \mathbb{R}^{ 3 \times 3 } \text{ a matrix} \\
+\mathit{N} & \in \mathbb{R}^{ 3 \times 3 } \text{ a matrix} \\
+\\
+\end{align*}
+\end{minipage}
+}
+\end{center}
 
 \end{document}
 ```
