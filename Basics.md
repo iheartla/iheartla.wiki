@@ -35,7 +35,7 @@ c: scalar
 f = cos(c)
 e: scalar 
 ```
-There are three parameter blocks and the last one (```e```) uses neither keyword ```given``` or ```where```. There are two statement blocks, the first one has two assignments (```b``` and ```d```) and the second one defines ```f```.
+There are three parameter blocks and the last one (```e```) uses neither keyword ```given``` or ```where```. There are two statement blocks, the first one has two assignments (```b``` and ```d```) and the second one defines ```f``` only.
 
 # Single character identifiers
 
