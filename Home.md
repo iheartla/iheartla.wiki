@@ -44,8 +44,7 @@ There are three ways to use I❤️LA: the command line, the GUI and the [web br
 The -h and –help parameters provide full usage information:
 ```
 $ python3 app.py -h
-usage: app.py [-h] [-o {numpy,eigen,latex}] [--GUI]
-                         [input [input ...]]
+usage: app.py [-h] [-o {numpy,eigen,latex}] [--GUI] [input [input ...]]
 
 I Heart LA
 
