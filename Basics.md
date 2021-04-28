@@ -37,7 +37,7 @@ e: scalar
 ```
 There are three parameter blocks and the last one (```e```) uses neither keyword ```given``` or ```where```. There are two statement blocks, the first one has two assignments (```b``` and ```d```) and the second one defines ```f``` only.
 
-To see the output of I❤️LA, please refer to [Builtin Functions](Builtin-Functions) page.
+To see the output of I❤️LA, please refer to [Hello World](Example-HelloWorld) page.
 # Single character identifiers
 
 I❤️LA is very terse. By default, it uses single character as identifier, users can also use multi-character identifiers or characters wrapped by backticks. More details are in [Identifiers](Identifier) page. 
