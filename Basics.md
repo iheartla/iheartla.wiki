@@ -8,14 +8,14 @@ The input file consists of three parts: ```directives```, ```statement block``` 
 ```
 from trigonometry: sin
 
-B = sin(a)
+b = sin(a)
 
 where
 a: scalar: angle 
 ```
 The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. 
 
-The code has one scalar parameter ```a```. There's only one statement here and ```B``` is the return value for this function.
+The code has one scalar parameter ```a```. There's only one statement here and ```b``` is the return value for this function.
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
