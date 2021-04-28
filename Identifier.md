@@ -1,13 +1,13 @@
 Identifiers are used in two ways, with or without subscripts. 
 # Identifier without subscripts
-Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks.
+Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks. Identifiers can't start with a digit.
 
 A single character can be any ascii symbol and symbol from three unicode types: Letter ```lowercase```, ```uppercase``` and ```other```. A single character can also has multiple unicode modifier symbol.
 
 If we use backticks, then the content can be any symbols except backtick symbol. Below is the grammar for identifier.
 
 ```
-identifier_alone = !KEYWORDS /[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*/ | '`' /[^`]*/ '`'
+identifier_alone = !KEYWORDS (/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*([A-Z0-9a-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*)*/ | '`' /[^`]*/ '`')
 ```
 
 Since I❤️LA supports juxtaposition as multiplication, a multi-character identifier may be also regarded as a multiplication. In order to handle the ambiguity, I❤️LA will parse identifiers with more characters ```greedily``` from left to right. 
