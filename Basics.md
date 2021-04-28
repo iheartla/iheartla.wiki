@@ -12,13 +12,22 @@ b = sin(a)
 where
 a: scalar: angle 
 ```
-The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. 
+The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. More details for directives are in [Builtin Functions](Builtin-Functions) page.
 
-The code has one scalar parameter ```a```. There's only one statement here and ```b``` is the return value for this function.
+The code has one scalar parameter ```a```. There's only one statement here and ```b``` is the return value for this function. I❤️LA will output a function whose return value is a ```structure``` for C++ or a ```class``` for Numpy which includes all the symbols on the left hand side of each assignment.
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
-Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives. More details for directives are in [Builtin Functions](Builtin-Functions) page.
+The following example shows the interleaved ```statement block``` and ```parameter block```.
+
+```
+from trigonometry: sin
+
+b = sin(a)
+
+where
+a: scalar: angle 
+```
 
 # Single character identifiers
 
