@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Gallery](https://i-heart-la.github.io/gallery/)
+- [Gallery](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
 
 ## Grammar
 
