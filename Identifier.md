@@ -1,6 +1,6 @@
 Identifiers are used in two ways, with or without subscripts. 
 # Identifier without subscripts
-Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks. Identifiers can't start with a digit.
+Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks, but they can't start with a digit.
 
 A single character can be any ascii symbol and symbol from three unicode types: Letter ```lowercase```, ```uppercase``` and ```other```. A single character can also has multiple unicode modifier symbol.
 
