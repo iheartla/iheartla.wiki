@@ -2,7 +2,7 @@ We'll show many grammar rules, please refer the source code for more details.
 
 # The skeleton of a valid input
 
-The input file consists of three parts: ```directives```, ```statement block``` and ```parameter block```. ```directives``` is optional, it has to be at the beginning of the code if used. ```Parameter block``` is also optional and it defines the parameters and their types, it supports an optional keyword ```where``` or ```given``` in front of parameter definitions. ```Statement block``` is required in the code. ```Statement block``` and ```parameter block``` are ```interleaved```. Let's first see an easy example as follows.
+The input file consists of three parts: ```directives```, ```statement block``` and ```parameter block```. ```directives``` is optional, it has to be at the beginning of the code if used. ```Parameter block``` is also optional and it defines the parameters and their types, it supports an optional keyword ```where``` or ```given``` in front of parameter definitions. ```Statement block``` must exist in a valid code. ```Statement block``` and ```parameter block``` are ```interleaved```. Let's first see an easy example as follows.
 
 ```
 from trigonometry: sin
