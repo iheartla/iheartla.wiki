@@ -1,4 +1,4 @@
-We'll show many grammar rules, please refer the source code for more details.
+You'll see many grammar rules, please refer the source code for more details.
 
 # The skeleton of a valid input
 
