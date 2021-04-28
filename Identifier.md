@@ -10,7 +10,22 @@ If we use backticks, then the content can be any symbols except backtick symbol.
 identifier_alone = !KEYWORDS /[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*/ | '`' /[^`]*/ '`'
 ```
 
+Since I❤️LA supports juxtaposition as multiplication, a multi-character identifier may be also regarded as a multiplication. In order to handle the ambiguity, I❤️LA will parse identifiers with more characters greedily from left to right. 
 
+In the following example, ```uvwxyz``` will be parsed as a multiplication of ```uvw```, ```xy``` and ``` z```
+```
+a = uvwxyz
+
+where
+
+uvw ∈ ℝ 
+u ∈ ℝ 
+uv ∈ ℝ 
+vw ∈ ℝ  
+w ∈ ℝ  
+xy ∈ ℝ  
+z ∈ ℝ   
+```
 
 
 # Identifier with subscripts
