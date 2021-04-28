@@ -21,13 +21,21 @@ I❤️LA uses ```line``` or ```semicolon``` as separator between different part
 The following example shows the interleaved ```statement block``` and ```parameter block```.
 
 ```
-from trigonometry: sin
+from trigonometry: sin, cos
+
+given 
+a: scalar
 
 b = sin(a)
+d = cos(a) + b
 
 where
-a: scalar: angle 
+c: scalar 
+
+f = cos(c)
+e: scalar 
 ```
+There are three parameter blocks and the last one uses neither keyword ```given``` or ```where```. There are two statement blocks, the first one has two assignments and the second one defines ```f```.
 
 # Single character identifiers
 
