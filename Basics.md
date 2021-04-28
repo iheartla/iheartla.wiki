@@ -2,17 +2,20 @@ We'll show many grammar rules, please refer the source code for more details.
 
 # The skeleton of a valid input
 
-The input file consists of four parts: ```directives```, ```statement```, the keyword ```where/given``` and ```parameters```. We take the following example to show the usage.
+The input file consists of three parts: ```directives```, ```statement block``` and ```parameter block```. ```directives``` is optional, it has to be at the beginning of the code if used. ```parameter block``` defines the parameters, it supports an optional keyword ```where``` or ```given``` in front of parameter definitions. ```statement block``` and ```parameter block``` are ```interleaved```. Let's first see an easy example as follows.
+
+ the keyword ```where/given``` and ```parameters```. 
 ```
 from trigonometry: sin
 
 B = sin(a)
 
 where
-
 a: scalar: angle 
 ```
-The code has one scalar parameter ```a```, it imports function ```sin``` from the builtin package ```trigonometry```. There's only one statement here and ```B``` is the return value for this function.
+The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. 
+
+The code has one scalar parameter ```a```. There's only one statement here and ```B``` is the return value for this function.
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
