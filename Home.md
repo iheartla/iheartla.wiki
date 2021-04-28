@@ -86,7 +86,7 @@ We would like to hear from Windows users.
 
 Our GUI editor's substitutions are a work in progress. The current list is:
 {'R': 'ℝ', 'Z': 'ℤ', 'x': '×', 'times': '×', 'inf': '∞', 'in': '∈', 'sum': '∑',
-'had': '○', 'kro': '⨂', 'dot': '⋅', 'T': 'ᵀ', 'par': '∂', 'emp': '∅',
+'had': '∘', 'kro': '⊗', 'dot': '⋅', 'T': 'ᵀ', 'par': '∂', 'emp': '∅',
 'arr': '→', 'int': '∫', 'dbl': '‖', 'pi': 'π', 'sig': 'σ', 'rho': 'ρ',
 'phi': 'ϕ', 'the': 'θ'}
 
