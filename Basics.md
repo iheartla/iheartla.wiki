@@ -14,7 +14,7 @@ a: scalar: angle
 ```
 The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. More details for directives are in [Builtin Functions](Builtin-Functions) page.
 
-The code has one scalar parameter ```a```. There's only one statement here and ```b``` is the return value for this function. I❤️LA will output a function whose return value is a ```structure``` for C++ or a ```class``` for Numpy which includes all the symbols on the left hand side of each assignment.
+The code has one scalar parameter ```a```. There's only one statement here and ```b``` is a new symbol. I❤️LA will output a function whose return value is a ```structure``` for C++ or a ```class``` for Numpy which includes all the symbols on the left hand side of each assignment.
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
