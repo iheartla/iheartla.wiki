@@ -48,4 +48,4 @@ All parameters are defined inside the ```parameter block```, here is the grammar
 ```
 where_condition = identifier {hspace} ':' {hspace} la_type { {hspace} ':' {hspace} description};
 ```
-```identifier``` is the name of the parameter, ```la_type``` specifies the data type, ```description``` is a string that users can show the usage of the parameter.
+```identifier``` is the name of the parameter, ```la_type``` specifies the data type, ```description``` is a comment string that users can show the usage of the parameter.
