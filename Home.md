@@ -43,8 +43,8 @@ There are three ways to use I❤️LA: the command line, the GUI and the [web br
 ### The command line
 The -h and –help parameters provide full usage information:
 ```
-$ python3 linear_algebra.py -h
-usage: linear_algebra.py [-h] [-o {numpy,eigen,latex}] [--GUI]
+$ python3 app.py -h
+usage: app.py [-h] [-o {numpy,eigen,latex}] [--GUI]
                          [input [input ...]]
 
 I Heart LA
