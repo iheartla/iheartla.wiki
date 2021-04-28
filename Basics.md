@@ -39,13 +39,13 @@ There are three parameter blocks and the last one (```e```) uses neither keyword
 
 # Single character identifiers
 
-I❤️LA is very terse. By default, we use single character as identifier, the user can also use multi-character identifiers or characters wrapped by backticks. More details are in [Identifiers](Identifier) page. 
+I❤️LA is very terse. By default, it uses single character as identifier, users can also use multi-character identifiers or characters wrapped by backticks. More details are in [Identifiers](Identifier) page. 
 
-In addition to ```⋅```, ```Juxtaposition``` and ```space``` also represent multiplication in I❤️LA. This is very convenient for users to write the statement, on the other side, the language has to deal with ```space``` elsewhere, thus the user will see lots of ```{hspace}``` in our grammar.
+In addition to ```⋅```, ```Juxtaposition``` and ```space``` also represent multiplication in I❤️LA. This is very convenient for users to write the statement while the language has to deal with ```space``` carefully, users will see lots of ```{hspace}``` in the grammar.
 
 # Definition for parameters
-All parameters are defined inside the ```where``` block, here is the grammar.
+All parameters are defined inside the ```parameter block```, here is the grammar.
 ```
 where_condition = identifier {hspace} ':' {hspace} la_type { {hspace} ':' {hspace} description};
 ```
-```identifier``` is the name of the parameter, ```la_type``` specifies the data type, ```description``` is a string that user can show the usage of the parameter.
+```identifier``` is the name of the parameter, ```la_type``` specifies the data type, ```description``` is a string that users can show the usage of the parameter.
