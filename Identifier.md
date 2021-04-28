@@ -29,7 +29,7 @@ z ∈ ℝ
 
 
 # Identifier with subscripts
-Identifier with subscripts usually represents an item in a sequence or matrix. For now, the maximum count of subscripts is 2.
+Identifier with subscripts usually represents an item in a vector, matrix or sequence. For now, the maximum count of subscripts is 3 (E.g. ```A_1,2,3``` is valid if ```A``` is defined as a sequence of matrix).
 ```
 identifier_with_subscript = identifier_alone '_' identifier_alone {identifier_alone};
 ```
