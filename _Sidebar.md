@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Gallery](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
+- [Demos](Demos)
 
 ## Grammar
 
