@@ -5,8 +5,8 @@ C = A + B
 
 where
 
-A: matrix(3, 2) 
-B: matrix(3, 2)
+A: ℝ^(3×2) 
+B: ℝ^(3×2)
 ```
 
 Different statements in ```I❤️LA``` should be separated by lines or semicolons, so are the parameter definitions. When compiling the source code, ```I❤️LA``` will use the file name as the name of the output function. ```I❤️LA``` will wrap all the symbols on the left hand side together and return a struct in C++ or a class object in Python.
@@ -20,8 +20,8 @@ C = A + B
 
 where
 
-A: matrix(3, 2) 
-B: matrix(3, 2)
+A: ℝ^(3×2) 
+B: ℝ^(3×2)
 */
 #include <Eigen/Core>
 #include <Eigen/Dense>
@@ -39,8 +39,8 @@ struct myExpressionResultType {
 /**
  * myExpression
  *
- * @param A  matrix(3, 2)
- * @param B  matrix(3, 2)
+ * @param A  ℝ^(3×2)
+ * @param B  ℝ^(3×2)
  * @return C
  */
 myExpressionResultType myExpression(
@@ -80,8 +80,8 @@ C = A + B
 
 where
 
-A: matrix(3, 2) 
-B: matrix(3, 2)
+A: ℝ^(3×2) 
+B: ℝ^(3×2)
 """
 import numpy as np
 import scipy
@@ -98,8 +98,8 @@ class myExpressionResultType:
 
 def myExpression(A, B):
     """
-    :param :A : matrix(3, 2)
-    :param :B : matrix(3, 2)
+    :param :A : ℝ^(3×2)
+    :param :B : ℝ^(3×2)
     """
     A = np.asarray(A, dtype=np.float64)
     B = np.asarray(B, dtype=np.float64)
