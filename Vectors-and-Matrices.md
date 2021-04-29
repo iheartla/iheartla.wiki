@@ -115,4 +115,12 @@ P: ℝ ^ (4 × 4): a matrix
 J: ℝ ^ (4 × 4): a matrix
 E: { ℤ × ℤ } 
 ```
+Another way to define a sparse matrix is to use diagonal matrix. In the following example, ```D``` is defined as a diagonal sparse matrix.
+```
+D_ii = sum_j A_ij
+
+where
+
+A ∈ ℝ^(n×n) 
+```
 The output code related to matrix is in [Matrix](Example-Matrix)  page.
