@@ -1,1 +1,1 @@
- ![](assets/identity-hearts.png)
+ ![](assets/thumb_figure/thumb_analytic_eigensystems_13.png)
