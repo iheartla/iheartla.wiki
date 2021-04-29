@@ -16,8 +16,8 @@
 |  <img src="assets/thumb_figure/thumb_symmetric_objective_function_9.png" alt="drawing" width="300"/>  | s | 
 |  <img src="assets/thumb_figure/thumb_analytic_eigensystems_13.png" alt="drawing" width="300"/>  | \`T₁\` = 1/sqrt(2)U[0 0 0 <br>0 0 -1 <br>0 1 0]Vᵀ <br>where <br>U ∈ ℝ^(3×3) <br> V ∈ ℝ^(3×3) <br>  | 
 |  <img src="assets/thumb_figure/thumb_plenoptic_modeling_22.png" alt="drawing" width="300"/>  | r̄ = v̄×ō <br> s̄ = ō×ū <br> n̄ = ū×v̄ <br> \`kᵣ\` = r̄⋅(\`C̄ₐ\`-V̄) <br> \`kₛ\` = s̄⋅(\`C̄ₐ\`-V̄) <br> \`kₙ\` = n̄⋅(\`C̄ₐ\`-V̄) <br> \`x(θ,v)\` =  (r̄⋅\`D_A\`(θ, v)+\`kᵣ\`δ(θ, v))/(n̄⋅\`D_A\`(θ, v)+\`kₙ\`δ(θ, v)) <br> \`y(θ,v)\` =  (s̄⋅\`D_A\`(θ, v)+\`kₛ\`δ(θ, v))/(n̄⋅\`D_A\`(θ, v)+\`kₙ\`δ(θ, v)) <br> where <br> v̄ ∈ ℝ^3 <br> ō ∈ ℝ^3 <br> ū ∈ ℝ^3 <br> V̄ ∈ ℝ^3 <br> \`C̄ₐ\` ∈ ℝ^3 <br> θ ∈ ℝ <br> v ∈ ℝ  <br> \`D_A\`: ℝ,ℝ → ℝ^3 <br> δ: ℝ,ℝ->ℝ  | 
-|  <img src="assets/thumb_figure/thumb_morphable_model_5.png" alt="drawing" width="300"/>  | s | 
-|  <img src="assets/thumb_figure/thumb_course_registration.png" alt="drawing" width="300"/>  | s | 
+|  <img src="assets/thumb_figure/thumb_morphable_model_5.png" alt="drawing" width="300"/>  | E = 1/\`σ_N\`²\`E_I\` + ∑_(j for j>1) α_j²/\`σ_S\`_j² + ∑_(j for j>1) β_j²/\`σ_T\`_j²  + ∑_j (ρ_j-ρ̄_j)²/\`σ_ρ\`_j² <br> where <br> \`σ_N\` ∈ ℝ <br> \`E_I\` ∈ ℝ <br> α_i ∈ ℝ <br> β_i ∈ ℝ <br> \`σ_S\`_i ∈ ℝ <br> \`σ_T\`_i ∈ ℝ <br> ρ_i ∈ ℝ <br> ρ̄_i ∈ ℝ <br> \`σ_ρ\`_i ∈ ℝ <br> ā_i ∈ ℝ  | 
+|  <img src="assets/thumb_figure/thumb_course_registration.png" alt="drawing" width="300"/>  | min_(u ∈ ℝ^6) uᵀ(∑_i [x_i×n̂_i <br>                         n̂_i  ][(x_i×n̂_i)ᵀ n̂_iᵀ])u - 2uᵀ(∑_i [x_i×n̂_i <br>                                                                n̂_i  ]n̂_iᵀ(p_i-x_i)) + ∑_i(p_i-x_i)ᵀn̂_i n̂_iᵀ(p_i-x_i) <br> where <br> x_i: ℝ^3  <br> n̂_i: ℝ^3  <br> p_i: ℝ^3   | 
 |  <img src="assets/thumb_figure/thumb_multi_frame_1.png" alt="drawing" width="300"/>  | s | 
 |  <img src="assets/thumb_figure/thumb_multi_frame_4.png" alt="drawing" width="300"/>  | s | 
 |  <img src="assets/thumb_figure/thumb_atlas_refinement_3.png" alt="drawing" width="300"/>  | s | 
