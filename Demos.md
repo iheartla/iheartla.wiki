@@ -6,7 +6,7 @@
 |  <img src="assets/thumb_figure/thumb_pmp_74.png" alt="drawing" width="300"/>  | \`E_LSCM\` = ∑_T A_T‖M_T v_T - [0 -1<br> 1  0] M_T u_T‖² <br> where <br> v_i ∈ ℝ^3 <br> u_i ∈ ℝ^3 <br> M_i ∈ ℝ^(2×3) <br> A_i ∈ ℝ |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_154.png" alt="drawing" width="300"/>  | ∑_i f_i²p_i - (∑_i f_i p_i)²<br> where<br> f_i ∈ ℝ<br>   p_i ∈ ℝ<br>   |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_208.png" alt="drawing" width="300"/>  | \`I(X;Y)\` = ∑_i ∑_j x_j p_i,j log_2(p_i,j/∑_k x_k p_i,k)<br> where<br> x ∈ ℝ^n<br> p ∈ ℝ^(m×n) |
-|  <img src="assets/thumb_figure/thumb_convex_optimization_220.png" alt="drawing" width="300"/>  | \`L(x,v)\` = xᵀWx + ∑_i v_i(x_i²-1) <br> where <br> x ∈ ℝ^n <br> W ∈ ℝ^(n×n) <br> v ∈ ℝ^n |
+|  <img src="assets/thumb_figure/thumb_convex_optimization_220.png" alt="drawing" width="300"/>  | \`L(x,ν)\` = xᵀWx + ∑_i ν_i(x_i²-1) <br> where <br> x ∈ ℝ^n <br> W ∈ ℝ^(n×n) <br> ν ∈ ℝ^n |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_276.png" alt="drawing" width="300"/>  | min_(x ∈ ℝ^n) ∑_i ‖A_i x + b_i‖ + (1/2)‖x-\`x₀\`‖²<br> where<br> A_i ∈ ℝ^(m × n)  <br> \`x₀\` ∈ ℝ^n  <br> b_i ∈ ℝ^m   |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_384.png" alt="drawing" width="300"/>  | y_i = a_iᵀ x + w_i <br> x̂ = (∑_i a_i a_iᵀ)⁻¹ ∑_i y_i a_i<br> where<br> a_i ∈ ℝ^n: the measurement vectors  <br> w_i ∈ ℝ: measurement noise <br> x ∈ ℝ^n: original vector  |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_650.png" alt="drawing" width="300"/>  | [A⁻¹+A⁻¹BS⁻¹BᵀA⁻¹   -A⁻¹BS⁻¹<br>    -S⁻¹BᵀA⁻¹           S⁻¹]<br> where<br> A ∈ ℝ^(4×4) <br> B ∈ ℝ^(4×4) <br> S ∈ ℝ^(4×4)  |
