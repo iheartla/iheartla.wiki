@@ -1,6 +1,6 @@
 | Formula   | I❤️LA input|   
 |--- |---| 
-|  <img src="assets/thumb_figure/thumb_pmp_32.png" alt="drawing" width="50%"/>  | \`T₁\` = 1/sqrt(2)U[0 0 0 <br>        0 0 -1 <br>      0 1 0]Vᵀ <br>where <br>U ∈ ℝ^(3×3) <br> V ∈ ℝ^(3×3) <br> | 
+|  <img src="assets/thumb_figure/thumb_pmp_32.png" alt="drawing" width="300"/>  | \`T₁\` = 1/sqrt(2)U[0 0 0 <br>        0 0 -1 <br>      0 1 0]Vᵀ <br>where <br>U ∈ ℝ^(3×3) <br> V ∈ ℝ^(3×3) <br> | 
 |  <img src="assets/thumb_figure/thumb_pmp_41.png" alt="drawing" width="200"/>  | s | 
 |  <img src="assets/thumb_figure/thumb_pmp_42.png" alt="drawing" width="200"/>  | s |
 |  <img src="assets/thumb_figure/thumb_pmp_74.png" alt="drawing" width="200"/>  | s |
