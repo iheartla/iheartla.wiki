@@ -1,7 +1,6 @@
 | Formula   | I❤️LA input|   
 |--- |---| 
-|  <img src="assets/thumb_figure/thumb_pmp_32.png" alt="drawing" width="300"/>  | from trigonometry: sin, cos
-\`x(θ, ϕ)\` = [Rcos(θ)cos(ϕ)<br> Rsin(θ)cos(ϕ)<br> Rsin(ϕ)]<br>where<br>ϕ ∈ ℝ : angle between 0 and 2π<br>θ ∈ ℝ : angle between -π/2 and π/2<br>R ∈ ℝ : the radius of the sphere| 
+|  <img src="assets/thumb_figure/thumb_pmp_32.png" alt="drawing" width="300"/>  | from trigonometry: sin, cos <br> \`x(θ, ϕ)\` = [Rcos(θ)cos(ϕ)<br> Rsin(θ)cos(ϕ)<br> Rsin(ϕ)]<br>where<br>ϕ ∈ ℝ : angle between 0 and 2π<br>θ ∈ ℝ : angle between -π/2 and π/2<br>R ∈ ℝ : the radius of the sphere| 
 |  <img src="assets/thumb_figure/thumb_pmp_41.png" alt="drawing" width="300"/>  | \`xᵢ\` = T_*,1<br> \`xⱼ\` = T_*,2<br> \`xₖ\` = T_*,3<br> \`n(T)\` = (\`xⱼ\`-\`xᵢ\`)×(\`xₖ\`-\`xᵢ\`)/‖(\`xⱼ\`-\`xᵢ\`)×(\`xₖ\`-\`xᵢ\`)‖<br> where<br> T ∈ ℝ^(3×3) | 
 |  <img src="assets/thumb_figure/thumb_pmp_42.png" alt="drawing" width="300"/>  | \`n(v)\` = (∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i))/‖∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i)‖<br> where<br> T_i ∈ ℝ^(3×3)<br> α_i ∈ ℝ<br> \`N₁(v)\` ∈ {ℤ}<br> n: ℝ^(3×3) → ℝ^3 |
 |  <img src="assets/thumb_figure/thumb_pmp_74.png" alt="drawing" width="300"/>  | \`E_LSCM\` = ∑_T A_T‖M_T v_T - [0 -1<br> 1  0] M_T u_T‖² <br> where <br> v_i ∈ ℝ^3 <br> u_i ∈ ℝ^3 <br> M_i ∈ ℝ^(2×3) <br> A_i ∈ ℝ |
