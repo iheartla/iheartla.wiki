@@ -10,7 +10,9 @@ where
 b: ℝ^n
 A: ℝ^(n × n)
 ``` 
-
+# Next steps
 [Formula demos](demos) displays many formula and I❤️LA implementation side-by-side.
+
 [Gallery](Gallery) shows each formula in detail including the output C++, Python and Latex code.
-[Basics](Basics) is the next step to go into the details of I❤️LA grammar.
+
+[Basics](Basics) will go into the details of I❤️LA grammar.
