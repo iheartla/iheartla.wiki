@@ -15,7 +15,7 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ∂ | \par |Derivative operator in integral| 
 |  ᵀ |  \T | Transpose operator  | 
 |  ∅ |  \emp | Empty parameters  | 
-|  → |   \to | Definition for function  |
+|  → |   \arr | Definition for function  |
 |  ∞ |   \inf | Subscript for norm  |
 | ≤ ≥ ± ≠ ∈ ∉ ÷|  \le \ge \nplus \ne \in \notin \div |  Binary operator  |
 | 𝟙 |  \num1 | Number matrix  | 
