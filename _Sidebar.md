@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [QuickStart](QuickStart)
-- [Demos](Demos)
+- [Formula demos](Demos)
 - [Gallery](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
 
 ## Grammar
