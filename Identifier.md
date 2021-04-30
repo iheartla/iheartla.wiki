@@ -1,3 +1,10 @@
+The following identifiers are all valid: the second one consists of multiple characters, the third one uses Backtick to wrap special characters ```_``` and ```^```.
+```
+a = 1
+abc = 2
+`s_d^` = 3
+```
+
 Identifiers are used in two ways, with or without subscripts. 
 # Identifier without subscripts
 Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks, but they can't start with a digit.
