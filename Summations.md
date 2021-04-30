@@ -29,3 +29,7 @@ A_k:scalar
 a:scalar
 ```
 The output code for summation is in [Subscript](Example-Subscript) page.
+
+# If conditions
+
+If statement is used in summation or sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```. 
