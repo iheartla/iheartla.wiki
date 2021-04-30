@@ -30,6 +30,16 @@ where
 A: ℝ^(n × n)
 ``` 
 
+It's also convenient to define a sparse matrix, we can specify the dimensions and the value directly. The following example uses defines a ```n×n``` sparse matrix ```A```, it has value 1 for positions in a 2 dimension set ```E```.
+```
+A_i,j = { 1 if (i,j) ∈ E
+          0 otherwise
+
+where
+
+A: ℝ^(n × n)
+E: {ℤ²}
+```
 
 
 # Next steps
