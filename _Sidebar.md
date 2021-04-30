@@ -3,8 +3,8 @@
 - [Home](Home)
 - [Installation](Installation)
 - [QuickStart](QuickStart)
-- [Gallery](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
 - [Demos](Demos)
+- [Gallery](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
 
 ## Grammar
 
