@@ -1,24 +1,24 @@
 We use many unicode symbols in our grammar. Here we list all of them and show where they are used.
 | Symbol   | Description | How to type |   
 |--- |---|---| 
-|  ×  | Separator among parameters in function or between dimension in matrix definition  | \x |
-|  π  | Math PI  |  \pi |
-|  ℝ  | Real type  |   \R |
-|  ℤ  | Integer type  |   \Z |
-|  ∘  | Hadamard product operator  |  \had | 
-|  ⊗ | Kronecker product operator  |  \kro | 
-|  ⋅ | Dot product operator  |   \dot |
-| ⟨ ⟩ | Inner product operator  |   \x |
-|  ∑ | Summation operator  |   \x |
-|  ‖ | Norm operator  |   \x |
-|  ∫ | Integral operator  |  \x |
-|  ∂ | Derivative operator in integral|   \x |
-|  ᵀ | Transpose operator  |   \x |
-|  ∅ | Empty parameters  |  \x |
-|  → | Definition for function  |  \x |
-|  ∞ | Subscript for norm  |  \x |
-| ≤ ≥ ± ≠ ∈ ∉ ÷| Binary operator  |  \x |
-| 𝟙 | Number matrix  |  \x |
-|  ⁻¹ | Inverse operator  |  \x |
-|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Superscript numbers|\x |
-|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| Subscript numbers|\x |
+|  ×  | \x  | Separator among parameters in function or between dimension in matrix definition |
+|  π  |   \pi | Math PI  |
+|  ℝ  |   \R | Real type  |
+|  ℤ  |   \Z | Integer type  | 
+|  ∘  | \had |  Hadamard product operator  | 
+|  ⊗ |  \kro | Kronecker product operator  |  
+|  ⋅ |   \dot | Dot product operator  | 
+| ⟨ ⟩ |   \x |  Inner product operator  |
+|  ∑ |  \sum |Summation operator  |  
+|  ‖ | \x | Norm operator  |  
+|  ∫ | \int |Integral operator  | 
+|  ∂ | \der |Derivative operator in integral| 
+|  ᵀ |  \T | Transpose operator  | 
+|  ∅ |  \emp | Empty parameters  | 
+|  → |   \inf | Definition for function  |
+|  ∞ |   \x | Subscript for norm  |
+| ≤ ≥ ± ≠ ∈ ∉ ÷|  \x |  Binary operator  |
+| 𝟙 |  \x | Number matrix  | 
+|  ⁻¹ |  \x | Inverse operator  | 
+|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```|\s0 \s1 \s9 | Superscript numbers|
+|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| \u0 \u1 \u9 | Subscript numbers|
