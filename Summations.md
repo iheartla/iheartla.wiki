@@ -33,3 +33,4 @@ The output code for summation is in [Subscript](Example-Subscript) page.
 # If conditions
 
 If statement is used in summation or sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```. 
+In addition to the usual operators, a special operator ```±``` can also be used in expression that belongs to an if condition.
