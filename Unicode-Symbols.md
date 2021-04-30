@@ -9,6 +9,7 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ⊗ |  \kro | Kronecker product operator  |  
 |  ⋅ |   \dot | Dot product operator  | 
 | ⟨ ⟩ |   \linner \rinner |  Inner product operator  |
+| √ |   \sqrt|  Square root operator  |
 |  ∑ |  \sum |Summation operator  |  
 |  ‖ | \dbl | Norm operator  |  
 |  ∫ | \int |Integral operator  | 
