@@ -1,5 +1,5 @@
 We use many unicode symbols in our grammar. Here we list all of them and show where they are used.
-| Symbol   | How to type (Space in the end) |   Description | 
+| Symbol   | How to type <br>(There is a space in the end) |   Description | 
 |--- |---|---| 
 |  ×  | \x  | Separator among parameters in function or between dimension in matrix definition |
 |  π  |   \pi | Math PI  |
