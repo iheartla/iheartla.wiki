@@ -1,24 +1,24 @@
 We use many unicode symbols in our grammar. Here we list all of them and show where they are used.
-| Symbol   | Description |   
-|--- |---| 
-|  ×  | Separator among parameters in function or between dimension in matrix definition  | 
-|  π  | Math PI  |   
-|  ℝ  | Real type  |   
-|  ℤ  | Integer type  |   
-|  ∘  | Hadamard product operator  |   
-|  ⊗ | Kronecker product operator  |   
-|  ⋅ | Dot product operator  |   
-| ⟨ ⟩ | Inner product operator  |   
-|  ∑ | Summation operator  |   
-|  ‖ | Norm operator  |   
-|  ∫ | Integral operator  |  
-|  ∂ | Derivative operator in integral|   
-|  ᵀ | Transpose operator  |   
-|  ∅ | Empty parameters  |  
-|  → | Definition for function  |  
-|  ∞ | Subscript for norm  |  
-| ≤ ≥ ± ≠ ∈ ∉ ÷| Binary operator  |  
-| 𝟙 | Number matrix  |  
-|  ⁻¹ | Inverse operator  |  
-|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Superscript numbers|
-|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| Subscript numbers|
+| Symbol   | Description | How to type |   
+|--- |---|---| 
+|  ×  | Separator among parameters in function or between dimension in matrix definition  | \x |
+|  π  | Math PI  |  \pi |
+|  ℝ  | Real type  |   \R |
+|  ℤ  | Integer type  |   \Z |
+|  ∘  | Hadamard product operator  |  \had | 
+|  ⊗ | Kronecker product operator  |  \kro | 
+|  ⋅ | Dot product operator  |   \dot |
+| ⟨ ⟩ | Inner product operator  |   \x |
+|  ∑ | Summation operator  |   \x |
+|  ‖ | Norm operator  |   \x |
+|  ∫ | Integral operator  |  \x |
+|  ∂ | Derivative operator in integral|   \x |
+|  ᵀ | Transpose operator  |   \x |
+|  ∅ | Empty parameters  |  \x |
+|  → | Definition for function  |  \x |
+|  ∞ | Subscript for norm  |  \x |
+| ≤ ≥ ± ≠ ∈ ∉ ÷| Binary operator  |  \x |
+| 𝟙 | Number matrix  |  \x |
+|  ⁻¹ | Inverse operator  |  \x |
+|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Superscript numbers|\x |
+|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| Subscript numbers|\x |
