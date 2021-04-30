@@ -21,7 +21,7 @@ b: ℝ^n
 A: ℝ^(n × n)
 ``` 
 
-If we want to calculate the sum value for each row in a matrix ```A``` and save the result to a vector, I❤️LA needs only one statement to do this.
+If we want to calculate the sum value for each row in a matrix ```A``` and save the result to a sequence, I❤️LA needs only one statement to do this.
 ```
 x_i = sum_j A_ij
 
