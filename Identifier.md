@@ -1,4 +1,4 @@
-The following identifiers are all valid: the second one consists of multiple characters, the third one uses Backtick to wrap special characters ```_``` and ```^```.
+The following identifiers are all valid: the second one consists of multiple characters, the third one uses backtick to wrap special characters ```_``` and ```^```.
 ```
 a = 1
 abc = 2
