@@ -1,6 +1,6 @@
 Formula implemented in I❤️LA are designed to look similar to how they would be written on a chalkboard. 
 
-If we need to multiply two matrices ```A``` and ```B```, it's easy to do that by I❤️LA as follows.
+A multiplication of two matrices ```A``` and ```B``` by I❤️LA is as easy as follows.
 ```
 c = A B
 
