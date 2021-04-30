@@ -1,5 +1,15 @@
 Formula implemented in I❤️LA are designed to look similar to how they would be written on a chalkboard. 
 
+If we need to multiply two matrices ```A``` and ```B```, it's easy to do that by I❤️LA as follows.
+```
+c = A B
+
+where
+
+A: ℝ^(2 × 3)
+B: ℝ^(3 × 2)
+``` 
+
 Assume we need to solve a linear equation ```Ax = b``` where ```A``` is a ```n×n``` matrix and ```b``` is a n vector. We can solve ```x``` by I❤️LA as follows.
   
 ```
