@@ -43,7 +43,7 @@ E: {ℤ²}
 
 
 # Next steps
-[Formula demos](demos) displays many formula and I❤️LA implementation side-by-side.
+[Formula demos](demos) displays many formula and I❤️LA implementation side-by-side, you can copy the code directly.
 
 [Gallery](Gallery) shows each formula in detail including the description, the output C++, Python and Latex code.
 
