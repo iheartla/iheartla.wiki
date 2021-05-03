@@ -47,4 +47,4 @@ E: {ℤ²}
 # Next steps
 [Formula demos](demos) displays many formulas and their I❤️LA implementations side-by-side. You can copy the I❤️LA code directly. The [Gallery](Gallery)  shows more details about each of these formulas, including the papers they come from and the output C++, Python and Latex code.
 
-[Basics](Basics) goes into details of I❤️LA grammar.
+[Basics](Basics) goes into more details about I❤️LA programs.
