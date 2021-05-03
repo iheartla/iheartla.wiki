@@ -2,7 +2,7 @@
 |--- |---| 
 |  <img src="assets/thumb_figure/thumb_pmp_32.png" alt="drawing" width="300"/>  | <pre>from trigonometry: sin, cos<br>\`x(θ, ϕ)\` = [Rcos(θ)cos(ϕ)<br>             Rsin(θ)cos(ϕ)<br>             Rsin(ϕ)]<br><br>where<br><br>ϕ ∈ ℝ : angle between 0 and 2π<br>θ ∈ ℝ : angle between -π/2 and π/2<br>R ∈ ℝ : the radius of the sphere</pre>| 
 |  <img src="assets/thumb_figure/thumb_pmp_41.png" alt="drawing" width="300"/>  |<pre>\`xᵢ\` = T_\*,1 <br>\`xⱼ\` = T_\*,2 <br>\`xₖ\` = T_\*,3<br>\`n(T)\` = (\`xⱼ\`-\`xᵢ\`)×(\`xₖ\`-\`xᵢ\`)/‖(\`xⱼ\`-\`xᵢ\`)×(\`xₖ\`-\`xᵢ\`)‖<br> <br>where<br><br>T ∈ ℝ^(3×3) </pre>| 
-|  <img src="assets/thumb_figure/thumb_pmp_42.png" alt="drawing" width="300"/>  | \`n(v)\` = (∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i))/‖∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i)‖<br> <br>where<br><br> T_i ∈ ℝ^(3×3)<br> α_i ∈ ℝ<br> \`N₁(v)\` ∈ {ℤ}<br> n: ℝ^(3×3) → ℝ^3 |
+|  <img src="assets/thumb_figure/thumb_pmp_42.png" alt="drawing" width="300"/>  |<pre>\`n(v)\` = (∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i))/‖∑_(i for i ∈ \`N₁(v)\`) α_i n(T_i)‖<br> <br>where<br><br>T_i ∈ ℝ^(3×3)<br>α_i ∈ ℝ<br>\`N₁(v)\` ∈ {ℤ}<br>n: ℝ^(3×3) → ℝ^3</pre> |
 |  <img src="assets/thumb_figure/thumb_pmp_74.png" alt="drawing" width="300"/>  |<pre>\`E_LSCM\` = ∑_T A_T‖M_T v_T - [0 -1<br>                              1  0] M_T u_T‖² <br> <br>where<br> <br>v_i ∈ ℝ^3 <br>u_i ∈ ℝ^3 <br>M_i ∈ ℝ^(2×3) <br>A_i ∈ ℝ</pre> |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_154.png" alt="drawing" width="300"/>  | ∑_i f_i²p_i - (∑_i f_i p_i)²<br> <br>where<br><br> f_i ∈ ℝ<br>   p_i ∈ ℝ<br>   |
 |  <img src="assets/thumb_figure/thumb_convex_optimization_208.png" alt="drawing" width="300"/>  | \`I(X;Y)\` = ∑_i ∑_j x_j p_i,j log_2(p_i,j/∑_k x_k p_i,k)<br> <br>where<br><br> x ∈ ℝ^n<br> p ∈ ℝ^(m×n) |
