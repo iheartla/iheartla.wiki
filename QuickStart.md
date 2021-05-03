@@ -1,3 +1,5 @@
+new
+
 Formula implemented in I❤️LA are designed to look similar to how they would be written on a chalkboard. 
 
 Multiplying two matrices ```A``` and ```B``` in I❤️LA is as easy as:
@@ -10,7 +12,7 @@ A: ℝ^(2 × 3)
 B: ℝ^(3 × 2)
 ``` 
 
-Assume we need to solve a linear equation ```Ax = b``` where ```A``` is a ```n×n``` matrix and ```b``` is a n vector. We can solve ```x``` by I❤️LA as follows.
+Suppose you want to solve a linear system of equations ```Ax = b``` where ```A``` is an ```n×n``` matrix and ```b``` is an n-vector. You can solve for ```x``` in I❤️LA as follows.
   
 ```
 x = A⁻¹b
@@ -21,7 +23,7 @@ b: ℝ^n
 A: ℝ^(n × n)
 ``` 
 
-If we want to calculate the summation for each row in a matrix ```A``` and save the result to a sequence, I❤️LA needs only one statement.
+In I❤️LA, to sum each row of a matrix ```A``` and store the result as a sequence of vectors, you could write:
 ```
 x_i = sum_j A_i,j
 
@@ -30,7 +32,7 @@ where
 A: ℝ^(n × n)
 ``` 
 
-The following example defines a ```n×n``` sparse matrix ```A``` with dimensions ```n×n```, it has value 1 for positions in a 2 dimension set ```E```.
+The following example defines an ```n×n``` sparse matrix ```A``` with 1 at elements from a set ```E``` of pairs of integers:
 ```
 A_i,j = { 1 if (i,j) ∈ E
           0 otherwise
