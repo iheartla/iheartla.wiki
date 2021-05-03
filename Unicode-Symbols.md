@@ -20,6 +20,6 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ∞ |   \inf | Subscript for norm  |
 | ≤ ≥ ± ≠ ∈ ∉ ÷|  \le \ge \nplus \ne \in \notin \div |  Binary operator  |
 | 𝟙 |  \num1 | Number matrix  | 
-|  ⁻¹ |  \s-1 | Inverse operator  | 
-|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```|\s0 \s1 \s2 \s3 \s4 \s5 \s6 \s7 \s8 \s9 | Superscript numbers|
-|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| \u0 \u1 \u2 \u3 \u4 \u5 \u6 \u7 \u8 \u9 | Subscript numbers|
+|  ⁻¹ |  \^-1 | Inverse operator  | 
+|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```|\^0 \^1 \^2 \^3 \^4 \^5 \^6 \^7 \^8 \^9 | Superscript numbers|
+|```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| \_0 \_1 \_2 \_3 \_4 \_5 \_6 \_7 \_8 \_9 | Subscript numbers|
