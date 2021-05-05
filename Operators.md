@@ -1,3 +1,14 @@
+# Quickstart
+In the following example, ```a``` is the power of a norm value. ```b``` is the inner product of two ```P``` vectors.
+```
+a = ‖T‖²
+b = ⟨P, P⟩
+
+where
+
+T: ℝ^(2×2): a matrix
+P: ℝ^2: a matrix
+```
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
 
 # Power
