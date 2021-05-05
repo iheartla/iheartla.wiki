@@ -1,5 +1,5 @@
 # Quickstart
-The following example shows how to call the two builtin functions: ```exp``` which can be called directly and ```sin``` which must be imported.
+The following example shows how to call the builtin functions: ```exp``` which can be called directly and ```sin``` which must be imported.
 ```
 from trigonometry: sin
 
