@@ -1,6 +1,15 @@
+# Quickstart
+The following example shows the declarations for different types in the parameter block.
+```
+a: ℝ : a real number
+b: ℤ : an integer
+c: ℝ^4: a vector
+```
+
+# Grammar
 I❤️LA supports six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Function``` and ```Sequence```.
 
-# Scalar
+## Scalar
 Scalar is be defined as follows.
 ```
 scalar_type = 'scalar' | 'ℝ' | 'ℤ';
@@ -13,7 +22,7 @@ a: scalar : a scalar value
 b: ℝ : a real number
 c: ℤ : an integer
 ```
-# Vector
+## Vector
 Vector is be defined as follows.
 ```
 vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
@@ -29,7 +38,7 @@ A: vector(n) : a vector with real type
 B: ℝ^(n) : a vector with real value 
 C: ℤ^n : a vector with integers
 ```
-# Matrix
+## Matrix
 Matrix is be defined as follows.
 ```
 matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
@@ -45,7 +54,7 @@ B: ℝ^(n × n) : a matrix with real value
 C: ℤ^(n × n) : a matrix with integers
 ```
 
-# Set
+## Set
 Set is be defined as follows.
 ```
 set_type
@@ -62,7 +71,7 @@ a: { ℝ × ℝ } : a 2 dimensional set with real type
 b: { ℤ^2 }: a 2 dimensional set with int type
 c: { ℤ² } : a 2 dimensional set with int type
 ```
-# Sequence
+## Sequence
 We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifier with subscript to specify a sequence.
 
 The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
@@ -77,5 +86,5 @@ E_k: ℤ -> ℤ : a sequence of function
 ```
 
 
-# Function
+## Function
 The grammar for function is defined in [Functions](Functions) and [Builtin Functions](Builtin-Functions) pages
