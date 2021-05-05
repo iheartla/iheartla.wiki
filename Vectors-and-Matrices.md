@@ -108,7 +108,7 @@ Q: ℝ ^ (2 × 2): a matrix
 ```
 We do the dimension inference based on each row or each column. In the above example, since ```P``` is a ```2×2``` matrix, we know all the elements in the first row should be a matrix with ```2``` rows and all the elements in the first column should be a matrix with ```2``` columns. Similarly, by the dimension of ```Q```, we can finally infer the dimensions of the lifted matrix for ```0``` and ```1```, they are both regarded as a ```2×2``` matrix with all the elements be ```0``` or ```1```. Finally we know ```S``` is a ```4×4``` matrix.
 
-# Number matrix
+## Number matrix
 Number matrix is defined as follows.
 ```
 number_matrix
@@ -133,7 +133,7 @@ A: ℝ ^ (2 × 2): a matrix
 ```
 Here ```I_2``` represents a ```2×2``` identity matrix and ```I``` is an identity matrix with unknown dimensions. Based on ```A``` and ```I_2```, we can lift ```2``` and ```I``` to ```2×2``` matrices.
 
-# Conditional matrix and diagonal matrix
+## Conditional matrix and diagonal matrix
 ```
 sparse_matrix
     = '{' {hspace} sparse_if_conditions
