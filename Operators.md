@@ -14,9 +14,9 @@ T: ℝ^(2×2): a matrix
 P: ℝ^2: a vector
 Q: ℝ^2: a vector
 ```
+# Grammar
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
 
-# Grammar
 ## Power
 We use two special rules to differentiate transpose and inverse matrix from the normal power.
 ```
