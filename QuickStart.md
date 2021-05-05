@@ -1,5 +1,3 @@
-new
-
 Formula implemented in I❤️LA are designed to look similar to how they would be written on a chalkboard. 
 
 Multiplying two matrices ```A``` and ```B``` in I❤️LA is as easy as:
