@@ -55,7 +55,7 @@ vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {
 The ```expression``` here can be scalar or vector. 
 
 
-## Dense matrix
+## Block matrix
 The grammar for dense matrix is as follows.
 ```
 matrix = '[' {hspace} rows {hspace} ']' | '⎡' {hspace} rows {hspace} '⎦';
@@ -133,7 +133,7 @@ A: ℝ ^ (2 × 2): a matrix
 ```
 Here ```I_2``` represents a ```2×2``` identity matrix and ```I``` is an identity matrix with unknown dimensions. Based on ```A``` and ```I_2```, we can lift ```2``` and ```I``` to ```2×2``` matrices.
 
-# Sparse matrix
+# Conditional matrix and diagonal matrix
 ```
 sparse_matrix
     = '{' {hspace} sparse_if_conditions
