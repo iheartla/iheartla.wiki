@@ -1,8 +1,21 @@
+# Quickstart
+The following example shows how to call the two builtin functions: ```exp``` which can be called directly and ```sin``` which must be imported.
+```
+from trigonometry: sin
+
+c = sin(a) + exp(b)
+
+where
+
+a ∈ ℝ
+b ∈ ℝ
+```
+# Grammar
 There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. 
 
 We categorize them into two types: functions that can be called ```directly``` or functions that require an ```import directive```.
 
-# Functions that can be called directly
+## Functions that can be called directly
 
 Some functions are too common that there's no need to put them into a separate package. Here is the list of them.
 ```
@@ -13,7 +26,7 @@ sqrt_func = 'sqrt' '(' {hspace} expression {hspace} ')'
 ```
 The parameter for all the four functions can only be ```scalar value```.
 
-# Functions that need an import directive
+## Functions that need an import directive
 
 For now, we only support two libraries: ```trigonometry``` and ```linearalgebra```. Here is the list of functions in ```trigonometry```:
 ```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```. Here is the list of functions in ```linearalgebra ```: ```trace``` or ```tr```, ```diag```, ```vec```, ```det```, ```rank``` and ```inv```.
