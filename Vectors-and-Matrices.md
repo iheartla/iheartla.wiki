@@ -1,4 +1,3 @@
-Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
 # Quickstart
 ## Vector
 In the following example, ```a```  is a vector with size 3 and ```b``` is a vector with size ```4```.
@@ -7,6 +6,16 @@ a = (1, 2, 3)
 b = (a, 4)
 ```
 ## Matrix: element-wise Declaration
+The following example defines matrix ```C``` as the addition of ```A``` and ```B```.
+```
+C_ij = A_ij + B_ij
+
+where
+
+A: ℝ^(n × n) 
+B: ℝ^(n × n) 
+```
+## Matrix: Block-wise Declaration
 In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
 ```
 a = [1 2
@@ -14,7 +23,7 @@ a = [1 2
 b = [1 2; 3 4]
 ```
 ## Matrix: conditional Declaration
-We've already seen this in   
+We've already seen this in [QuickStart](QuickStart). The following example defines an ```n×n``` sparse matrix ```A``` with 1 at elements from a set ```E``` of pairs of integers.  
 ```
 A_i,j = { 1 if (i,j) ∈ E
           0 otherwise
@@ -24,15 +33,29 @@ where
 A: ℝ^(n × n)
 E: {ℤ²} 
 ```
+## Matrix: Diagonal Declaration
+The following example defines an ```n×n``` diagonal sparse matrix ```B```.
+```
+B_i,i = A_i,i
 
-## Diagonal Declaration
+where
+
+A: ℝ^(n × n) 
+```
 
 
-## Block-wise Declaration
+
+# Grammar
+Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
+## vector
+The grammar for vector is as follows.
+```
+vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
+```
+The ```expression``` here can be scalar or vector. 
 
 
-
-# Dense matrix
+## Dense matrix
 The grammar for dense matrix is as follows.
 ```
 matrix = '[' {hspace} rows {hspace} ']' | '⎡' {hspace} rows {hspace} '⎦';
@@ -147,11 +170,3 @@ where
 A ∈ ℝ^(n×n) 
 ```
 The output code related to matrix is in [Matrix](Example-Matrix)  page.
-
-# Grammar
-## vector
-The grammar for vector is as follows.
-```
-vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
-```
-The ```expression``` here can be scalar or vector. 
