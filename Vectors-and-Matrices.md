@@ -5,7 +5,7 @@ In the following example, ```a```  is a vector with size ```3``` and ```b``` is 
 a = (1, 2, 3)
 b = (a, 4)
 ```
-## Matrix: element-wise Declaration
+## Matrix: element-wise declaration
 The following example defines matrix ```C``` as the addition of ```A``` and ```B```.
 ```
 C_ij = A_ij + B_ij
@@ -15,14 +15,14 @@ where
 A: ℝ^(n × n) 
 B: ℝ^(n × n) 
 ```
-## Matrix: Block-wise Declaration
+## Matrix: block-wise declaration
 In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
 ```
 a = [1 2
      3 4]
 b = [1 2; 3 4]
 ```
-## Matrix: conditional Declaration
+## Matrix: conditional declaration
 We've already seen this in [QuickStart](QuickStart). The following example defines an ```n×n``` sparse matrix ```A``` with 1 at elements from a set ```E``` of pairs of integers.  
 ```
 A_i,j = { 1 if (i,j) ∈ E
@@ -33,7 +33,7 @@ where
 A: ℝ^(n × n)
 E: {ℤ²} 
 ```
-## Matrix: Diagonal Declaration
+## Matrix: diagonal declaration
 The following example defines an ```n×n``` diagonal sparse matrix ```B```.
 ```
 B_i,i = A_i,i
