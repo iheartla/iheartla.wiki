@@ -22,6 +22,8 @@ Unicode modifiers are supported, so you can also write:
 ū = (0,1)
 ```
 
+Identifiers can also appear with [subscripts](Identifiers-with-Subscripts).
+
 # Edge cases
 
 
