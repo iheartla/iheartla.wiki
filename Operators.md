@@ -1,5 +1,5 @@
 # Quickstart
-In the following example, ```a``` is the power of a norm value. ```b``` is the inner product of vectors ```P``` and ```Q```. ```c``` is the kronecker product of matrix ```M``` and ```T```.  ```d``` is the transpose of matrix ```M```. ```x``` is the solution for equation ```Tx = P```. 
+In the following example, ```a``` is the power of the norm value for matrix ```T```. ```b``` is the inner product of vectors ```P``` and ```Q```. ```c``` is the kronecker product of matrix ```M``` and ```T```.  ```d``` is the transpose of matrix ```M```. ```x``` is the solution for equation ```Tx = P```. 
 ```
 a = ‖T‖²
 b = ⟨P, Q⟩
