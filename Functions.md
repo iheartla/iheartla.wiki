@@ -1,4 +1,15 @@
-# Function Type
+# Quickstart
+The following example defines two functions ```f``` and ```g```, they both return a ```3×3``` matrix.
+```
+a = f(2) + g()
+
+where 
+
+f ∈ ℝ -> ℝ^(3×3)
+g ∈ ∅ -> ℝ^(3×3)
+```
+# Grammar
+## Function Type
 The definition of function type is as follows.
 ```
 params_separator = ','|';'|'x'|'×';
@@ -20,7 +31,7 @@ g: ℝ^(2) -> ℝ^(2 × 2): a function that takes one vector as parameter and re
 h: scalar, scalar -> ℝ : a function that takes two scalar parameters and returns a scalar
 ```
 
-# Template parameters
+## Template parameters
 Parameters like matrix and vector may have symbols as their dimensions, if the symbols are not defined elsewhere, then such parameters are regarded as ```template parameters```, meaning the input can have any dimension. Otherwise we have to check the dimension be corresponding to other parameters in where block that use the same symbol.
 
 In the following example, the parameter for function ```f``` must have the same dimension as vector ```B```, function call like ```f(B)``` is valid, but ```f(A)``` will cause an error.
@@ -38,7 +49,7 @@ B: ℝ^(n) : a vector with dimension n
 f: ℝ^(k) -> ℝ^(k × k) : a function that takes two scalar parameters and returns a scalar
 ```
 
-# Function Usage
+## Function Usage
 The way to call a function in our language is straightforward.
 ```
 function_operator = func_id '(' {{hspace} expression {{hspace} params_separator {hspace} expression}} {hspace}')';
