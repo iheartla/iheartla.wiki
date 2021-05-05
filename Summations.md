@@ -1,3 +1,12 @@
+# Quickstart
+
+The sum over all items in matrix ```A``` can be implemented as follows
+```
+a = sum_i sum_j A_ij
+
+A ∈ ℝ^(3×3)
+```
+# Grammar
 Summation is easy to use in our language.
 ```
 sum_operator
@@ -30,7 +39,7 @@ a:scalar
 ```
 The output code for summation is in [Subscript](Example-Subscript) page.
 
-# If conditions
+## If conditions
 
 If statement is used in summation or sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```. 
 
