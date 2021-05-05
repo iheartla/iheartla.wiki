@@ -6,16 +6,26 @@ In the following example, ```a```  is a vector with size 3 and ```b``` is a vect
 a = (1, 2, 3)
 b = (a, 4)
 ```
-## Element-wise Declaration
-In the following example, ```a``` and ```b``` are the same ```2x2``` matrix 
+## Matrix: element-wise Declaration
+In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
 ```
 a = [1 2
      3 4]
 b = [1 2; 3 4]
 ```
+## Matrix: conditional Declaration
+In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
+```
+G_ij = { P_ij + J_ij  if  ( i , j ) ∈ E
+         0            otherwise
 
-## Conditional Declaration
+where
 
+G: ℝ ^ (10 × 10): a matrix
+P: ℝ ^ (4 × 4): a matrix
+J: ℝ ^ (4 × 4): a matrix
+E: { ℤ × ℤ } 
+```
 
 ## Diagonal Declaration
 
