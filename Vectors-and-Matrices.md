@@ -1,14 +1,29 @@
 Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
-# Vector
-The grammar for vector is as follows.
-```
-vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
-```
-The ```expression``` here can be scalar or vector. In the following example, ```b``` is a new vector with size as ```4```.
+# Quickstart
+## Vector
+In the following example, ```a```  is a vector with size 3 and ```b``` is a vector with size ```4```.
 ```
 a = (1, 2, 3)
 b = (a, 4)
 ```
+## Element-wise Declaration
+In the following example, ```a``` and ```b``` are the same ```2x2``` matrix 
+```
+a = [1 2
+     3 4]
+b = [1 2; 3 4]
+```
+
+## Conditional Declaration
+
+
+## Diagonal Declaration
+
+
+## Block-wise Declaration
+
+
+
 # Dense matrix
 The grammar for dense matrix is as follows.
 ```
@@ -124,3 +139,11 @@ where
 A ∈ ℝ^(n×n) 
 ```
 The output code related to matrix is in [Matrix](Example-Matrix)  page.
+
+# Grammar
+## vector
+The grammar for vector is as follows.
+```
+vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
+```
+The ```expression``` here can be scalar or vector. 
