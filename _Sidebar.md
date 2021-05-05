@@ -9,7 +9,8 @@
 ## Grammar
 
 - [Basics](Basics)
-- [Identifiers](Identifier) 
+- [Identifiers](Identifier)
+- [Identifiers with Subscripts](Identifier-with-Subscripts)
 - [Data Types](Data-Types) 
 - [Vectors and Matrices](Vectors-and-Matrices)
 - [Summations](Summations)
