@@ -34,7 +34,7 @@ A: ℝ^(n × n)
 E: {ℤ²} 
 ```
 ## Matrix: diagonal declaration
-The following example defines an ```n×n``` diagonal sparse matrix ```B```.
+The following example defines a ```n×n``` diagonal sparse matrix ```B```.
 ```
 B_i,i = A_i,i
 
