@@ -1,5 +1,6 @@
-We use many unicode symbols in our grammar. Here we list all of them and show where they are used, you can copy them directly.
-| Symbol   | How to type in the GUI <br>(There is a space <br>in the end) |   Description | 
+We use many Unicode symbols in our grammar. It makes the math looks neater. Here are all of the symbols we use and what they mean. In our GUI, you can type an ASCII string that will be replaced with the Unicode character. You can also copy and paste the Unicode symbol directly from this table.
+
+| Symbol   | What to type in our GUI <br>(replacement happens<br>when you press space) |   Description | 
 |--- |---|---| 
 |  ×  | \x  | Separator among parameters in function or between dimension in matrix definition |
 |  π  |   \pi | Math PI  |
