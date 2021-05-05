@@ -14,17 +14,15 @@ a = [1 2
 b = [1 2; 3 4]
 ```
 ## Matrix: conditional Declaration
-In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
+We've already seen this in   
 ```
-G_ij = { P_ij + J_ij  if  ( i , j ) ∈ E
-         0            otherwise
+A_i,j = { 1 if (i,j) ∈ E
+          0 otherwise
 
 where
 
-G: ℝ ^ (10 × 10): a matrix
-P: ℝ ^ (4 × 4): a matrix
-J: ℝ ^ (4 × 4): a matrix
-E: { ℤ × ℤ } 
+A: ℝ^(n × n)
+E: {ℤ²} 
 ```
 
 ## Diagonal Declaration
