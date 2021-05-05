@@ -1,9 +1,13 @@
 # Quickstart
 The following example shows the declarations for different types in the parameter block.
 ```
-a: ℝ : a real number
-b: ℤ : an integer
-c: ℝ^4: a vector
+a ∈ ℝ : a real number
+b ∈ ℤ : an integer
+c ∈ ℝ^n: An n-dimensional real vector
+d ∈ ℝ^(m × n): A non-square matrix
+e ∈ { ℤ² }: A set of pairs of integers
+f ∈ ∅ → ℝ^(3×3): A function with parameters returning a 3×3 matrix
+g_i ∈ ℝ^(n × n): A sequence of square matrix
 ```
 
 # Grammar
