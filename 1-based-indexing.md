@@ -1,3 +1,16 @@
+# Quickstart
+In the following example, ```a``` is the sum value of the first row in matrix ```A```, ```b``` is the second item in vector ```B```.
+```
+a = A_1,1 + A_1,2
+b = B_2
+
+where
+
+A: ℝ^(2×2): a matrix
+B: ℝ^2 : a vector
+```
+
+# Grammar
 I❤️LA uses 1-based indexing. If a parameter is used as an index, we provide a way to let users decide whether it will keep the original indexing from the output language. In the parameter block, we can append an optional keyword ```index``` to the end of data type.
 
 In the following example, ```a```, ```b```, ```c``` will keep the original indexing. If the output language is C++, then they will be used as 0 based indexing. If the output language is Matlab (Support in future), then it's the same as without ```index``` keyword.
