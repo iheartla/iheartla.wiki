@@ -1,12 +1,13 @@
+# Quickstart
 The following identifiers are all valid: the second one consists of multiple characters, the third one uses backtick to wrap special characters ```_``` and ```^```.
 ```
 a = 1
 abc = 2
 `s_d^` = 3
 ```
-
+# Grammar
 Identifiers are used in two ways, with or without subscripts. 
-# Identifier without subscripts
+## Identifier without subscripts
 Identifiers can be composed of a single character or multiple characters or characters wrapped by backticks, but they can't start with a digit.
 
 A single character can be any ascii symbol and symbol from three unicode types: Letter ```lowercase```, ```uppercase``` and ```other```. A single character can also has multiple unicode ```modifier``` symbol.
@@ -35,7 +36,7 @@ z ∈ ℝ
 ```
 
 
-# Identifier with subscripts
+## Identifier with subscripts
 Identifier with subscripts usually represents an item in a vector, matrix or sequence. For now, the maximum count of subscripts is `3` (E.g. ```A_1,2,3``` is valid if ```A``` is defined as a sequence of matrix).
 ```
 identifier_with_subscript = identifier_alone '_' identifier_alone {identifier_alone};
