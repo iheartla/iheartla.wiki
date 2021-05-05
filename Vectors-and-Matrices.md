@@ -47,7 +47,7 @@ A: ℝ^(n × n)
 
 # Grammar
 Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
-## vector
+## Vector
 The grammar for vector is as follows.
 ```
 vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
