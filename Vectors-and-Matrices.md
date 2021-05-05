@@ -1,6 +1,6 @@
 # Quickstart
 ## Vector
-In the following example, ```a```  is a vector with size 3 and ```b``` is a vector with size ```4```.
+In the following example, ```a```  is a vector with size ```3``` and ```b``` is a vector with size ```4```.
 ```
 a = (1, 2, 3)
 b = (a, 4)
