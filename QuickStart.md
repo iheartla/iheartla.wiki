@@ -38,6 +38,7 @@ A_i,j = { 1 if (i,j) ∈ E
 where
 
 A: ℝ^(n × n)
+n: ℤ
 E: {ℤ²}
 ```
 
