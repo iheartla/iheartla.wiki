@@ -1,6 +1,48 @@
 # I❤️LA: Compilable Markdown for Math
 
-I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) and LaTeX from snippets like this:
+I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) and LaTeX. Try entering a simple expression to get started:
+
+```
+5+7
+```
+
+Unlike directly compiled or interpreted languages which might return `12`, I❤️LA returns a compilable function in the target language for this expression. For example, the MATLAB output is a function (by default called `iheartla`) which computes the input expression and returns the result:
+
+```matlab
+function iheartlaResultType = iheartla()
+% iheartlaResultType = iheartla()
+%
+%    5+7
+%    
+    ret = 5 + 7;
+    iheartlaResultType.ret = ret;
+end
+```
+
+Linear algebra is all about [matrices](https://en.wikipedia.org/wiki/Matrix_(mathematics)). In I❤️LA, matrices can be written out as two-dimensional arrays of numbers, just as they would on the chalkboard:
+
+```
+[    8     1     6
+     3     5     7
+     4     9     2]
+```
+
+Targeting C++ with [Eigen](), the output `iheartla` function will be:
+
+```
+iheartlaResultType iheartla()
+{
+    Eigen::Matrix<double, 3, 3> ret_0;
+    ret_0 << 8, 1, 6,
+    3, 5, 7,
+    4, 9, 2;
+    Eigen::Matrix<double, 3, 3> ret = ret_0;
+    return iheartlaResultType(ret);
+}
+```
+
+
+
 
 ```
 ∑_i a_i b_i
