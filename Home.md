@@ -22,9 +22,9 @@ end
 Linear algebra is all about [matrices](https://en.wikipedia.org/wiki/Matrix_(mathematics)). In I❤️LA, matrices can be written out as two-dimensional arrays of numbers, just as they would on the chalkboard:
 
 ```
-[    8     1     6
-     3     5     7
-     4     9     2]
+[8 1 6
+ 3 5 7
+ 4 9 2]
 ```
 
 Targeting C++ with [Eigen](https://eigen.tuxfamily.org/), the output `iheartla` function will be:
