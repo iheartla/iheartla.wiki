@@ -81,6 +81,32 @@ This in turn can be compiled into beautifully typeset matrix:
 
 [[assets/3x3-matrix.png | width=200px]]
 
+Now let's try assigning some data to variable. Just like on the chalkboard, variable names are expected (by default) to be a single character, like `A`:
+
+```I❤️LA
+A = [  1+0.23
+      -7.15
+       4⋅10⁷]
+```
+
+All variables that appear on the left hand side of an equality assignment `=` show up in the return struct. For example, targeting python, this function _returns_ a type 
+
+```python
+class iheartlaResultType:
+    def __init__( self, A):
+        self.A = A
+```
+
+So, in a Python prompt you'd see
+
+```
+>>> output = iheartla()
+>>> output.A
+array([[ 1.23e+00],
+       [-7.15e+00],
+       [ 4.00e+07]])
+```
+
 
 
 ## Previous QuickStart
