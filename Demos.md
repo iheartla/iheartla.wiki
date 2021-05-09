@@ -1,5 +1,5 @@
 | Formula         | I❤️LA input|   
-| ------------- | -----|
+|--------------------------| -----|
 |  <pre><img src="assets/thumb_figure/thumb_convex_optimization_650.png" alt="drawing" width="300"/> </pre> | <pre>[A⁻¹+A⁻¹BS⁻¹BᵀA⁻¹   -A⁻¹BS⁻¹<br>    -S⁻¹BᵀA⁻¹           S⁻¹]<br> <br>where<br><br>A ∈ ℝ^(4×4) <br>B ∈ ℝ^(4×4) <br>S ∈ ℝ^(4×4)</pre>|
 |  <img src="assets/thumb_figure/thumb_convex_optimization_680.png" alt="drawing" width="300"/>  | <pre>[P₁  0 <br> 0   P₃][    L        0 <br>         P₃ᵀCP₂ᵀU⁻¹  -L̃][U  L⁻¹P₁ᵀB <br>                         0     Ũ   ][P₂   0 <br>                                     0    I₄] <br> <br>where<br> <br>P_i ∈ ℝ^(4×4)  <br>B ∈ ℝ^(4×4) <br>C ∈ ℝ^(4×4) <br>L ∈ ℝ^(4×4) <br>L̃ ∈ ℝ^(4×4) <br>U ∈ ℝ^(4×4) <br>Ũ ∈ ℝ^(4×4)</pre> |
 |  <img src="assets/thumb_figure/thumb_analytic_eigensystems_13.png" alt="drawing" width="300"/>  | <pre>\`T₁\` = 1/√2 U[0 0 0 <br>              0 0 -1 <br>              0 1 0]Vᵀ <br><br>where<br> <br>U ∈ ℝ^(3×3) <br>V ∈ ℝ^(3×3) <br></pre>  | 
