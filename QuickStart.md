@@ -107,6 +107,43 @@ array([[ 1.23e+00],
        [ 4.00e+07]])
 ```
 
+Functions start to get interesting when arbitrary input can be provided. Let's write a function that takes as input a 3D vector and outputs that vector scaled by 2:
+
+```I❤️LA
+given 
+A ∈ ℝ³
+
+B = 2 A
+```
+
+Here the `given`-block indicates that `A` is an input variable name and that it is _strictly_ a 3D vector of real numbers. Corresponding compiled function prototypes in c++, python and matlab are:
+
+```c++
+iheartlaResultType iheartla(const Eigen::Matrix<double, 3, 1> & A)
+```
+```python
+def iheartla(A):
+```
+```matlab
+function output = iheartla(A)
+```
+
+Just like on the chalkboard, I❤️LA conducts multiplication by juxtaposition `2 A` or `2A`. Matrix multiplication requires no extra symbols:
+
+```I❤️LA
+given 
+A ∈ ℝ^(3×4)
+B ∈ ℝ^(4×5)
+C ∈ ℝ^(5×2)
+
+D = ABC
+```
+
+I❤️LA code is strongly typed. That means, at compilation time, that the output matrix `D` should be 3×2. For strongly typed targets such as c++, I❤️LA outputs a fixed size matrix:
+
+```cpp
+Eigen::Matrix<double, 3, 2> D = A * B * C;
+```
 
 
 ## Previous QuickStart
