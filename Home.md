@@ -27,9 +27,9 @@ Linear algebra is all about [matrices](https://en.wikipedia.org/wiki/Matrix_(mat
      4     9     2]
 ```
 
-Targeting C++ with [Eigen](), the output `iheartla` function will be:
+Targeting C++ with [Eigen](https://eigen.tuxfamily.org/), the output `iheartla` function will be:
 
-```
+```cpp
 iheartlaResultType iheartla()
 {
     Eigen::Matrix<double, 3, 3> ret_0;
@@ -41,7 +41,7 @@ iheartlaResultType iheartla()
 }
 ```
 
-
+## More quickstart
 
 
 ```
