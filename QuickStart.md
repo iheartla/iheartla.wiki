@@ -157,7 +157,7 @@ C = AᵀB
 
 The output matrix `C` will be m×k.
 
-Let's try writing some buggy code 🐞 and see how I❤️LA can detect math errors. For example, if we try to multiply matrix sizes which don't match:
+Let's try writing some buggy code 🐞 and see how I❤️LA can detect math errors. For example, if we try to sum mismatched matrices:
 
 ```I❤️LA
 given
