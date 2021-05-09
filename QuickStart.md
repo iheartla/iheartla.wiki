@@ -145,6 +145,42 @@ I❤️LA code is strongly typed. That means, at compilation time, that the outp
 Eigen::Matrix<double, 3, 2> D = A * B * C;
 ```
 
+Matrix sizes don't have to be known at compile time (that is, they can be dynamically sized). We can compute the transpose of an arbitrary matrix `A` times a _consistently_ sized matrix `B`.
+
+```I❤️LA
+given
+A ∈ ℝ^(n×m)
+B ∈ ℝ^(n×k)
+
+C = AᵀB
+```
+
+The output matrix `C` will be m×k.
+
+Let's try writing some buggy code 🐞 and see how I❤️LA can detect math errors. For example, if we try to multiply matrix sizes which don't match:
+
+```I❤️LA
+given
+A ∈ ℝ^(2×m)
+B ∈ ℝ^(2×n)
+
+C = A+B
+```
+We'll get an error:
+```
+Error on line 5 at column 5. Dimension mismatch. Can't add matrix(2, m) A and matrix(2, n) B. 
+C = A+B
+    ^
+```
+That's because `n` is not necessarily equal to `m`. We can fix this with:
+```I❤️LA
+given
+A ∈ ℝ^(2×m)
+B ∈ ℝ^(2×m)
+
+C = A+B
+```
+
 
 ## Previous QuickStart
 
