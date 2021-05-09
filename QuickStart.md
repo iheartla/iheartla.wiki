@@ -195,6 +195,22 @@ D ∈ ℝ^(n×n)
 
 The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where`-block. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
 
+Let's try a more complicated example. Suppose we have a set of edges stored as index-pairs (i,j) and we'd like to build the sparse [adjacency matrix](), how could we do that using I❤️LA?
+
+```
+given
+n ∈ ℤ
+E ∈ {ℤ²}
+
+A_ij = { 1 if (i,j) ∈ E
+
+where
+A ∈ ℝ^(n × n)
+```
+
+We indicate with `E ∈ {ℤ²}` that `E` is a set `{}` where each element is a pair of integers `ℤ²` (alternatively `ℤ×ℤ`). The ijth entry of `A` gets a value of 1 if the pair `(i,j)` appears in this input set.
+
+
 
 ## Previous QuickStart
 
