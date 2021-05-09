@@ -81,7 +81,7 @@ This in turn can be compiled into beautifully typeset matrix:
 
 [[assets/3x3-matrix.png | width=200px]]
 
-Now let's try assigning some data to variable. Just like on the chalkboard, variable names are expected (by default) to be a single character, like `A`:
+Now let's try assigning some data to a variable. Just like on the chalkboard, variable names are expected (by default) to be a single character, like `A`:
 
 ```I❤️LA
 A = [  1+0.23
