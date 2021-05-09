@@ -181,6 +181,20 @@ B ∈ ℝ^(2×m)
 C = A+B
 ```
 
+In computer graphics and geometry processing, [sparse matrices](https://en.wikipedia.org/wiki/Sparse_matrix) are very common. In I❤️LA, filling in a sparse matrix is done via a case-statement. For example, to build a matrix with 2s along the diagonal and implied 0s everywhere else, let's try writing:
+
+```I❤️LA
+given
+n∈ℤ
+
+D_i,j = { 2 if i = j
+
+where
+D ∈ ℝ^(n×n)
+```
+
+The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where`-block. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
+
 
 ## Previous QuickStart
 
