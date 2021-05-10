@@ -222,8 +222,8 @@ c = AB
 
 where
 
-A: ℝ^(2 × 3)
-B: ℝ^(3 × 2)
+A ∈ ℝ^(2 × 3)
+B ∈ ℝ^(3 × 2)
 ``` 
 
 Suppose you want to solve a linear system of equations ```Ax = b``` where ```A``` is an ```n×n``` matrix and ```b``` is an n-vector. You can solve for ```x``` in I❤️LA as follows.
@@ -233,17 +233,17 @@ x = A⁻¹b
 
 where
 
-b: ℝ^n
-A: ℝ^(n × n)
+b ∈ ℝ^n
+A ∈ ℝ^(n × n)
 ``` 
 
 In I❤️LA, to sum each row of a matrix ```A``` and store the result as a sequence of vectors, you could write:
 ```
-x_i = sum_j A_i,j
+x_i = ∑_j A_i,j
 
 where
 
-A: ℝ^(n × n)
+A ∈ ℝ^(n × n)
 ``` 
 
 The following example defines an ```n×n``` sparse matrix ```A``` with 1 at elements from a set ```E``` of pairs of integers:
@@ -253,9 +253,9 @@ A_i,j = { 1 if (i,j) ∈ E
 
 where
 
-A: ℝ^(n × n)
-n: ℤ
-E: {ℤ²}
+A ∈ ℝ^(n × n)
+n ∈ ℤ
+E ∈ {ℤ²}
 ```
 
 
