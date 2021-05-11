@@ -116,7 +116,7 @@ A ∈ ℝ³
 B = 2 A
 ```
 
-Here the `given`-block indicates that `A` is an input variable name and that it is _strictly_ a 3D vector of real numbers. Corresponding compiled function prototypes in c++, python and matlab are:
+Here the `given` declaration indicates that `A` is an input variable name and that it is _strictly_ a 3D vector of real numbers. Corresponding compiled function prototypes in C++, Python, and MATLAB are:
 
 ```c++
 iheartlaResultType iheartla(const Eigen::Matrix<double, 3, 1> & A)
