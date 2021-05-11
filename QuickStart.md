@@ -139,7 +139,7 @@ C ∈ ℝ^(5×2)
 D = ABC
 ```
 
-I❤️LA code is strongly typed. That means, at compilation time, that the output matrix `D` should be 3×2. For strongly typed targets such as c++, I❤️LA outputs a fixed size matrix:
+I❤️LA code is strongly typed. That means, at compilation time, that the output matrix `D` should be 3×2. For strongly typed targets such as C++, I❤️LA outputs a fixed size matrix:
 
 ```cpp
 Eigen::Matrix<double, 3, 2> D = A * B * C;
@@ -181,7 +181,7 @@ B ∈ ℝ^(2×m)
 C = A+B
 ```
 
-In computer graphics and geometry processing, [sparse matrices](https://en.wikipedia.org/wiki/Sparse_matrix) are very common. In I❤️LA, filling in a sparse matrix is done via a case-statement. For example, to build a matrix with 2s along the diagonal and implied 0s everywhere else, let's try writing:
+In computer graphics and geometry processing, [sparse matrices](https://en.wikipedia.org/wiki/Sparse_matrix) are very common. In I❤️LA, filling in a sparse matrix is done via a case-statement. For example, to build a matrix with 2's along the diagonal and implied 0's everywhere else, let's try writing:
 
 ```I❤️LA
 given
@@ -193,7 +193,7 @@ where
 D ∈ ℝ^(n×n)
 ```
 
-The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where`-block. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
+The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where` statements. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
 
 Let's try a more complicated example. Suppose we have a set of edges stored as index-pairs (i,j) and we'd like to build the sparse [adjacency matrix](), how could we do that using I❤️LA?
 
@@ -208,17 +208,15 @@ where
 A ∈ ℝ^(n × n)
 ```
 
-We indicate with `E ∈ {ℤ²}` that `E` is a set `{}` where each element is a pair of integers `ℤ²` (alternatively `ℤ×ℤ`). The ijth entry of `A` gets a value of 1 if the pair `(i,j)` appears in this input set.
+We indicate with `E ∈ {ℤ²}` that `E` is a set `{}` where each element is a pair of integers `ℤ²` (alternatively `ℤ×ℤ`). The ij-th entry of `A` gets a value of 1 if the pair `(i,j)` appears in this input set.
 
 
 
-## Previous QuickStart
-
-Formula implemented in I❤️LA are designed to look similar to how they would be written on a chalkboard. 
+# More Small Examples
 
 Multiplying two matrices ```A``` and ```B``` in I❤️LA is as easy as:
 ```
-c = AB
+C = AB
 
 where
 
