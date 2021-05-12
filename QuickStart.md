@@ -188,6 +188,7 @@ given
 n∈ℤ
 
 D_i,j = { 2 if i = j
+          0 otherwise
 
 where
 D ∈ ℝ^(n×n)
@@ -195,9 +196,15 @@ D ∈ ℝ^(n×n)
 
 The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where` statements. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
 
-Let's try a more complicated example. Suppose we have a set of edges stored as index-pairs (i,j) and we'd like to build the sparse [adjacency matrix](), how could we do that using I❤️LA?
-
+Try deleting the line
+```I❤️LA
+          0 otherwise
 ```
+Notice that it didn't matter? We're building a sparse matrix, I❤️LA assumes that all untouched entries have implicit zeros so the `0 otherwise` case can be omitted.
+
+Let's try a more complicated example. Suppose we have a set of directed edges stored as index-pairs (i,j) and we'd like to build the sparse [adjacency matrix](https://en.wikipedia.org/wiki/Adjacency_matrix), how could we do that using I❤️LA?
+
+```I❤️LA
 given
 n ∈ ℤ
 E ∈ {ℤ²}
@@ -210,6 +217,54 @@ A ∈ ℝ^(n × n)
 
 We indicate with `E ∈ {ℤ²}` that `E` is a set `{}` where each element is a pair of integers `ℤ²` (alternatively `ℤ×ℤ`). The ij-th entry of `A` gets a value of 1 if the pair `(i,j)` appears in this input set.
 
+Now, let's suppose that the pairs in `E` actually represent _undirected_ edges: so `(i,j) ∈ E` implies node `i` is connected to node `j` _and_ node `j` is connected to node `i`. How could we adapt our code to construct the [symmetric](https://en.wikipedia.org/wiki/Symmetric_matrix) undirected adjacency matrix?
+
+```I❤️LA
+given
+n ∈ ℤ
+E ∈ {ℤ²}
+
+A_ij = { 1 if (i,j) ∈ E
+         1 if (j,i) ∈ E
+
+where
+A ∈ ℝ^(n × n)
+```
+
+Let's take this example further. Using this adjacency matrix, let's compute the [degree](https://en.wikipedia.org/wiki/Degree_(graph_theory)) of the first node in the graph:
+
+
+```I❤️LA
+given 
+n ∈ ℤ
+E ∈ {ℤ²}
+
+A_ij = { 1 if (i,j) ∈ E
+         1 if (j,i) ∈ E
+d = ∑_j A_1,j
+
+where
+A ∈ ℝ^(n × n)
+```
+The output `d` will contain the sum of all entries along the first column of the adjacency matrix. Since non-zeros are ones corresponding to edge-neighbors, this reveals the degree of the first vertex.
+
+In I❤️LA, summations can also appear on the right-hand side of assignments. For example, let's use our adjacency matrix to build a
+[diagonal matrix containing the degree](https://en.wikipedia.org/wiki/Degree_matrix)
+of each node referenced by the edges:
+
+```I❤️LA
+given 
+n ∈ ℤ
+E ∈ {ℤ²}
+
+A_ij = { 1 if (i,j) ∈ E
+D_ii = ∑_j A_i,j
+
+where
+A ∈ ℝ^(n × n)
+```
+
+Only the diagonal entries of `D` are assigned to (row `i` and column `i`), so all other entries are implied to be zero. The output `D` is a [diagonal matrix](https://en.wikipedia.org/wiki/Diagonal_matrix).
 
 
 # More Small Examples
@@ -255,6 +310,7 @@ A: ℝ^(n × n)
 n: ℤ
 E: {ℤ²}
 ```
+
 
 
 # Next steps
