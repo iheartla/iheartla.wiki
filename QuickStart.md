@@ -181,6 +181,17 @@ B ∈ ℝ^(2×m)
 C = A+B
 ```
 
+Matrices are especially powerful for setting up and solving systems of linear equations. Consider a system of equations `Ax = b`. How would you write the solution `x` as an expression of `A` and `b` on the chalkboard? This is also how you'd write it in I❤️LA:
+
+```
+given
+b ∈ ℝ^n
+A ∈ ℝ^(n × n)
+
+x = A⁻¹b
+``` 
+
+
 In computer graphics and geometry processing, [sparse matrices](https://en.wikipedia.org/wiki/Sparse_matrix) are very common. In I❤️LA, filling in a sparse matrix is done via a case-statement. For example, to build a matrix with 2's along the diagonal and implied 0's everywhere else, let's try writing:
 
 ```I❤️LA
@@ -265,6 +276,7 @@ A ∈ ℝ^(n × n)
 ```
 
 Only the diagonal entries of `D` are assigned to (row `i` and column `i`), so all other entries are implied to be zero. The output `D` is a [diagonal matrix](https://en.wikipedia.org/wiki/Diagonal_matrix).
+
 
 
 # More Small Examples
