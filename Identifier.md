@@ -54,6 +54,6 @@ Single-character identifiers are defined as an:
 or ["other"](https://www.compart.com/en/unicode/category/Lo)
 Unicode letter.
 
-A single character can also be decorated with zero or more Unicode [mark](https://www.regular-expressions.info/unicode.html)s.
+A single character can also be decorated with zero or more Unicode [marks](https://www.regular-expressions.info/unicode.html).
 
 Alternatively, if you wrap an identifier in backticks, the identifier can include any symbol except a backtick itself.
