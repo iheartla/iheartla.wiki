@@ -47,6 +47,13 @@ Finally, if you want your identifier to use very special characters like undersc
 identifier_alone = !KEYWORDS (/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*([A-Z0-9a-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*)*/ | '`' /[^`]*/ '`')
 ```
 
-Single-character identifiers are defined as an uppercase or lowercase ASCII letter or any symbol from the ```lowercase```, ```uppercase```, or ```other``` Unicode letter class. A single character can also be decorated with zero or more Unicode ```mark```s.
+Single-character identifiers are defined as an:
+ - uppercase or lowercase ASCII letter
+ - [lowercase](https://www.compart.com/en/unicode/category/Ll),
+[uppercase](https://www.compart.com/en/unicode/category/Lu),
+or ["other"](https://www.compart.com/en/unicode/category/Lo)
+Unicode letter.
+
+A single character can also be decorated with zero or more Unicode ```mark```s.
 
 Alternatively, if you wrap an identifier in backticks, the identifier can include any symbol except a backtick itself.
