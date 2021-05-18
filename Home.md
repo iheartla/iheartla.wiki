@@ -1,12 +1,12 @@
 # I❤️LA: Compilable Markdown for Math
 
-I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) and LaTeX for expressions such as this
+I❤️LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) and LaTeX for expressions such as this:
 
 ```
 ∑_i a_i b_i
 where
-a_i: ℝ
-b_i: ℝ
+a: ℝ^n
+b: ℝ^n
 ```
 
 or this:
@@ -34,17 +34,14 @@ P: ℝ^(4 × d)
 
 If you encounter any bugs, please create an issue!
 
-## How to get I❤️LA
-Download a [release](https://github.com/pressureless/linear_algebra/releases) or following the [installation instructions](Installation).
-
 ## How to use I❤️LA
-There are three ways to use I❤️LA: the command line, the GUI and the [web browser](https://cragl.cs.gmu.edu/iheartla/browser/). You can see several demos [here](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/)
+There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://cragl.cs.gmu.edu/iheartla/browser/). You can see several demos [here](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/).
 
 ### The command line
 The -h and –help parameters provide full usage information:
 ```
 $ python3 app.py -h
-usage: app.py [-h] [-o {numpy,eigen,latex}] [--GUI] [input [input ...]]
+usage: app.py [-h] [-o {numpy,eigen,latex,matlab}] [--GUI] [input [input ...]]
 
 I Heart LA
 
@@ -58,7 +55,7 @@ optional arguments:
   --GUI                 Launch the GUI editor
 ```
 
-The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen``` and ```-o latex```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
+The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
 
 ### The GUI
 
