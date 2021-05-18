@@ -63,7 +63,7 @@ In order to make our tool easy for developers to use, we also provide a user fri
 
 <img alt="The GUI window" src="assets/GUI.png" width=850px>
 
-The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like the keywords, the parameters in the where block, the numbers with different colors. The ```middle panel``` shows the output languages, it uses different colors style to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing compile error, then the highlighted source code of Latex will show up. 
+The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like keywords, parameters in where or given declarations, and numbers in different colors. The ```middle panel``` shows the output languages, it uses different colors style to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing compile error, then the highlighted source code of Latex will show up. 
 
 The ```bottom panel``` shows important messages indicating whether the code compiles successfully or failed with some reasons. The ```status bar``` also contains two parts: the left part shows the compiling status and the right part shows the combined line number and column number.
 
