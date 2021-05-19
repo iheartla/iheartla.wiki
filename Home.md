@@ -35,7 +35,7 @@ P: ℝ^(4 × d)
 If you encounter any bugs, please create an issue!
 
 ## How to use I❤️LA
-There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://cragl.cs.gmu.edu/iheartla/browser/). You can see several demos [here](https://cragl.cs.gmu.edu/iheartla/evaluation/gallery/).
+There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://iheartla.github.io/iheartla/). You can see several demos [here](https://iheartla.github.io/).
 
 ### The command line
 The -h and –help parameters provide full usage information:
@@ -50,7 +50,7 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  -o {numpy,eigen,latex}, --output {numpy,eigen,latex}
+  -o {numpy,eigen,latex,matlab}, --output {numpy,eigen,latex,matlab}
                         The output language
   --GUI                 Launch the GUI editor
 ```
