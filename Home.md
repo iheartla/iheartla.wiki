@@ -37,7 +37,11 @@ If you encounter any bugs, please create an issue!
 ## How to use I❤️LA
 There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://iheartla.github.io/iheartla/). You can see many examples [here](https://iheartla.github.io/).
 
-### The command line
+### On the web
+
+Run it [here](https://iheartla.github.io/iheartla/)
+
+### On the command line
 The -h and –help parameters provide full usage information:
 ```
 $ python3 app.py -h
@@ -57,9 +61,9 @@ optional arguments:
 
 The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
 
-### The GUI
+### A desktop GUI
 
-In order to make our tool easy for developers to use, we also provide a user friendly GUI. We provide several menus: ```File``` enables developers to open and save the source code and the output language code. ```Edit``` supports common operations like copy, paste, cut, redo and undo. ```Run``` supports compiling. ```Languages``` is used to switch between output languages like C++ and Python.
+We also provide a cross-platform desktop GUI:
 
 <img alt="The GUI window" src="assets/GUI.png" width=850px>
 
