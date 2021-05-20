@@ -35,7 +35,7 @@ P: ℝ^(4 × d)
 If you encounter any bugs, please create an issue!
 
 ## How to use I❤️LA
-There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://iheartla.github.io/iheartla/). You can see several demos [here](https://iheartla.github.io/).
+There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://iheartla.github.io/iheartla/). You can see many examples [here](https://iheartla.github.io/).
 
 ### The command line
 The -h and –help parameters provide full usage information:
