@@ -72,7 +72,7 @@ The ```bottom panel``` shows important messages indicating whether the code comp
 
 Unicode characters should be first-class, and entering them isn't that difficult in most environments these days. We would like our GUI to make it easy, too.
 
-On macOS, you can set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc.
+On macOS, you can set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
 
 Vim has digraphs: https://github.com/vim/vim/blob/master/runtime/doc/digraph.txt
 
