@@ -39,7 +39,7 @@ There are three ways to use I❤️LA: on the command line, a desktop GUI, or en
 
 ### On the web
 
-Run it [here](https://iheartla.github.io/iheartla/)
+Run it [here](https://iheartla.github.io/iheartla/).
 
 ### On the command line
 The -h and –help parameters provide full usage information:
@@ -59,7 +59,7 @@ optional arguments:
   --GUI                 Launch the GUI editor
 ```
 
-The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
+The GUI will show up when the ```--GUI``` option is passed. In this case, if there's an input file, the GUI will load the file and compile the content automatically. On the command line, you can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as a separator; for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all output languages by default.
 
 ### A desktop GUI
 
@@ -67,22 +67,22 @@ We also provide a cross-platform desktop GUI:
 
 <img alt="The GUI window" src="assets/GUI.png" width=850px>
 
-The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like keywords, parameters in where or given declarations, and numbers in different colors. The ```middle panel``` shows the output languages, it uses different colors style to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing compile error, then the highlighted source code of Latex will show up. 
+The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like keywords, parameters in `where` or `given` declarations, and numbers in different colors. The ```middle panel``` shows the output languages, using different color styles to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing a compile error, then the highlighted source code of Latex will be shown. 
 
-The ```bottom panel``` shows important messages indicating whether the code compiles successfully or failed with some reasons. The ```status bar``` also contains two parts: the left part shows the compiling status and the right part shows the combined line number and column number.
+The ```bottom panel``` shows important messages indicating whether the code compiles successfully or failed, along with error messages. The ```status bar``` also contains two parts: the left part shows compilation status and the right part shows the combined line number and column number.
 
 
 ### Unicode
 
-Unicode characters should be first-class, and entering them isn't that difficult in most environments these days. We would like our GUI to make it easy, too.
+Unicode characters should be first-class, and entering them isn't that difficult in most environments. We would like our IDE to make it easy, too.
 
 Our [IDE](https://iheartla.github.io/iheartla/) supports many text replacements to facilitate writing Unicode characters.
 You access them by typing `\` followed by the ASCII shortcut followed by a space. For example, `\sum ` becomes `∑`. See [Special Symbols](Keywords-And-Special-Symbols#special-symbols) for a full list.
 
-On macOS, you could also set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
+On macOS, you can also set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use often, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
 
 Vim has digraphs: https://github.com/vim/vim/blob/master/runtime/doc/digraph.txt
 
 Emacs has a TeX input mode, among other ways to enter Unicode characters: https://www.emacswiki.org/emacs/UnicodeEncoding
 
-We would like to hear from Windows users.
+We would like to hear from Windows users how they manage automatic text replacement as well.
