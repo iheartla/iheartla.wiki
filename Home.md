@@ -42,7 +42,7 @@ There are three ways to use I❤️LA: on the command line, a desktop GUI, or en
 Run it [here](https://iheartla.github.io/iheartla/).
 
 ### On the command line
-The -h and –help parameters provide full usage information:
+The `-h` and `–help` parameters provide full usage information:
 ```
 $ python3 app.py -h
 usage: app.py [-h] [-o {numpy,eigen,latex,matlab}] [--GUI] [input [input ...]]
