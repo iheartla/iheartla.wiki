@@ -38,8 +38,6 @@ and `∑_i ∑_j M_ij` and `yᵀMg(x)x` are real scalars.
 
 A variable defined with a subscript (e.g., `Q_i = ...`) defines the elements of a new variable `Q`. It takes its type from the right-hand side, which must involve an already-defined variable subscripted with `i`. Using the example type declarations above, `Q_i = q_i q_iᵀ` defines a sequence of outer product matrices.
 
-# More details
-
 The type checker verifies the compatibility of
 matrix, vector, and sequence dimensions
 in expressions. For example, `x+y` will report
