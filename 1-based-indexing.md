@@ -1,3 +1,5 @@
+I❤️LA uses 1-based indexing.
+
 In the following example, ```a``` is the sum value of the first row in matrix ```A```, ```b``` is the second item in vector ```B```.
 ```
 a = A_1,1 + A_1,2
@@ -8,6 +10,9 @@ where
 A: ℝ^(2×2): a matrix
 B: ℝ^2 : a vector
 ```
+
+## Marking a parameter as an "index type"
+Because the target language may not use 1-based indexing, integers _in general_ are dubious to use as indices for sequences, vectors, or matrices. Matrices of integers can be annotated as `index` (e.g., `E ∈ ℤ^(n × n) index`), in which case arithmetic involving `E` is prohibited but `E` can be used as sequence, matrix, or vector indices directly, allowing a 0-based language to pass a sequence of 0-based indices to I❤️LA  for direct use.
 
 # Grammar
 I❤️LA uses 1-based indexing. If a parameter is used as an index, we provide a way to let users decide whether it will keep the original indexing from the output language. In the parameter block, we can append an optional keyword ```index``` to the end of data type.
