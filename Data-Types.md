@@ -56,13 +56,13 @@ For legacy ASCII support, you can write `matrix(n,n)` instead of `ℝ^(n×n)`, `
 I❤️LA supports six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Function``` and ```Sequence```.
 
 ## Scalar
-Scalars are defined as follows.
+Scalars are declared as follows.
 ```
 scalar_type = 'scalar' | 'ℝ' | 'ℤ';
 ```
 ```ℝ``` represents real value and ```ℤ``` means integer. Keyword ```scalar``` is the same as ```ℝ```.
 
-We can define scalar parameters ```a```,```b```,```c``` inside ```where``` block as follows.
+We can declare scalar parameters ```a```,```b```,```c``` inside ```where``` block as follows.
 ```
 a: scalar : a scalar value
 b: ℝ : a real number
@@ -70,7 +70,7 @@ c: ℤ : an integer
 ```
 
 ## Vector
-Vectors are defined as follows.
+Vectors are declared as follows.
 ```
 vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
     | ('ℝ'|'ℤ') {hspace} '^' {hspace} '(' {hspace} dimension {hspace}')'
@@ -86,7 +86,7 @@ B: ℝ^(n) : a vector with real value
 C: ℤ^n : a vector with integers
 ```
 ## Matrix
-Matrices are defined as follows.
+Matrices are declared as follows.
 ```
 matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
     | ('ℝ'|'ℤ') {hspace} '^' {hspace} '(' {hspace} dimension  {hspace} '×' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
@@ -94,7 +94,7 @@ matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} di
 ```
 The grammar is similar to Vector, we need two ```dimension``` to specify the matrix.
 
-We can define matrix parameters ```A```,```B```,```C``` inside ```where``` block as follows, all of them have dimensions ```n×n```.
+We can declare matrix parameters ```A```,```B```,```C``` inside ```where``` block as follows, all of them have dimensions ```n×n```.
 ```
 A: matrix(n, n) : a matrix with real type
 B: ℝ^(n × n) : a matrix with real value
@@ -112,7 +112,7 @@ directly, allowing a 0-based language to pass
 a sequence of 0-based indices to \IHLA for direct use. 
 
 ## Set
-Sets are defined as follows.
+Sets are declared as follows.
 ```
 set_type
     = '{' {hspace} ('ℝ'|'ℤ') {hspace} {'×' {hspace} ('ℝ'|'ℤ') {hspace} }'}'
@@ -122,14 +122,14 @@ set_type
 ```
 In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings ```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹``` to specify the dimension for the set.
 
-We can define set parameters ```a```,```b```,```c``` inside ```where``` block as follows.
+We can declare set parameters ```a```,```b```,```c``` as follows:
 ```
 a: { ℝ × ℝ } : a 2 dimensional set with real type
 b: { ℤ^2 }: a 2 dimensional set with integer type
 c: { ℤ² } : a 2 dimensional set with integer type
 ```
 ## Sequence
-We don't have a separate rule to define a sequence. Instead we rely on general data types (```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifiers with subscript to specify a sequence.
+We don't have a separate grammatical rule to declare a sequence. Instead we rely on general data types (```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifiers with subscript to specify a sequence.
 
 The subscript can be any identifier. If two or more sequences in a type declaration are declared using the same subscript, then it means they have the same length or dimension.
 
@@ -146,4 +146,4 @@ In this example, ```A``` and ```B``` have the same length, and ```D``` and ```E`
 
 
 ## Function
-The grammar for function is defined in [Functions](Functions) and [Builtin Functions](Builtin-Functions) pages
+The grammar for function can be found on the [Functions](Functions) and [Builtin Functions](Builtin-Functions) pages.
