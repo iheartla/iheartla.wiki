@@ -1,52 +1,64 @@
-You'll see many grammar rules, please refer the source code for more details.
-
-# The skeleton of a valid input
-
-The input file consists of three parts: ```directives```, ```statement block``` and ```parameter block```. ```directives``` is optional, it has to be at the beginning of the code if used. ```Parameter block``` is also optional and it defines the parameters and their types, it supports an optional keyword ```where``` or ```given``` in front of parameter definitions. ```Statement block``` must exist in a valid input. ```Statement block``` and ```parameter block``` are ```interleaved```. Let's first see an easy example as follows.
+An I❤️LA program is a pure text file. Each I❤️LA file compiles to a single function in a target programming language.
+The following I❤️LA code compiles to a function that computes the product of three matrices followed by a quadratic form:
 
 ```
-from trigonometry: sin
+given 
+A ∈ ℝ^(3×n)
+B ∈ ℝ^(n×m)
+C ∈ ℝ^(m×2)
+x ∈ ℝ²
 
-b = sin(a)
-
-where
-a: scalar: angle 
+D = ABC
+c = xᵀDᵀDx
 ```
-The first line is a ```directive```, it imports function ```sin``` from the builtin package ```trigonometry```. More details for directives are in [Builtin Functions](Builtin-Functions) page.
 
-The code has one scalar parameter ```a```. There's only one statement here and ```b``` is a new variable. I❤️LA will output a function which returns a ```struct``` for C++ or a ```class``` for Numpy that includes all the symbols on the left hand side of each assignment.
+An I❤️LA program consists of mathematical statements
+declaring variable types (e.g., `A ∈`, etc.)
+or defining variable values (e.g., `D =`, `c =`).
+These statements can be interleaved.
+The words `given` or `where` can optionally appear before type declarations.
+Variables cannot be redefined; single-static assignment
+sidesteps the potential ambiguity between mathematical equality and variable assignment.
+There is no control flow.
+The compiled function returns a struct containing all defined variables (e.g., `D` and `c`) for C++, and an object with named members in Python. The last statement in an I❤️LA program is always returned,
+even if it is anonymous (in the member named `ret`).
+Undefined variables (e.g., `A`, `B`, `C`, `x`) become
+parameters to the compiled function.
+Type declarations are inferred in general and need only be specified for input
+parameters.
 
-I❤️LA uses ```line``` or ```semicolon``` as separator between different parts. 
+## Additional Details
 
-The following example shows the interleaved ```statement block``` and ```parameter block```.
+The following example several additional features.
 
 ```
 from trigonometry: sin, cos
 
-given 
-a: scalar
-
-b = sin(a)
-d = cos(a) + b
+c = sin²(a) cos²(b)
 
 where
-c: scalar 
-
-f = cos(c)
-e: scalar 
+a ∈ ℝ: an angle in radians
+b: ℝ: another angle in radians
 ```
-There are three parameter blocks and the last one (```e```) uses neither keyword ```given``` or ```where```. There are two statement blocks, the first one has two assignments (```b``` and ```d```) and the second one defines ```f``` only.
 
-To see the output of I❤️LA, please refer to [Hello World](Example-HelloWorld) page.
-# Single character identifiers
+Import statements (`from X: symbol`) must appear at the top of the file, above other kinds of lines.
+In this example, the `sin()` and `cos()` functions are imported so they can be used.
+More information about import statements can be found on the [Builtin Functions](Builtin-Functions) page.
+I❤️LA only allows comments for type declarations via a trailing `:` followed by some text.
+In type declarations, a colon `:` can also be used in place of `∈`.
 
-I❤️LA is very terse. By default, it uses single character as identifier, users can also use multi-character identifiers or characters wrapped by backticks. More details are in [Identifiers](Identifier) page. 
+# A note about single character identifiers
 
-In addition to ```⋅```, ```Juxtaposition``` and ```space``` also represent multiplication in I❤️LA. This is very convenient for users to write the statement while the language has to deal with ```space``` carefully, users will see lots of ```{hspace}``` in the grammar.
+I❤️LA encourages the use of single character identifiers. This makes the math
+more readable, particularly because juxtaposition implies multiplication in I❤️LA (e.g., the compiler reads `AB` as `A` times `B`). Multi-character identifiers are possible and do typically just work. For more information, see [Identifiers](Identifier).
 
-# Definition for parameters
-All parameters are defined inside the ```parameter block```, here is the grammar.
+# Type Declaration Grammar
+
+All parameters must have type declarations. A type declaration's grammar:
 ```
-where_condition = identifier {hspace} ':' {hspace} la_type { {hspace} ':' {hspace} description};
+where_condition::WhereCondition
+    = id:identifier {hspace} (':'| IN) {hspace} type:la_type {{hspace} index:'index'} { {hspace} ':' {hspace} desc:description}
+    ;
 ```
-```identifier``` is the name of the parameter, ```la_type``` specifies the data type, ```description``` is a comment string that users can show the usage of the parameter.
+```identifier``` is the name of the parameter, `IN` is the unicode `∈` symbol, ```la_type``` specifies the [Data Type](Data-Types), ```description``` is an optional comment string.
+All those ```{hspace}```? Because juxtaposition and white space imply multiplication in I❤️LA, the language has to deal with carefully with spaces.

@@ -1,4 +1,3 @@
-# Quick start
 
 I❤️LA encourages the use of single-letter identifiers. For example:
 
