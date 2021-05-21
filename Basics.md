@@ -20,7 +20,7 @@ The words `given` or `where` can optionally appear before type declarations.
 Variables cannot be redefined; single-static assignment
 sidesteps the potential ambiguity between mathematical equality and variable assignment.
 There is no control flow.
-The compiled function returns a struct containing all defined variables (e.g., `D` and `c`) for C++, and an object with named members in Python. The last statement in an I❤️LA program is always returned,
+The compiled function returns a struct containing all defined variables (e.g., `D` and `c`) for C++ and MATLAB, and an object with named members in Python. The last statement in an I❤️LA program is always returned,
 even if it is anonymous (in the member named `ret`).
 Undefined variables (e.g., `A`, `B`, `C`, `x`) become
 parameters to the compiled function.
