@@ -1,4 +1,3 @@
-# Quickstart
 The following example shows how to call the builtin functions: ```exp``` which can be called directly and ```sin``` which must be imported.
 ```
 from trigonometry: sin
@@ -10,6 +9,37 @@ where
 a ∈ ℝ
 b ∈ ℝ
 ```
+
+# Standard libraries 
+
+## `trigonometry`
+A collection of functions acting on scalars.
+
+| I❤️LA | Description |
+|--- |----|
+|`sin`| Sine
+|`asin`| Arc/inverse sine
+|`cos`| Cosine
+|`acos`| Arc/inverse cosine
+|`tan`| Tangent
+|`atan`| Arc/inverse tangent
+|`atan2`| 2-argument arctangent
+|`sinh`| Hyperbollic sine
+|`asinh`| Arc/inverse hyperbollic sine
+|`cosinh`| Hyperbollic cosine
+|`acosinh`| Arc/inverse hyperbollic cosine
+|`tanh`| Hyperbollic tangent
+|`atanh`| Arc/inverse hyperbollic tangent
+|`cot`| Cotangent
+|`sec`| Secant
+|`csc`| Cosecant
+
+
+
+Here is the list of functions in ```linearalgebra ```: ```trace``` or ```tr```, ```diag```, ```vec```, ```det```, ```rank``` and ```inv```.
+
+
+
 # Grammar
 There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. 
 
@@ -25,11 +55,6 @@ ln_func = 'ln' '(' {hspace} expression {hspace} ')'
 sqrt_func = 'sqrt' '(' {hspace} expression {hspace} ')'
 ```
 The parameter for all the four functions can only be ```scalar value```.
-
-## Functions that need an import directive
-
-For now, we only support two libraries: ```trigonometry``` and ```linearalgebra```. Here is the list of functions in ```trigonometry```:
-```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```. Here is the list of functions in ```linearalgebra ```: ```trace``` or ```tr```, ```diag```, ```vec```, ```det```, ```rank``` and ```inv```.
 
 In order to use them, we need to import them at the beginning of the input file.
 ```
