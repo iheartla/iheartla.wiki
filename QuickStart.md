@@ -128,7 +128,7 @@ def iheartla(A):
 function output = iheartla(A)
 ```
 
-Just like on the chalkboard, I❤️LA conducts multiplication by juxtaposition `2 A` or `2A`. Matrix multiplication requires no extra symbols:
+Just like on the chalkboard, I❤️LA conducts multiplication by juxtaposition: `2 A` or `2A`. Matrix multiplication requires no extra symbols:
 
 ```I❤️LA
 given 
@@ -205,7 +205,7 @@ where
 D ∈ ℝ^(n×n)
 ```
 
-The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where` statements. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
+The input to this function is an integer `∈ℤ` number `n` which determines the dimensions of the output matrix `D`. The size `n×n` and type `ℝ` of the output variable `D` is specified in the `where` statement. This is needed because the size `n` does not appear in the case statement definition `D_i,j ...`.
 
 Try deleting the line
 ```I❤️LA
