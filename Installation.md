@@ -1,4 +1,4 @@
-These instructions are for the command line compiler and GUI or for development. The [browser-based GUI](https://iheartla.github.io/iheartla/) and compiler needs no installation.
+> ℹ️ These instructions are for the command line compiler and GUI or for development. The [browser-based GUI](https://iheartla.github.io/iheartla/) and compiler needs no installation.
 
 You can find releases on the GitHub [release page](https://github.com/iheartla/iheartla/releases). The following instructions are for running from source.
 
