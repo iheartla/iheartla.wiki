@@ -76,13 +76,13 @@ The ```bottom panel``` shows important messages indicating whether the code comp
 
 Unicode characters should be first-class, and entering them isn't that difficult in most environments these days. We would like our GUI to make it easy, too.
 
-On macOS, you can set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
+Our [IDE](https://iheartla.github.io/iheartla/) supports many text replacements to facilitate writing Unicode characters.
+You access them by typing `\` followed by the ASCII shortcut followed by a space. For example, `\sum ` becomes `∑`. See [Special Symbols](Keywords-And-Special-Symbols#special-symbols) for a full list.
+
+On macOS, you could also set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
 
 Vim has digraphs: https://github.com/vim/vim/blob/master/runtime/doc/digraph.txt
 
 Emacs has a TeX input mode, among other ways to enter Unicode characters: https://www.emacswiki.org/emacs/UnicodeEncoding
 
 We would like to hear from Windows users.
-
-Our [IDE](https://iheartla.github.io/iheartla/) supports many text replacements to facilitate writing Unicode characters.
-You access them by typing `\` followed by the ASCII shortcut followed by a space. For example, `\sum ` becomes `∑`. See [Special Symbols](Keywords-And-Special-Symbols#special-symbols) for a full list.
