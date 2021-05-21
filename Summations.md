@@ -1,46 +1,58 @@
-# Quickstart
-
-The sum over all items in matrix ```A``` can be implemented as follows
+Summation in I❤️LA takes its bounds from the
+use of the index in the summand. For example, an I❤️LA implementation of linear blend skinning:
 ```
-a = sum_i sum_j A_ij
+∑_i w_i T_i p
+where
+w_i ∈ ℝ
+T_i ∈ ℝ^(4×4)
+p ∈ ℝ⁴
+```
+The average row of a matrix can be written:
+```
+given
+V ∈ ℝ^(n×3)
+
+1/n ∑_i V_i,*
+```
+
+The sum over all elements of a matrix ```A``` can be implemented as follows:
+```
+a = ∑_i ∑_j A_ij
 
 A ∈ ℝ^(3×3)
 ```
-# Grammar
-Summation is easy to use in our language.
+
+Summation is conservative, meaning it will not sum terms connected by addition and subtraction without parentheses. In the following example, the summation is over ```A_i a```. `3` will only be added once.
+```
+B = ∑_i A_i a + 3
+where 
+A_k ∈ ℝ^(2×2)
+a ∈ ℝ
+```
+If we wish to add the 3 repeatedly, we can wrap the expression with parenthesis, as in ```∑_i (A_i a + 3)```.
+
+## Special considerations
+
+If we need to limit the range of the subscript, we can use a condition. For example:
+```
+B = sum_(i for i < 10) A_i
+where
+A_k ∈ ℝ^(2×2)
+```
+
+The subscript ```k``` used in the declaration of `A` declares ```A``` to be a sequence. A different subscript can be used to access elements of `A` elsewhere (not necessarily `k`).
+
+More examples and output code for summation can be found on the [Subscript](Example-Subscript) page.
+
+## Grammar
 ```
 sum_operator
     = SUM '_' identifier_alone {hspace}+ term
     | SUM '_(' {hspace} identifier_alone {hspace} 'for' {hspace} if_condition {hspace} ')' {hspace}+ term
     ;
 ```
-We use ```identifier_alone``` to specify the subscript of summation. In addition, we can add if conditions to limit the subscript.
+We use ```identifier_alone``` to specify the subscript of summation. The second form allows for conditions on the index.
 
-In the following example, parameter ```A``` is a sequence of scalar value, return value ```B``` is the summation over all the elements in ```A```.
-```
-B = sum_i A_i
-where
-A_k:scalar
-```
-The subscript ```k``` in the where block only means the parameter ```A``` is a sequence, it has nothing to do with the subscript in summation. We can use any identifier here. 
+Conditional statements are used in summation and sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```.
 
-If we need to limit the range of the subscript, we can use the second definition as follows.
-```
-B = sum_(i for i < 10) A_i
-where
-A_k:scalar
-```
-Summation is defined as ```conservative```, it will not include ```addition``` and ```subtraction``` by default. In the following example the summation expression is ```A_i a```. If we do need to include addition here, we can wrap the expression with parenthesis, the new expression will be ```sum_i (A_i a + 3)```
-```
-B = sum_i A_i a + 3
-where 
-A_k:scalar
-a:scalar
-```
-The output code for summation is in [Subscript](Example-Subscript) page.
-
-## If conditions
-
-If statement is used in summation or sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```. 
-
-In addition to the usual operators, a special operator ```±``` can also be used in expression that belongs to an if condition. It will generate a combined ```or``` statement in the output language
+In addition to the usual operators, a special operator ```±``` can also be used in conditional expressions. It will generate a combined ```or``` statement.
