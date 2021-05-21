@@ -1,4 +1,3 @@
-# Quickstart
 In the following example, ```a``` is the sum value of the first row in matrix ```A```, ```b``` is the second item in vector ```B```.
 ```
 a = A_1,1 + A_1,2
