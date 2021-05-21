@@ -221,7 +221,7 @@ sparse_if_condition
     ;
 ```
 
-Sparse matrices use if conditions to specify values. More details on conditions can be found on the [Summations](https://github.com/pressureless/linear_algebra/wiki/Summations#if-conditions) page. When defining a sparse matrix, the dimensions have to be specified in a type declaration. In the following example, we declare a ```10×10``` sparse matrix ```G``` and define its content separately. The parameter ```E``` is a set of 2-tuples. If the row and column index are in the set `E`, the value in ```G``` will be the sum of corresponding elements from matrices ```P``` and ```J```. Otherwise, the value is set to ```0```.
+Sparse matrices use if conditions to specify values. More details on conditions can be found on the [Summations](Summations) page. When defining a sparse matrix, the dimensions have to be specified in a type declaration. In the following example, we declare a ```10×10``` sparse matrix ```G``` and define its content separately. The parameter ```E``` is a set of 2-tuples. If the row and column index are in the set `E`, the value in ```G``` will be the sum of corresponding elements from matrices ```P``` and ```J```. Otherwise, the value is set to ```0```.
 ```
 G_ij = { P_ij + J_ij  if  ( i,j ) ∈ E
          0 otherwise
