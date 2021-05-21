@@ -291,7 +291,7 @@ A: ℝ^(2 × 3)
 B: ℝ^(3 × 2)
 ``` 
 
-Suppose you want to solve a linear system of equations ```Ax = b``` where ```A``` is an ```n×n``` matrix and ```b``` is an n-vector. You can solve for ```x``` in I❤️LA as follows.
+Suppose you want to solve a linear system of equations ```Ax = b``` where ```A``` is an ```n×n``` matrix and ```b``` is an n-vector. You can solve for ```x``` in I❤️LA as follows:
   
 ```
 x = A⁻¹b
