@@ -29,7 +29,7 @@ parameters.
 
 ## Additional Details
 
-The following example several additional features.
+The following example demonstrates several additional features.
 
 ```
 from trigonometry: sin, cos
@@ -61,4 +61,4 @@ where_condition::WhereCondition
     ;
 ```
 ```identifier``` is the name of the parameter, `IN` is the unicode `∈` symbol, ```la_type``` specifies the [Data Type](Data-Types), ```description``` is an optional comment string.
-All those ```{hspace}```? Because juxtaposition and white space imply multiplication in I❤️LA, the language has to deal with carefully with spaces.
+All those ```{hspace}```s? Because juxtaposition and white space imply multiplication in I❤️LA, the language has to deal with carefully with spaces.
