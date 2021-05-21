@@ -1,18 +1,41 @@
-In the following example, ```a``` is the power of the norm value for matrix ```T```. ```b``` is the inner product of vectors ```P``` and ```Q```. ```c``` is the kronecker product of matrix ```M``` and ```T```.  ```d``` is the transpose of matrix ```M```. ```x``` is the solution for equation ```Tx = P```. 
-```
-a = ‖T‖²
-b = ⟨P, Q⟩
-c = M ⊗ T
-d = Mᵀ
-x = T \ P
+At the heart of linear algebra are operators that act on scalars, vectors, and matrices. I❤️LA supports most common operators.
 
-where
+Unless otherwise noted, in the subsequent examples let
+  - `a∈ℝ^n`, `b∈ℝ^n` are vectors
+  - `A∈ℝ^(m×n)`, `B∈ℝ^(n×k)` are matrices
+  - `s∈ℝ` is a scalar
 
-M: ℝ^(2×2): a matrix
-T: ℝ^(2×2): a matrix
-P: ℝ^2: a vector
-Q: ℝ^2: a vector
-```
+| Example I❤️LA code| Description |
+|------------------|-------------|
+| `a+b` | Vector addition 
+| `A+B` | Matrix addition 
+| `AB` | Matrix multiplication 
+| `sB` | Scalar-Matrix multiplication
+| `sb` | Scalar-Vector multiplication
+| `Ab` | Matrix-Vector multiplication
+| `a⋅b` | Dot product between vectors
+| `⟨a,b⟩` | Inner product between vectors
+| `A:C` | Frobenius inner product between vectors, `C∈ℝ^(m×n)`
+| `A⊙C`,`A∘C` | Hadamard (element-wise) product, `C∈ℝ^(m×n)`
+| `A⊗C` | Kronecker product, `C∈ℝ^(k×l)`
+| `|s|` | Scalar absolute value
+| `‖a‖` | Vector 2-norm
+| `‖a‖₁` | Vector 1-norm
+| `‖a‖_∞` | Vector infinity-norm
+| `‖A‖` | Matrix Frobenius norm
+| `‖A‖_F` | Matrix Frobenius norm
+| `|A|` | Matrix determinant
+| `Aᵀ` | Matrix transpose
+| `A⁻¹` | Square matrix inverse, `A ∈ ℝ^(n×n)`
+| `A⁻¹b` | Solve square matrix against vector, `A ∈ ℝ^(n×n)` 
+| `A\b` | Solve square matrix against vector, `A ∈ ℝ^(n×n)` 
+| `A⁻¹B` | Solve square matrix against matrix, `A ∈ ℝ^(n×n)`
+| `A\B` | Solve square matrix against matrix, `A ∈ ℝ^(n×n)`
+| `BᵀA⁻¹` | Solve square matrix against transpose of matrix, `A ∈ ℝ^(n×n)`
+| `A+(c⊗𝟙_1,n)` | Add vector to each column of matrix, `c∈ℝ^m`
+| `A+(𝟙_m,1⊗cᵀ)` | Add vector to each row of matrix, `c∈ℝ^n`
+
+
 # Grammar
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
 
