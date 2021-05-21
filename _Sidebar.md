@@ -18,8 +18,7 @@
 - [Builtin Functions](Builtin-Functions)
 - [Operators](Operators)
 - [1 based indexing](1-based-indexing)
-- [Keywords](Keywords)
-- [Special Symbols](Special-Symbols) 
+- [Keywords & Special Symbols](Keywords-And-Special-Symbols) 
 
 ## Examples
 
