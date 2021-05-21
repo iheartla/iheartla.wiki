@@ -5,8 +5,8 @@ I❤️LA is a compilable markdown for math. It can generate working code in var
 ```
 ∑_i a_i b_i
 where
-a: ℝ^n
-b: ℝ^n
+a ∈ ℝ^n
+b ∈ ℝ^n
 ```
 
 or this:
@@ -15,9 +15,9 @@ or this:
 A_ij = { 1 if (i,j) ∈ E
          0 otherwise
 where
-A: ℝ^(n × n)
-E: { ℤ × ℤ }
-n: ℤ
+A ∈ ℝ^(n × n)
+E ∈ { ℤ × ℤ }
+n ∈ ℤ
 ```
 
 or this:
@@ -28,8 +28,8 @@ or this:
                   -3  3  0  0
                    1  0  0  0 ] P
 where
-t: ℝ
-P: ℝ^(4 × d)
+t ∈ ℝ
+P ∈ ℝ^(4 × d)
 ```
 
 If you encounter any bugs, please create an issue!
