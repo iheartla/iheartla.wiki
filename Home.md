@@ -9,7 +9,7 @@ a ∈ ℝ^n
 b ∈ ℝ^n
 ```
 
-or this:
+or this (adjacency matrix):
 
 ```
 A_ij = { 1 if (i,j) ∈ E
@@ -20,7 +20,7 @@ E ∈ { ℤ × ℤ }
 n ∈ ℤ
 ```
 
-or this:
+or this (Bezier curve evaluation):
 
 ```
 [ t^3 t^2 t 1 ] [ -1  3 -3  1
