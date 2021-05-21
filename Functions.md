@@ -1,58 +1,67 @@
-# Quickstart
-The following example defines two functions ```f``` and ```g```, they both return a ```3×3``` matrix.
+The following example defines two functions ```f``` and ```g```, both returning a ```3×3``` matrix. `f` takes one parameter and `g` takes none.
 ```
 a = f(2) + g()
 
 where 
 
-f ∈ ℝ -> ℝ^(3×3)
-g ∈ ∅ -> ℝ^(3×3)
+f ∈ ℝ → ℝ^(3×3)
+g ∈ ∅ → ℝ^(3×3)
 ```
-# Grammar
-## Function Type
-The definition of function type is as follows.
+
+For a function taking no parameters, `{}` or `∅` can be used.
+For legacy ACSII support, `->` can be used in place of `→`.
+
+## Special considerations
+
+### Generic functions
+
+Matrix and vector function parameters can have their dimensions symbolically defined, as in `f: ℝ^(k) -> ℝ^(k×k)`. In the following example, `k` is also the dimension of a vector `a`:
+```
+f: ℝ^(k) → ℝ^(k×k) : a function that takes a vector and returns a square matrix
+a: ℝ^(k) : a vector with dimension k
+b: ℝ^(m) : a vector with dimension m
+```
+That means `f(a)` is valid but `f(b)` is not.
+
+If `k` is not also defined elsewhere, then the function is generic over vectors of any size, and the output will be a square matrix with the same dimension. In the following example, ```f(a)``` and ```f(b)``` are both valid. The return value of `f(a)` and `f(b)` will be an ```m×m``` and ```n×n``` matrix, respectively.
+
+```
+f: ℝ^(k) → ℝ^(k×k) : a function that takes a vector and returns a square matrix
+a: ℝ^(m) : a vector with dimension m
+b: ℝ^(n) : a vector with dimension n
+```
+
+
+## Grammar
+
+### Declaring a function
+
+The grammar for declaring a function:
 ```
 params_separator = ','|';'|'x'|'×';
 
 params_type = matrix_type | vector_type | scalar_type | set_type;
 
-function_type = ((params_type {{hspace} params_separator {hspace} params_type})|'∅'|'{'{hspace}'}')
-{hspace} ('→'|'->') {hspace} params_type;
+function_type::FunctionType
+    = ((params+:params_type {{hspace} separators+:params_separator {hspace} params+:params_type})|empty:'∅'|'{'{hspace}'}') {hspace} ('→'|'->') {hspace} ret:params_type
+    ;
 ```
 
 The type of parameters and return value in a function can only be ```matrix```, ```vector```, ```scalar``` or ```set```. If a function requires no parameters, we use `{}` or `∅` to represent. 
 
 We support four different separators among the parameters, they can be mixed. Every function must contain a single return value. 
 
-We show several function types inside the ```where``` block as follows.
+Several function declarations:
 ```
-f: {} -> ℝ^(2 × 2): a function that takes no parameters and returns a matrix
-g: ℝ^(2) -> ℝ^(2 × 2): a function that takes one vector as parameter and returns a matrix
-h: scalar, scalar -> ℝ : a function that takes two scalar parameters and returns a scalar
-```
-
-## Template parameters
-Parameters like matrix and vector may have symbols as their dimensions, if the symbols are not defined elsewhere, then such parameters are regarded as ```template parameters```, meaning the input can have any dimension. Otherwise we have to check the dimension be corresponding to other parameters in where block that use the same symbol.
-
-In the following example, the parameter for function ```f``` must have the same dimension as vector ```B```, function call like ```f(B)``` is valid, but ```f(A)``` will cause an error.
-```
-A: ℝ^(m) : a vector with dimension m
-B: ℝ^(k) : a vector with dimension k
-f: ℝ^(k) -> ℝ^(k × k) : a function that takes two scalar parameters and returns a scalar
+f: {} → ℝ^(2 × 2): a function that takes no parameters and returns a matrix
+g: ℝ^(2) → ℝ^(2 × 2): a function that takes one vector as parameter and returns a matrix
+h: scalar, scalar → ℝ : a function that takes two scalar parameters and returns a scalar
 ```
 
-If ```k``` is only define inside the function, then the parameter can have any dimension. In this case, function call ```f(A)``` and ```f(B)``` are both valid, the return value will be a ```m×m``` matrix and ```n×n``` matrix respectively.
+### Calling a function
 
-```
-A: ℝ^(m) : a vector with dimension m
-B: ℝ^(n) : a vector with dimension n
-f: ℝ^(k) -> ℝ^(k × k) : a function that takes two scalar parameters and returns a scalar
-```
-
-## Function Usage
-The way to call a function in our language is straightforward.
 ```
 function_operator = func_id '(' {{hspace} expression {{hspace} params_separator {hspace} expression}} {hspace}')';
 ```
-In our language, whether an identifier is a function or not is decided according to the parameter block. ```f(a)``` is function call with parameter ```a``` if ```f``` is defined as a function type in the parameter block, otherwise it's just a multiplication which is the same as ```f (a)```.
-
+Whether an identifier is a function or not is determined by the type declarations. ```f(a)``` is a function call with parameter ```a``` if ```f``` is declared as a function, otherwise it's just multiplication as in ```f⋅a```. The type of `f` also affects how exponentiation
+is interpreted: `f(a)²` is the same as `f(a)⋅f(a)` if `f` is a function, otherwise it is equivalent to `f⋅a²`.
