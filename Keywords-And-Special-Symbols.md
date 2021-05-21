@@ -29,7 +29,7 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 | + | Addition | |
 | - | Subtraction<br>Minus sign | |
 | ÷ | Scalar division | \div |
-| / | Scalar division (e.g., `1/2` is 0.5) <!--, matrix division from right--> (e.g., `B/A` is algebraically equivalent to `BA⁻¹`) |  |
+| / | Scalar division (e.g., `1/2` is 0.5) <!--, matrix division from right--> (<!--e.g., `B/A` is algebraically equivalent to `BA⁻¹`-->) |  |
 | \\ | Matrix division from left (e.g., `A\B` is algebraically equivalent to `A⁻¹B`) |  |
 | ⁻¹ | Inverse operator                                              | \\^-1 | 
 | ^ | Scalar power (e.g., `3^2` is 9)<br>Matrix power (e.g., `M^2` is algebraically equivalent to `M M`)<br>Superscript for defining set dimensions (e.g., `ℝ^(m×n)` is the set of real-valued m×n matrices) | | 
