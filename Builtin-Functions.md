@@ -12,7 +12,7 @@ b ∈ ℝ
 
 # Standard libraries 
 
-## `trigonometry`
+## `from trigonometry`
 A collection of functions acting on scalars.
 
 | I❤️LA | Description |
@@ -34,11 +34,17 @@ A collection of functions acting on scalars.
 |`sec`| Secant
 |`csc`| Cosecant
 
+## `from linearalgebra`
+A collection of functions acting on matrices
 
-
-Here is the list of functions in ```linearalgebra ```: ```trace``` or ```tr```, ```diag```, ```vec```, ```det```, ```rank``` and ```inv```.
-
-
+| I❤️LA | Description |
+|--- |----|
+| `trace`<br> `tr` | Trace
+| `diag` | build diagonal matrix from vector
+| `vec` | Vectorize a matrix
+| `det` | Determinant of matrix (alternatively just use builtin `\|M\|`)
+| `rank` | Rank of matrix
+| `inv` | Inverse of matrix (alternatively just use builtin `M⁻¹`)
 
 # Grammar
 There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. 
