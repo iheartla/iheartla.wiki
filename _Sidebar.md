@@ -19,7 +19,7 @@
 - [Operators](Operators)
 - [1 based indexing](1-based-indexing)
 - [Keywords](Keywords)
-- [Unicode Symbols](Unicode-Symbols) 
+- [Special Symbols](Special-Symbols) 
 
 ## Examples
 
