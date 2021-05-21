@@ -56,7 +56,7 @@ You can write `matrix(n,n)` instead of `ℝ^(n×n)`, `vector(n)` instead of `ℝ
 I❤️LA supports six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Function``` and ```Sequence```.
 
 ## Scalar
-Scalar is be defined as follows.
+Scalars are defined as follows.
 ```
 scalar_type = 'scalar' | 'ℝ' | 'ℤ';
 ```
@@ -68,8 +68,9 @@ a: scalar : a scalar value
 b: ℝ : a real number
 c: ℤ : an integer
 ```
+
 ## Vector
-Vector is be defined as follows.
+Vectors are defined as follows.
 ```
 vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
     | ('ℝ'|'ℤ') {hspace} '^' {hspace} '(' {hspace} dimension {hspace}')'
@@ -85,7 +86,7 @@ B: ℝ^(n) : a vector with real value
 C: ℤ^n : a vector with integers
 ```
 ## Matrix
-Matrix is be defined as follows.
+Matrices are defined as follows.
 ```
 matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
     | ('ℝ'|'ℤ') {hspace} '^' {hspace} '(' {hspace} dimension  {hspace} '×' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
@@ -97,11 +98,21 @@ We can define matrix parameters ```A```,```B```,```C``` inside ```where``` block
 ```
 A: matrix(n, n) : a matrix with real type
 B: ℝ^(n × n) : a matrix with real value
-C: ℤ^(n × n) : a matrix with integers
+C: ℝ^(n × n) sparse : a sparse matrix with real values
+D: ℤ^(n × n) : a matrix with integers
+E: ℤ^(n × n) index : a matrix of integer indices
 ```
 
+Indexing in I❤️LA is 1-based. Because the target language may not be, integers in general cannot be used as indices for sequences, vectors, or matrices.
+Matrices of integers can be annotated as ``index''
+(e.g., `E ∈ ℤ^(n × n) index`),
+in which case arithmetic involving `E` is prohibited but
+`E` can be used as sequence, matrix, or vector indices
+directly, allowing a 0-based language to pass
+a sequence of 0-based indices to \IHLA for direct use. 
+
 ## Set
-Set is be defined as follows.
+Sets are defined as follows.
 ```
 set_type
     = '{' {hspace} ('ℝ'|'ℤ') {hspace} {'×' {hspace} ('ℝ'|'ℤ') {hspace} }'}'
@@ -114,15 +125,15 @@ In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings 
 We can define set parameters ```a```,```b```,```c``` inside ```where``` block as follows.
 ```
 a: { ℝ × ℝ } : a 2 dimensional set with real type
-b: { ℤ^2 }: a 2 dimensional set with int type
-c: { ℤ² } : a 2 dimensional set with int type
+b: { ℤ^2 }: a 2 dimensional set with integer type
+c: { ℤ² } : a 2 dimensional set with integer type
 ```
 ## Sequence
-We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifier with subscript to specify a sequence.
+We don't have a separate rule to define a sequence. Instead we rely on general data types (```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifiers with subscript to specify a sequence.
 
-The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
+The subscript can be any identifier. If two or more sequences in a type declaration are declared using the same subscript, then it means they have the same length or dimension.
 
-We can define sequence parameters ```A```,```B```,```C```,```D```,```E``` inside ```where``` block as follows, ```A``` and ```B``` have the same length. ```D``` and ```E``` have the same length
+We can declare sequence parameters ```A```,```B```,```C```,```D```,```E`` as follows:
 ```
 A_i: matrix(n, n) : a sequence of matrice
 B_i: ℝ^n : a sequence of vector
@@ -130,6 +141,8 @@ C_j: scalar : a sequence of scalar
 D_k: { ℤ² } : a sequence of set
 E_k: ℤ -> ℤ : a sequence of function
 ```
+
+In this example, ```A``` and ```B``` have the same length, and ```D``` and ```E``` have the same length.
 
 
 ## Function
