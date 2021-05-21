@@ -47,7 +47,7 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 | _  | Subscript or indexing (e.g., `M_i,j` represents element at ith row and jth column of `M`) | | 
 | , | Subscript delimiter (optional if clear from context, `M_ij` is equivalent to `M_i,j`) | |
 |```₀```<br>```₁```<br>```₂```<br>```₃```<br>```₄```<br>```₅```<br>```₆```<br>```₇```<br>```₈```<br>```₉``` | Subscript numbers   |\\_0<br>\\_1<br>\\_2<br>\\_3<br>\\_4<br>\\_5<br>\\_6<br>\\_7<br>\\_8<br>\\_9 |
-|```⁰```<br>```¹```<br>```²```<br>```³```<br>```⁴```<br>```⁵```<br>```⁶```<br>```⁷```<br>```⁸```<br>```⁹``` | Superscript numbers (e.g., $ℝ²$)<br>Powers (e.g., `a³` is equivalent to `a⋅a⋅a`) |\\^0<br>\\^1<br>\\^2<br>\\^3<br>\\^4<br>\\^5<br>\\^6<br>\\^7<br>\\^8<br>\\^9 |
+|```⁰```<br>```¹```<br>```²```<br>```³```<br>```⁴```<br>```⁵```<br>```⁶```<br>```⁷```<br>```⁸```<br>```⁹``` | Superscript numbers (e.g., `ℝ²`)<br>Powers (e.g., `a³` is equivalent to `a⋅a⋅a`) |\\^0<br>\\^1<br>\\^2<br>\\^3<br>\\^4<br>\\^5<br>\\^6<br>\\^7<br>\\^8<br>\\^9 |
 | \` | Backtick escape character for long variable names (e.g., ``` `abc` ``` represents a single variable named "abc") | |
 |  * | Wildcard row or column selector in matrices (e.g., `M\_i,\*` represents ith row of `M`)<br>Nuclear norm of matrix (e.g., `‖M‖\_\*`) | |
 |  π | Mathematical constant Pi (i.e., 3.14159...)                    | \pi |
