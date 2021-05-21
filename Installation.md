@@ -1,10 +1,12 @@
-You can find releases on the GitHub [release page](https://github.com/pressureless/linear_algebra/releases). The following instructions are for running from source.
+These instructions are for the command line compiler and GUI or for development. The browser-based GUI and compiler needs no installation.
+
+You can find releases on the GitHub [release page](https://github.com/iheartla/iheartla/releases). The following instructions are for running from source.
 
 I❤️LA depends on Python 3.x and several modules. You can install the modules via `pip`:
 
-    pip3 install tatsu==4.4 regex wxpython PyMuPDF appdirs sympy
+    pip3 install tatsu==4.4 regex wxpython PyMuPDF sympy
     ## For development, also install:
-    pip3 install graphviz cppyy
+    pip3 install graphviz cppyy numpy scipy pyinstaller
 
 or install the [Poetry](https://python-poetry.org/) dependency manager and run:
 
@@ -12,18 +14,17 @@ or install the [Poetry](https://python-poetry.org/) dependency manager and run:
     poetry install --no-root --no-dev
     poetry shell
 
-**NOTE**: As of this writing (2020-10-14), installing poetry via homebrew has a bug whose workaround is to type `poetry env use python3.8` before you run `poetry install --no-root --no-dev`.
+**NOTE**: As of 2020-10-14, installing poetry via homebrew has a bug whose workaround is to type `poetry env use python3.8` before you run `poetry install --no-root --no-dev`.
+This situation may have changed.
 
-If you are developing I❤️LA, the test suite needs a working C++ compiler and, optionally, the Graphviz graph visualization software (`brew install graphviz`).
+or via [Anaconda](https://www.anaconda.com/products/individual) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
+Miniconda is faster to install. (On Windows, choose the 64-bit Python 3.x version. Launch the Anaconda shell from the Start menu and navigate to this directory.)
+Then:
 
-## Output Dependencies
+    conda env create -f environment-{cli,gui,dev}.yml
+    conda activate iheartla-{cli,gui,dev}
 
-To use the code output for the various backends, you will need:
+Choose `environment-{cli,gui,dev}.yml` according to whether you only want the command line (`cli`), also the GUI (`gui`), or also the development test suite (`dev`).
+To update an already created environment if the `environment.yml` file changes or to change environments, activate and then run `conda env update --file environment-{cli,gui,dev}.yml --prune`.
 
-* LaTeX: A working tex distribution with `xelatex` and `pdfcrop`
-* Python: NumPy and SciPy
-* C++: Eigen. Compilation differs on different platforms. On macOS with Homebrew eigen: `c++ -I/usr/local/eigen3 output.cpp -o output`
-
-## Unicode Fonts
-
-`DejaVu Sans Mono` is a font with good Unicode support. Windows users should install it. You can download it [here](https://dejavu-fonts.github.io/Download.html). The I❤️LA GUI will use it if installed.
+If you are developing I❤️LA, the test suite needs a working C++ compiler and, optionally, the Graphviz graph visualization software (`brew install graphviz` if you're not using conda).
