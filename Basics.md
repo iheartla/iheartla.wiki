@@ -20,7 +20,7 @@ The words `given` or `where` can optionally appear before type declarations.
 Variables cannot be redefined; single-static assignment
 sidesteps the potential ambiguity between mathematical equality and variable assignment.
 There is no control flow.
-The compiled function returns a struct containing all defined variables (e.g., `D` and `c`) for C++, and an object with named members in Python. The last statement in an I❤️LA program is always returned,
+The compiled function returns a struct containing all defined variables (e.g., `D` and `c`) for C++ and MATLAB, and an object with named members in Python. The last statement in an I❤️LA program is always returned,
 even if it is anonymous (in the member named `ret`).
 Undefined variables (e.g., `A`, `B`, `C`, `x`) become
 parameters to the compiled function.
@@ -29,7 +29,7 @@ parameters.
 
 ## Additional Details
 
-The following example several additional features.
+The following example demonstrates several additional features.
 
 ```
 from trigonometry: sin, cos
@@ -61,4 +61,4 @@ where_condition::WhereCondition
     ;
 ```
 ```identifier``` is the name of the parameter, `IN` is the unicode `∈` symbol, ```la_type``` specifies the [Data Type](Data-Types), ```description``` is an optional comment string.
-All those ```{hspace}```? Because juxtaposition and white space imply multiplication in I❤️LA, the language has to deal with carefully with spaces.
+All those ```{hspace}```s? Because juxtaposition and white space imply multiplication in I❤️LA, the language has to deal with carefully with spaces.

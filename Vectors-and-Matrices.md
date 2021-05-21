@@ -9,7 +9,7 @@ b = (a, 4)
 Vector elements can be accessed by subscripting, as in `a_i`.
 Unicode subscript numbers can also be used, as in `x₁`.
 For example, the cross product of `x ∈ ℝ³` and `y ∈ ℝ³`
-and can be written `x₂y₃-x₃y₂, x₁y₃-x₃y₁, x₁y₂-x₂y₁`.
+and can be written `x₂y₃-x₃y₂, x₃y₁-x₁y₃, x₁y₂-x₂y₁`.
 
 Vectors are columns.
 Matrix-vector products (e.g., `Bx`) produce a vector.
