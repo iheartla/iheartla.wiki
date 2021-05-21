@@ -1,5 +1,3 @@
-# Quick start
-
 I❤️LA encourages the use of single-letter identifiers. For example:
 
 ```
@@ -16,17 +14,16 @@ c ∈ ℝ
 Q ∈ ℝ^(2×2)
 ```
 
-Unicode modifiers are supported, so you can also write:
+Unicode marks are supported, so you can also write:
 
 ```
 ū = (0,1)
 ```
 
-Identifiers can also appear with [subscripts](Identifiers-with-Subscripts).
+Identifiers can also appear with [subscripts](Identifiers-with-Subscripts) to access
+elements of a matrix, vector, or sequence.
 
 # Edge cases
-
-
 
 If you really want to use multi-character identifiers, you can:
 
@@ -44,7 +41,8 @@ Finally, if you want your identifier to use very special characters like undersc
 # Grammar
 
 ```
-identifier_alone = !KEYWORDS (/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*([A-Z0-9a-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*)*/ | '`' /[^`]*/ '`')
+identifier_alone::IdentifierAlone
+    = !KEYWORDS( value:/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*/ | '`' id:/[^`]*/ '`')
 ```
 
 Single-character identifiers are defined as an:

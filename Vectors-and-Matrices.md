@@ -35,16 +35,14 @@ n: ℤ
 E: {ℤ²} 
 ```
 ## Matrix: diagonal declaration
-The following example defines a ```n×n``` diagonal sparse matrix ```B```.
+The following example defines an ```n×n``` diagonal sparse matrix ```B``` from a vector `v`.
 ```
-B_i,i = A_i,i
+B_ii = v_i
 
 where
 
-A: ℝ^(n × n) 
+v ∈ ℝ^n
 ```
-
-
 
 # Grammar
 Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
