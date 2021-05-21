@@ -49,7 +49,7 @@ and return types, so that `g(x)+g(y)`
 generates a compiler error.
 I❤️LA has no way to define a local function, so all [functions](Functions) must be externally-defined callback functions passed as parameters.
 
-You can write `matrix(n,n)` instead of `ℝ^(n×n)`, `vector(n)` instead of `ℝ^(n)`, and `scalar` instead of `ℝ`.
+For legacy ASCII support, you can write `matrix(n,n)` instead of `ℝ^(n×n)`, `vector(n)` instead of `ℝ^(n)`, and `scalar` instead of `ℝ`.
 
 # Grammar
 
