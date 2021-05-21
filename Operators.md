@@ -45,8 +45,37 @@ Unless otherwise noted, in the subsequent examples let
 
 Most pure-scalar math works as expected.
 
+## Special operators
 
-## Grammar
+One-dimensional integrals can be written in I❤️LA as
+
+```
+∫_0^1 tA+t²B dt
+```
+
+Optimization procedures may be written as
+
+```
+given
+  y∈ℝ^n
+
+f = min_(x ∈ ℝ^n) ‖x - y‖²
+```
+where `f` will be scalar (`f∈ ℝ`).
+
+Or as
+
+```
+given
+  y∈ℝ^n
+
+z = argmin_(x ∈ ℝ^n) ‖x - y‖²
+```
+where `z` will be the same type as `x` (`z∈ ℝ^n`).
+
+And analogously with `max` and `argmax`.
+
+# Grammar
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
 
 ### Power
