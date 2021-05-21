@@ -49,7 +49,7 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 |```₀```<br>```₁```<br>```₂```<br>```₃```<br>```₄```<br>```₅```<br>```₆```<br>```₇```<br>```₈```<br>```₉``` | Subscript numbers   |\\_0<br>\\_1<br>\\_2<br>\\_3<br>\\_4<br>\\_5<br>\\_6<br>\\_7<br>\\_8<br>\\_9 |
 |```⁰```<br>```¹```<br>```²```<br>```³```<br>```⁴```<br>```⁵```<br>```⁶```<br>```⁷```<br>```⁸```<br>```⁹``` | Superscript numbers (e.g., $ℝ²$)<br>Powers (e.g., `a³` is equivalent to `a⋅a⋅a`) |\\^0<br>\\^1<br>\\^2<br>\\^3<br>\\^4<br>\\^5<br>\\^6<br>\\^7<br>\\^8<br>\\^9 |
 | \` | Backtick escape character for long variable names (e.g., ``` `abc` ``` represents a single variable named "abc") | |
-|  * | Wildcard row or column selector in matrices (e.g., `M\_i,\*` represents ith row of `M`) | |
+|  * | Wildcard row or column selector in matrices (e.g., `M_i,*` represents ith row of `M`) | |
 |  π | Mathematical constant Pi (i.e., 3.14159...)                    | \pi |
 |  ℝ | Set of real numbers (e.g., translates to `double` in C++)      | \R |
 |  ℤ | Integer type (e.g., translates to `int` in C++)                | \Z | 
@@ -62,10 +62,10 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 |  ᵀ | Matrix transpose operator                                      | \T | 
 |  ∅ | Empty set (e.g., `f : ∅ → ℝ` is a function with no parameters returning a real number) | \emp | 
 |  → | Mapping within function definitions (e.g., `f : ℝ→ℤ` defines "f maps from real numbers to integers") | \arr |
-|  ∞ | Infinite (e.g., `‖A‖\_∞` represents the infinite norm of `A`)   | \inf |
+|  ∞ | Infinite (e.g., `‖A‖_∞` represents the infinite norm of `A`)   | \inf |
 | ≤<br>≥ | less/greater than or equal to                              | \le<br>\ge|
 <br>≠<br>∈<br>∉ |  Binary operator                  | \ne<br>\in<br>\notin<br> |
-| 𝟙 | Matrix of all ones (e.g., `𝟙\_m,n ∈ ℝ^(m,n)`                     | \1 | 
+| 𝟙 | Matrix of all ones (e.g., `𝟙_m,n ∈ ℝ^(m,n)`                     | \1 | 
 
 <!--
 | ±  | Plus or minus |
