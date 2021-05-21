@@ -20,9 +20,9 @@ Keywords are special pure-ASCII text words without spaces:
 
 We use many Unicode symbols in our grammar. In this way, the typed math looks much closer to conventionally written math.
 
-In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string that will be replaced with the corresponding Unicode character. You may also copy and paste the Unicode symbol directly from this table.
+In our [IDE](../compiler/), you can type an ASCII string that will be replaced with the corresponding Unicode character. You may also copy and paste the Unicode symbol directly from this table.
 
-| Symbol | Description                                                | [IDE](http://iheartla.github.io/iheartla)'s ASCII shortcut<br>(applies after hitting space) |
+| Symbol | Description                                                | [IDE](../compiler/)'s ASCII shortcut<br>(applies after hitting space) |
 |---:|----                                                            |---| 
 |   | juxtaposition of variables with or without spaces (e.g., `Ax` or `A x`) translates to appropriate scalar multiplication or matrix multiplication | |
 | = | Assignment (e.g., `a = 1` or conditional equality `A_ij = { 1 if i+1 = j`) | |

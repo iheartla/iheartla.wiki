@@ -35,11 +35,11 @@ P ∈ ℝ^(4 × d)
 If you encounter any bugs, please create an issue!
 
 ## How to use I❤️LA
-There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](https://iheartla.github.io/iheartla/). You can see many examples [here](https://iheartla.github.io/).
+There are three ways to use I❤️LA: on the command line, a desktop GUI, or entirely in a [web browser](../compiler/).
 
 ### On the web
 
-Run it [here](https://iheartla.github.io/iheartla/).
+Run it [here](../compiler/).
 
 ### On the command line
 The `-h` and `–help` parameters provide full usage information:
@@ -76,7 +76,7 @@ The ```bottom panel``` shows important messages indicating whether the code comp
 
 Unicode characters should be first-class, and entering them isn't that difficult in most environments. We would like our IDE to make it easy, too.
 
-Our [IDE](https://iheartla.github.io/iheartla/) supports many text replacements to facilitate writing Unicode characters.
+Our [IDE](../compiler/) supports many text replacements to facilitate writing Unicode characters.
 You access them by typing `\` followed by the ASCII shortcut followed by a space. For example, `\sum ` becomes `∑`. See [Special Symbols](Keywords-And-Special-Symbols#special-symbols) for a full list.
 
 On macOS, you can also set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use often, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc. There is a `Text Substitutions.plist` in the `extras/` folder that you can drag-and-drop into the substitutions panel in System Preferences.
