@@ -41,7 +41,8 @@ Finally, if you want your identifier to use very special characters like undersc
 # Grammar
 
 ```
-identifier_alone = !KEYWORDS (/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*([A-Z0-9a-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*)*/ | '`' /[^`]*/ '`')
+identifier_alone::IdentifierAlone
+    = !KEYWORDS( value:/[A-Za-z\p{Ll}\p{Lu}\p{Lo}]\p{M}*/ | '`' id:/[^`]*/ '`')
 ```
 
 Single-character identifiers are defined as an:
