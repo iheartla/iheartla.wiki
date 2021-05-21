@@ -104,4 +104,4 @@ Our GUI editor's substitutions are a work in progress. The current list is:
 'linner': '⟨', 'rinner':'⟩', 'num1': '𝟙',
 'hat': circumflex on the character to the left, 'bar': overbar on the character to the left}
 
-You access them by typing `\sum ` (note the trailing space) for ∑.
+You access them by typing `\` followed by the ASCII followed by a space. For example, `\sum ` becomes `∑`.
