@@ -20,7 +20,7 @@ Keywords are special pure-ASCII text words without spaces:
 
 We use many Unicode symbols in our grammar. In this way, the typed math looks much closer to conventionally written math.
 
-In our GUI, you can type an ASCII string that will be replaced with the corresponding Unicode character. You may also copy and paste the Unicode symbol directly from this table.
+In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string that will be replaced with the corresponding Unicode character. You may also copy and paste the Unicode symbol directly from this table.
 
 | Symbol | Description                                                | [IDE](http://iheartla.github.io/iheartla)'s ASCII shortcut<br>(applies after hitting space) |
 |---:|----                                                            |---| 
