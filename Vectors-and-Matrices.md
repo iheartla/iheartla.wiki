@@ -1,29 +1,84 @@
-# Quickstart
-## Vector
+## Vectors
+
 In the following example, ```a```  is a vector with size ```3``` and ```b``` is a vector with size ```4```.
 ```
 a = (1, 2, 3)
 b = (a, 4)
 ```
-## Matrix: element-wise declaration
-The following example defines matrix ```C``` as the addition of ```A``` and ```B```.
-```
-C_ij = A_ij + B_ij
 
+Vector elements can be accessed by subscripting, as in `a_i`.
+Unicode subscript numbers can also be used, as in `x₁`.
+For example, the cross product of `x ∈ ℝ³` and `y ∈ ℝ³`
+and can be written `x₂y₃-x₃y₂, x₁y₃-x₃y₁, x₁y₂-x₂y₁`.
+
+Vectors are columns.
+Matrix-vector products (e.g., `Bx`) produce a vector.
+Vector-matrix products (e.g., `xB`) raise an error.
+The transpose of a vector is a row matrix;
+a row matrix times a vector produces a scalar,
+so that `xᵀx` is equivalent to the dot product `x⋅x`.
+Addition with one matrix operand and one vector operand is disallowed.
+
+## Matrices
+
+### Direct declaration
+
+You can declare matrices directly:
+
+```
+L = [2a  0
+      3 k+1]
 where
+a ∈ ℝ
+k ∈ ℝ
+```
 
-A: ℝ^(n × n) 
-B: ℝ^(n × n) 
+Spaces (not commas) separate elements in matrix declarations. You can also separate rows with `;` instead of newlines.
+
+
+### Accessing matrix elements
+
+An element of a matrix can be accessed via `M_ij` or `M_i,j` if both `i` and `j` are integer variables.
+An element of a matrix in a sequence of matrices can similarly
+be accessed via `R_ijk` if `k` is also an integer variable.
+Unicode subscript numbers can be used as single-digit literals without the underscore, as in `M₃,₇`
+instead of `M_3,7`.
+See the page on [identifiers with subscripts](Identifiers-with-Subscripts) for more.
+
+The type of a matrix row or column, accessed
+via `M_i,*` or `M_*,i`, is a vector.
+
+### Block matrices
+
+Block matrices contain other matrices as elements:
+
 ```
-## Matrix: block-wise declaration
-In the following example, ```a``` and ```b``` are the same ```2×2``` matrix 
+L = [I  M+yxᵀ
+     Mᵀ 0]
+where
+M ∈ ℝ^(m×n)
+x ∈ ℝ^n
+y ∈ ℝ^m
 ```
-a = [1 2
-     3 4]
-b = [1 2; 3 4]
+
+Inside a block matrix, vectors become column matrices.
+In this case, `I` is the identity matrix and `0` is the zero matrix. Their dimension subscripts can be omitted in block matrices if they can be unambiguously inferred from other matrices in the row and column. You can explicitly define a 3×3 identity matrix directly via `I₃` or `I_3`. A matrix filled with 0's or 1's can be defined explicitly via `0_n,m` or `1_n,m` or `𝟙_n,m`.
+If an I❤️LA program defines or declares a variable named `I`, the identity matrix has been shadowed and cannot be accessed.
+
+### Element-wise declaration
+
+The following example defines a matrix ```L``` as the element-wise addition of a matrix ```M``` and entries in a vector ```y```:
 ```
-## Matrix: conditional declaration
-We've already seen this in [QuickStart](QuickStart). The following example defines an ```n×n``` sparse matrix ```A``` with 1 at elements from a set ```E``` of pairs of integers.  
+L_ij = M_ij + 7y_i
+where
+M ∈ ℝ^(m×n)
+y ∈ ℝ^m
+```
+
+### Conditional declaration
+
+We've already seen this in the [QuickStart](QuickStart).
+The following example defines an ```n×n``` sparse matrix ```A``` with 1 for elements in a set ```E``` of pairs of integers.
 ```
 A_i,j = { 1 if (i,j) ∈ E
           0 otherwise
@@ -34,19 +89,42 @@ A: ℝ^(n × n)
 n: ℤ
 E: {ℤ²} 
 ```
-## Matrix: diagonal declaration
+
+A type declaration is needed for `A`, even though it is not an input parameter,
+because its elements are defined conditionally.
+The dimensions of $A$ cannot be determined, since there
+may be additional 0's to the right or below e.g., the elements
+of `E`.
+
+
+### Diagonal matrices
+
 The following example defines an ```n×n``` diagonal sparse matrix ```B``` from a vector `v`.
 ```
 B_ii = v_i
-
 where
-
 v ∈ ℝ^n
 ```
 
+### Sparse Matrices
+
+I❤️LA automatically creates sparse matrices
+for scenarios which could possibly benefit.
+I❤️LA's philosophy is to make sensible default choices
+to keep from burdening the formula writer,
+even if this leads to non-optimal performance.
+Matrices are sparse when defined element-wise with a condition,
+when any matrix in a block matrix definition is sparse,
+when adding or multiplying two sparse matrices,
+or when `sparse` is appended to a type declaration.
+Otherwise, matrices are dense.
+
 # Grammar
-Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. The types are defined in [Data Types](Data-Types). Here we focus on vectors and matrics in expression.
+
+The types declaration grammar can be found in [Data Types](Data-Types). Here we focus on vector and matrix definitions and expressions.
+
 ## Vector
+
 The grammar for vector is as follows.
 ```
 vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
