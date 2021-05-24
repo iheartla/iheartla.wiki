@@ -17,8 +17,9 @@ M ∈ ℝ^(m × n): A non-square matrix
 P ∈ { ℝ × ℝ }: A set of pairs of real numbers
 E ∈ { ℤ² }: A set of pairs of integers
 R_i ∈ ℝ^(3×4): A sequence of 3×4 matrices
-q_i ∈ ℝ^m: A sequence of m-dimensional vectors
-c_j ∈ ℝ: A sequence of real numbers
+q_i ∈ ℝ^m: A sequence of m-dimensional vectors (same length as R_i)
+s_j ∈ ℝ^(n_j): A sequence of variable-length vectors
+c_j ∈ ℝ: A sequence of real numbers (same length as s_j)
 f: ∅ → ℝ^(2×2): A callback function with no parameters returning a matrix
 g: ℝ^d → ℝ^(d×d): A callback function mapping a d-vector to a d×d matrix
 ```
@@ -131,11 +132,11 @@ c: { ℤ² } : a 2 dimensional set with integer type
 ## Sequence
 We don't have a separate grammatical rule to declare a sequence. Instead we rely on general data types (```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifiers with subscript to specify a sequence.
 
-The subscript can be any identifier. If two or more sequences in a type declaration are declared using the same subscript, then it means they have the same length or dimension.
+The subscript can be any identifier. If two or more sequences in a type declaration are declared using the same subscript, then it means they have the same length or dimension. The dimension of the data type in the sequence can also use the sequence subscript, as in `s_j ∈ ℝ^(n_j)`. In that case, `s_1` is a vector of length `n_1`, `s_2` is a vector of length `n_2`, and so on.
 
 We can declare sequence parameters ```A```,```B```,```C```,```D```,```E`` as follows:
 ```
-A_i: matrix(n, n) : a sequence of matrice
+A_i: matrix(n, n) : a sequence of matrices
 B_i: ℝ^n : a sequence of vector
 C_j: scalar : a sequence of scalars
 D_k: { ℤ² } : a sequence of sets
