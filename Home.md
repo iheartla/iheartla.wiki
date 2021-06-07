@@ -1,6 +1,6 @@
 # I❤️LA: Compilable Markdown for Math
 
-I❤️LA is a compilable markdown for math. It can generate working code in various programming languages (C++, Python, MATLAB, & more to come) and LaTeX for expressions such as this:
+I❤️LA is a compilable markdown for math. It can generate working code in various programming languages (C++, Python, MATLAB, and more to come) and LaTeX for expressions such as this:
 
 ```
 ∑_i a_i b_i
