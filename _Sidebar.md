@@ -4,7 +4,7 @@
 - [Installation](Installation)
 - [QuickStart](QuickStart)
 - [Formula demos](Demos)
-- [Gallery](https://iheartla.github.io/evaluation/gallery/index.html/)
+- [Gallery](https://iheartla.github.io/evaluation/gallery/index.html)
 
 ## Grammar
 
