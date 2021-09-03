@@ -9,14 +9,14 @@ Unless otherwise noted, in the subsequent examples let
 |------------------|-------------|
 | `a+b`<br>`a-b` | Vector addition, subtraction
 | `A+B`<br>`A-B` | Matrix addition, subtraction
-| `AB` | Matrix multiplication 
-| `sA` | Scalar-Matrix multiplication
+| `AB`, `A⋅B` | Matrix multiplication 
+| `sA`, `s⋅A` | Scalar-Matrix multiplication
 | `a/s`,`a÷s` | Vector-scalar division
 | `A/s`,`A÷s` | Matrix-scalar division
-| `sb` | Scalar-Vector multiplication
-| `Ab` | Matrix-Vector multiplication
+| `sb`, `s⋅b` | Scalar-Vector multiplication
+| `Ab`, `A⋅b` | Matrix-Vector multiplication
 | `a⋅b` | Dot product between vectors
-| `⟨a,b⟩` | Inner product between vectors
+| `⟨a,b⟩`, `<a,b>` | Inner product between vectors
 | `A:C` | Frobenius inner product between vectors, `C∈ℝ^(m×n)`
 | `A⊙C`,`A∘C` | Hadamard (element-wise) product, `C∈ℝ^(m×n)`
 | `A⊗C` | Kronecker product, `C∈ℝ^(k×l)`
