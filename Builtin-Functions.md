@@ -1,6 +1,6 @@
 The following example shows how to call the builtin functions: ```exp``` which can be called directly and ```sin``` which must be imported.
 ```
-from trigonometry: sin
+sin from trigonometry
 
 c = sin(a) + exp(b)
 
@@ -64,11 +64,11 @@ The parameter for all the four functions can only be ```scalar value```.
 
 In order to use them, we need to import them at the beginning of the input file.
 ```
-import = 'from' {hspace}+ package {hspace} ':' {hspace} names {{hspace} ',' {hspace} names};
+import = {hspace} names {{hspace} ',' {hspace} names} {hspace} 'from' {hspace}+ package;
 ```
 If we want to use sin function from the trigonometry library, then we can write as follows
 ```
-from trigonometry: sin
+sin from trigonometry
 ```
 
 The grammar for those functions is very similar, here we only list two representatives.
