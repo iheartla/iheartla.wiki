@@ -36,7 +36,7 @@ d = abc
 
 Since juxtaposition is multiplication, the value of `d` is not clear to a reader. This is why I❤️LA discourages multi-character identifier names. (Technically, I❤️LA resolves such expressions by greedily matching longer identifiers from left to right, so `d` is `2` in the above example.) To make the value of `d` clear to a reader, you can add spaces or parentheses as in `d = ab c` or `d = ab(c)`.
 
-Finally, if you want your identifier to use very special characters like underscore `_` which means subscript and caret `^` which means superscript, wrap the identifier in backticks, as in ````wow_this^is^a^strange;identifier` = 100````.
+Finally, if you want your identifier to use very special characters like underscore `_` which means subscript and caret `^` which means superscript, wrap the identifier in backticks, as in ``` `wow_this^is^a^strange;identifier` = 100````.
 
 # Grammar
 
