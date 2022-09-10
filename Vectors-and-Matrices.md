@@ -233,3 +233,5 @@ P: ℝ^(4×4)
 J: ℝ^(4×4)
 E: { ℤ × ℤ } 
 ```
+
+More matrix examples can be found on the [[Demos]] page.
