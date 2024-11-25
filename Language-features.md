@@ -17,7 +17,7 @@ Many geometry processing algorithms involve optimization over energies defined o
 12 `x'` = vec⁻¹_x( vec(x) - 0.1g )
 ```
 
-### Naming Enhancements
+# Naming Enhancements
 For mesh-related functions, it is common to use the same function name with different parameter types. For example, the Vertices function retrieves the endpoints of an edge, the three vertices of a triangle, or the four vertices of a tetrahedron. We extended H❤️rtLang with support for function overload- ing based on parameter types. This support is based on H❤️rtLang’s type system, not the backend language. This is important, since H❤️rtLang’s element sets have the same C++ type in the generated code and Python does not support type-based function overloading at all. We also extended H❤️rtLang to support passing parameters as subscripts. This notation appears commonly in the literature, as in the Equation’s 𝜃.
 
 Practitioners often have preferred names and notations for their functions. In support of this, we extended H❤️rtLang to allow renaming symbols when importing them from a module. For example, the following snippet shortens a function name for more concise expressions.
