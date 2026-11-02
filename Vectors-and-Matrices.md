@@ -64,6 +64,7 @@ y ∈ ℝ^m
 Inside a block matrix, vectors become column matrices.
 In this case, `I` is the identity matrix and `0` is the zero matrix. Their dimension subscripts can be omitted in block matrices if they can be unambiguously inferred from other matrices in the row and column. You can explicitly define a 3×3 identity matrix directly via `I₃` or `I_3`. A matrix filled with 0's or 1's can be defined explicitly via `0_n,m` or `1_n,m` or `𝟙_n,m`.
 If an I❤️LA program defines or declares a variable named `I`, the identity matrix has been shadowed and cannot be accessed.
+An `I` whose size nothing in its block row or column determines is an error ("Can't infer the size of I; write I_n"); unsized `0` and `1` blocks are 1×1.
 
 ### Element-wise definition
 

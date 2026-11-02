@@ -12,8 +12,16 @@ Keywords are special pure-ASCII text words without spaces:
 |```otherwise```  | Sparse matrix definition  |   
 | ```sparse``` | Attributes for matrix type  |   
 | ```exp```, ```log```, ```ln``` | Builtin math functions  |   
-|```from```| Import directives  |   
-|```min```, ```max```, ```argmin```, ```argmax```, ```s.t.```, ```subject to```  | Definition for optimization  | 
+|```from```, ```as```| Import directives (`sin as s from trigonometry`) |   
+|```min```, ```max```, ```argmin```, ```argmax```, ```s.t.```, ```subject to```  | Definition for optimization; `min`/`max` are also functions | 
+|```for```| Set builders and filtered summations (`{x_i for i ∈ S if …}`) |
+|```and```, ```or```| Combine conditions |
+|```tuple```, ```sequence```| Builtin functions returning several values / extending a sequence of sets |
+|```EdgeMesh```, ```FaceMesh```, ```CellMesh```, ```VertexSet```, ```EdgeSet```, ```FaceSet```, ```CellSet```, ```CellularSet``` (first letters may be lower case) | [Mesh](Mesh-Modules) types and element-set conversions |
+|```vertices```, ```edges```, ```faces```| Element attributes in declarations (`i ∈ ℤ vertices`) |
+|```sin```, ```cos```, ..., ```trace```, ```svd```, ... | [Builtin functions](Builtin-Functions) (after an import) |
+
+A name may begin with a word keyword (e.g., `sumd`, `expd` are ordinary names).
 
 
 ## Special Symbols
@@ -48,7 +56,7 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 | , | Subscript delimiter (optional if clear from context, `M_ij` is equivalent to `M_i,j`) | |
 |```₀```<br>```₁```<br>```₂```<br>```₃```<br>```₄```<br>```₅```<br>```₆```<br>```₇```<br>```₈```<br>```₉``` | Subscript numbers   |\\_0<br>\\_1<br>\\_2<br>\\_3<br>\\_4<br>\\_5<br>\\_6<br>\\_7<br>\\_8<br>\\_9 |
 |```⁰```<br>```¹```<br>```²```<br>```³```<br>```⁴```<br>```⁵```<br>```⁶```<br>```⁷```<br>```⁸```<br>```⁹``` | Superscript numbers (e.g., `ℝ²`)<br>Powers (e.g., `a³` is equivalent to `a⋅a⋅a`) |\\^0<br>\\^1<br>\\^2<br>\\^3<br>\\^4<br>\\^5<br>\\^6<br>\\^7<br>\\^8<br>\\^9 |
-| \` | Backtick escape character for long variable names or variable names containing otherwise special symbols (e.g., ``` `abc` ``` represents a single variable named "abc" and ``` `a_1` ``` is a variable named "a_1") | |
+| \` | Backtick escape character for long variable names or variable names containing otherwise special symbols (e.g., ``` `abc` ``` represents a single variable named "abc" and ``` `a_1` ``` is a variable named "a_1"). ``` `$…$` ``` holds LaTeX that is typeset verbatim | |
 |  * | Wildcard row or column selector in matrices (e.g., `M_i,*` represents ith row of `M`)<br>Nuclear norm of matrix (e.g., `‖M‖_*`) | |
 |  π | Mathematical constant Pi (i.e., 3.14159...)                    | \pi |
 |  ℝ | Set of real numbers (e.g., translates to `double` in C++)      | \R |
@@ -57,8 +65,17 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 |  ∑ | Summation operator                                             | \sum |  
 | \| | Absolute value for scalars<br>Determinant for matrices           | |
 |  ‖ | Norm operator (e.g., `‖v‖` computes the 2-norm of `v`)         | \dbl |  
-|  ∫ | Integral operator                                              | \int | 
-|  ∂ | Derivative operator                                            | \par | 
+|  ∫ | Integral operator (`∫_0^1 f 𝕕t`)                               | \int | 
+|  ∂ | Partial derivative (`∂f/∂x`, `∂²f/∂x²`); see [Derivatives](Derivatives) | \par | 
+|  𝕕 | Total derivative (`𝕕f/𝕕x`) and the variable of integration (`𝕕t`) | | 
+|  ∇<br>Δ | Gradient, divergence (`∇⋅v`), Laplacian; typeset only | \nabla | 
+|  ⁺ | Pseudo-inverse (`A⁺`) | | 
+|  ∪<br>∩ | Set union and intersection; `∪_i U_i` is a union over an index | | 
+|  ⊂ | Subset, in declarations (`U ⊂ V`) | | 
+|  ∀<br>\| | Set builders (`{x ∀ x ∈ S if …}`, `{i \| i ∈ S, i > 2}`) | | 
+|  ⎡<br>⎦ | Alternative block-matrix delimiters | | 
+|  ½ ⅓ ¼ … | Unicode fractions | \1/2, \1/3, … | 
+|  ₐ ₑ ₒ ₓ ₕ ₖ ₗ ₘ ₙ ₚ ₛ ₜ ᵢ ⱼ | Subscript letters (`xᵢ`) | \_a, \_i, … | 
 |  ᵀ | Matrix transpose operator                                      | \T | 
 |  ∅ | Empty set (e.g., `f : ∅ → ℝ` is a function with no parameters returning a real number) | \emp | 
 |  → | Mapping within function definitions (e.g., `f : ℝ→ℤ` defines "f maps from real numbers to integers") | \arr |

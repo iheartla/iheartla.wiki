@@ -33,6 +33,30 @@ If we wish to add the 3 repeatedly, we can wrap the expression with parenthesis,
 
 ## Special considerations
 
+## Ranges
+
+Besides taking its bounds from the summand, a summation can range over:
+
+| Form | Range |
+|---|---|
+| `∑_(i ∈ S) x_i` | the elements of a set `S`, or of a set-valued call such as `∑_(f ∈ Faces(v))` |
+| `∑_(i, j ∈ E) A_ij` | the pairs in a set of pairs `E` |
+| `∑_(i=1)^n x_i` | an explicit integer range (`∑_(i=a)^(b-1)` for an expression bound) |
+| `∑_(i for i < 10) A_i` | the summand's range, filtered by a condition |
+
+The same forms work for unions of sets: `∪_i U_i`, `∪_(i ∈ T) N(i)`, `∪_(i=a)^b U_i` (see [Sets](Sets)).
+
+## Local definitions
+
+A summation can end with `where` and comma-separated definitions that are evaluated for each term. Parentheses end the scope:
+
+```
+L = 1/|E| ∑_(e ∈ E) ‖x_i - x_j‖² where i, j = Vertices(e)
+y = (∑_(j ∈ S) a b where a, b = v_j) + 1
+```
+
+## Conditions
+
 If we need to limit the range of the subscript, we can use a condition. For example:
 ```
 B = sum_(i for i < 10) A_i
@@ -42,17 +66,20 @@ A_k ∈ ℝ^(2×2)
 
 The subscript ```k``` used in the declaration of `A` declares ```A``` to be a sequence. A different subscript can be used to access elements of `A` elsewhere (not necessarily `k`).
 
-More examples and output code for summation can be found on the [Subscript](Example-Subscript) page.
 
 ## Grammar
 ```
-sum_operator
-    = SUM '_' identifier_alone {hspace}+ term
-    | SUM '_(' {hspace} identifier_alone {hspace} 'for' {hspace} if_condition {hspace} ')' {hspace}+ term
+sum_operator::Summation
+    = ((SUM | '∪') '_' sub:identifier_alone {hspace}+ ['-'] term
+    | (SUM | '∪') '_(' id:identifier_alone 'for' cond:if_condition ')' ['-'] term
+    | (SUM | '∪') '_(' id:identifier_alone '=' lower:expression ')^' upper:(identifier_alone|integer) ['-'] term
+    | (SUM | '∪') '_(' id:identifier_alone '=' lower:expression ')^(' upper:expression ')' ['-'] term
+    | (SUM | '∪') '_(' enum+:identifier_alone {',' enum+:identifier_alone} IN range:(function_operator | builtin_operators | identifier_alone) ')' ['-'] term
+    ) {[line] (WHERE | WITH) extra+:general_assign {',' [line] extra+:general_assign}}
     ;
 ```
-We use ```identifier_alone``` to specify the subscript of summation. The second form allows for conditions on the index.
+(simplified: whitespace omitted). We use ```identifier_alone``` to specify the subscript of summation.
 
-Conditional statements are used in summation and sparse matrix definition. We currently support only simple conditions such as ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉```.
+Conditions are used in summation, set builders, piecewise definitions, and optimization constraints. They compare with ```>```,```≥```,```<```,```≤```,```=```,```≠```,```∈``` and ```∉``` (also ```==```, ```!=```, ```>=```, ```<=```), and combine with `and`, `or`, and parentheses.
 
 In addition to the usual operators, a special operator ```±``` can also be used in conditional expressions. It will generate a combined ```or``` statement.

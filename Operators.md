@@ -29,6 +29,7 @@ Unless otherwise noted, in the subsequent examples let
 | `\|A\|` | Matrix determinant
 | `Aᵀ` | Matrix transpose
 | `A⁻¹` | Square matrix inverse, `A ∈ ℝ^(n×n)`
+| `A⁺` | Moore–Penrose pseudo-inverse
 | `A⁻¹b` | Solve square matrix against vector, `A ∈ ℝ^(n×n)` 
 | `A²` | Matrix squared (equivalent to `A A`)
 | `A^s` | Matrix to scalar power
@@ -42,6 +43,9 @@ Unless otherwise noted, in the subsequent examples let
 | `A+(𝟙_m,1⊗cᵀ)` | Add vector to each row of matrix, `c∈ℝ^n`
 | `A⊙(c⊗𝟙_1,n)`  | Element-wise multiply vector to each column of matrix, `c∈ℝ^m`
 | `A⊙(𝟙_m,1⊗cᵀ)` | Element-wise multiply vector to each row of matrix, `c∈ℝ^n`
+| `min(a, b, c)`, `max(a, b)` | Minimum, maximum of scalars (or of a [set](Sets): `min(S)`)
+| `∂f/∂x`, `∂²f/∂x²` | Gradient and Hessian (see [Derivatives](Derivatives))
+| `S ∪ T`, `S ∩ T`, `S - T`, `\|S\|` | Set union, intersection, difference, size (see [Sets](Sets))
 
 Most pure-scalar math works as expected.
 
@@ -50,8 +54,10 @@ Most pure-scalar math works as expected.
 One-dimensional integrals can be written in I❤️LA as
 
 ```
-∫_0^1 tA+t²B dt
+∫_0^1 tA+t²B 𝕕t
 ```
+
+(The variable of integration is written with `𝕕`. Before the I❤️MESH extensions it was `∂`, which now means a [partial derivative](Derivatives).)
 
 Optimization procedures may be written as
 
@@ -74,6 +80,12 @@ z = argmin_(x ∈ ℝ^n) ‖x - y‖²
 where `z` will be the same type as `x` (`z∈ ℝ^n`).
 
 And analogously with `max` and `argmax`.
+
+Several variables can be optimized together; destructure the result:
+
+```
+u, v = argmin_(u ∈ ℝ^3, v ∈ ℝ) ‖u - y‖² + v²
+```
 
 # Grammar
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators outside a block matrix. The corresponding operators inside a block matrix are a little different due to the usage of ```hspace```, please check the source code for more details.
@@ -157,24 +169,23 @@ B: ℝ ^ (2 × 2): a matrix
 ### Integral Operator
 Integral operator can only output code for Numpy and Latex. We support two ways to specify the upper bound and lower bound for integration.
 ```
-integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} '∂' identifier_alone;
+integral_operator = (INT|'∫') '_' (domain | (sub_factor {hspace} '^' {hspace} sub_factor )) {hspace} expression {hspace} '𝕕' identifier_alone;
 
 domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
 ```
 In the following example, ```b``` and ```c``` are the same. The variable is ```i``` and the integrand is ```i*a```. The limits of the integral are ```1``` and ```2```.
 ```
-b = int_[1, 2] ia ∂i
-c = int_1^2 ia ∂i
+b = int_[1, 2] ia 𝕕i
+c = int_1^2 ia 𝕕i
 where 
 a: scalar
 ```
 
 ### Optimization Operator
-Optimization operator can only output code for Numpy and Latex. 
+Optimization generates NumPy (SciPy), C++ ([LBFGSpp](https://github.com/yixuan/LBFGSpp); bounds and equalities become box constraints, other constraints are errors), MATLAB (`optimvar`), and LaTeX. 
 ```
-optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' 
-{hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} 
-SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
+optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} where_condition_terse {{hspace} ',' {hspace} where_condition_terse} {hspace} ')'
+{hspace} expression {{hspace} {separator} {hspace} SUBJECT_TO {hspace} {separator} {hspace} multi_cond};
 ```
 In this example, ```i``` is the variable with real type, the object function is ```3i+a```, the optimization contains two constraints, ```i>4``` and ```i<9```, ```b``` is set as the minimized value.
 ```

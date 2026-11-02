@@ -32,6 +32,14 @@ t ∈ ℝ
 P ∈ ℝ^(4 × d)
 ```
 
+or this (a local function on a mesh, from [I❤️MESH](A-quick-example)):
+
+```
+K(v) = 2π - ∑_(f ∈ Faces(v)) θ_v,f where v ∈ V
+```
+
+The language has grown a lot since the 2021 paper: local functions, out-of-order definitions, modules, sets, derivatives, and meshes. See [Language changes since 2021](Language-Changes-Since-2021), or the one-page [LLM Reference](LLM-Reference).
+
 If you encounter any bugs, please create an issue!
 
 ## How to use I❤️LA
@@ -44,19 +52,22 @@ Run it [here](https://iheartla.github.io/iheartla/).
 ### On the command line
 The `-h` and `–help` parameters provide full usage information:
 ```
-$ python3 app.py -h
-usage: app.py [-h] [-o {numpy,eigen,latex,matlab}] [--GUI] [input [input ...]]
+$ python3 -m iheartla -h
+usage: __main__.py [-h] [-o {numpy,eigen,latex,matlab}] [--GUI]
+                   [--regenerate-grammar]
+                   [input ...]
 
-I Heart LA
+The HeartLang Compiler
 
 positional arguments:
-  input                 The I Heart LA files to compile.
+  input                 The HeartLang files to compile.
 
-optional arguments:
+options:
   -h, --help            show this help message and exit
   -o {numpy,eigen,latex,matlab}, --output {numpy,eigen,latex,matlab}
                         The output language
   --GUI                 Launch the GUI editor
+  --regenerate-grammar  Regenerate grammar files
 ```
 
 The GUI will show up when the ```--GUI``` option is passed. In this case, if there's an input file, the GUI will load the file and compile the content automatically. On the command line, you can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as a separator; for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all output languages by default.
