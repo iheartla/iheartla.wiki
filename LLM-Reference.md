@@ -1,6 +1,6 @@
 # I❤️LA language reference (one page)
 
-This page summarizes the whole current I❤️LA language (the `mesh` branch, which includes the H❤️rtDown and I❤️MESH extensions) on one page, so that it can be given to an LLM as context. The other wiki pages have the details.
+This page summarizes the whole current I❤️LA language (the `mesh` branch, which includes the H❤️rtDown and I❤️MESH extensions) on one page, so that it can be given to an LLM as context. The other wiki pages have the details. A copy is in the repository as [`notes/LLM-Reference.md`](https://github.com/iheartla/iheartla/blob/mesh/notes/LLM-Reference.md) (on the `mesh` branch); update both together.
 
 ## What it is
 
