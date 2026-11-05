@@ -37,7 +37,8 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 | + | Addition | |
 | - | Subtraction<br>Minus sign | |
 | ÷ | Scalar division | \div |
-| / | Scalar division (e.g., `1/2` is 0.5) <!-- , matrix division from right (e.g., `B/A` is algebraically equivalent to `BA⁻¹`) --> |  |
+| += | Accumulation (e.g., `L_i,j += { 1 if (i,j) ∈ F` adds to `L`; with no earlier definition of `L`, it defines it) | |
+| / | Scalar division, real also for integers (e.g., `1/2` is 0.5, and `i/j` is 3.5 for `i` = 7 and `j` = 2) <!-- , matrix division from right (e.g., `B/A` is algebraically equivalent to `BA⁻¹`) --> |  |
 | \\ | Matrix division from left (e.g., `A\B` is algebraically equivalent to `A⁻¹B`) |  |
 | ⁻¹ | Inverse operator                                              | \\^-1 | 
 | ^ | Scalar power (e.g., `3^2` is 9)<br>Matrix power (e.g., `M^2` is algebraically equivalent to `M M`)<br>Superscript for defining set dimensions (e.g., `ℝ^(m×n)` is the set of real-valued m×n matrices) | | 
@@ -59,6 +60,8 @@ In our [IDE](http://iheartla.github.io/iheartla), you can type an ASCII string t
 | \` | Backtick escape character for long variable names or variable names containing otherwise special symbols (e.g., ``` `abc` ``` represents a single variable named "abc" and ``` `a_1` ``` is a variable named "a_1"). ``` `$…$` ``` holds LaTeX that is typeset verbatim | |
 |  * | Wildcard row or column selector in matrices (e.g., `M_i,*` represents ith row of `M`)<br>Nuclear norm of matrix (e.g., `‖M‖_*`) | |
 |  π | Mathematical constant Pi (i.e., 3.14159...)                    | \pi |
+|  e | Euler's number (i.e., 2.71828...), after `e from trigonometry` | |
+|  # | Size (e.g., `#a` is the length of a vector, sequence or set, `#A` is a matrix's `(rows, cols)`, and `x ∈ ℝ^(#a)` has `a`'s length) | |
 |  ℝ | Set of real numbers (e.g., translates to `double` in C++)      | \R |
 |  ℤ | Integer type (e.g., translates to `int` in C++)                | \Z | 
 | √  | Square root operator (e.g., `a√bc` represents "`a` times (square root of `b`) times `c`)" | \sqrt|

@@ -76,7 +76,10 @@ c = ‖y‖²
 | optimization | `min_(x ∈ ℝ^n) expr`, `argmin_(…)`, `max`, `argmax`, `u, v = argmin_(u ∈ ℝ³, v ∈ ℝ) …`, then `s.t.` and one constraint per line |
 | integral | `∫_a^b f 𝕕t`, `∫_[a,b] f 𝕕t` (use `𝕕`, not `∂`) |
 | derivative | `∂f/∂x`, `∂/∂x f`, `∂²f/∂x²` (the Hessian of a scalar with respect to one variable), `∂²f(x)/∂x²`. The variable must be a parameter. A vector, matrix or sequence variable is flattened (`vec`). Mixed partials aren't supported. `∇ Δ` are typeset only |
-| constants | `π`, `∞` |
+| constants | `π`, `∞`, and `e` after `e from trigonometry` |
+| size | `#a` (a length), `m, n = #A` (a matrix's rows and columns); in a dimension, `x ∈ ℝ^(#a)` |
+| accumulate | `L_i,j += { w_i,j if (i,j) ∈ F` adds to `L`'s earlier definition, or defines `L` if nothing does yet |
+| division | real, also of integers: `i/j` is 3.5 for 7 and 2. A subscript can't be a quotient |
 | builtins without an import | `exp`, `log`, `ln`, `log₂` / `log_2`, `log₁₀` / `log_10`, `sqrt`, `min(a,b,…)`, `max(…)`, `tuple`, `sequence`, `vertexset` / `edgeset` / `faceset` / `cellset(…)`, `CellularSet(…)` |
 
 ## Local functions
@@ -140,12 +143,10 @@ j, k = NeighborVerticesInFace(f, i)
 * Juxtaposed multi-letter names are ambiguous. Use spaces or backticks.
 * Use `𝕕t` in integrals, `∂` in derivatives. Use `|S|` for set size, `‖x‖` for a norm.
 * Comment lines don't exist. Only a declaration may carry a `: description`.
+* `x = e` followed by a line `where y ∈ ℝ` is read as a local function `x` with its own declarations. Put a program's declarations after a `where` on a line of its own.
 * Not working yet, so avoid them:
-  * `#x`
   * `with initial`
-  * `+=`
   * `f[x] = …`
-  * the constant `e` (use `exp(1)`)
   * renaming (`as`) symbols from file modules
   * code generation for `∇` and `Δ`
 * Generated code needs NumPy/SciPy (and autograd for derivatives), or Eigen (autodiff for derivatives, LBFGSpp for optimization). MATLAB output generates no code for derivatives or `svd`, and its mesh support is less tested.
