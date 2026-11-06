@@ -143,7 +143,7 @@ j, k = NeighborVerticesInFace(f, i)
 * Juxtaposed multi-letter names are ambiguous. Use spaces or backticks.
 * Use `𝕕t` in integrals, `∂` in derivatives. Use `|S|` for set size, `‖x‖` for a norm.
 * Comment lines don't exist. Only a declaration may carry a `: description`.
-* `x = e` followed by a line `where y ∈ ℝ` is read as a local function `x` with its own declarations. Put a program's declarations after a `where` on a line of its own.
+* A local function needs at least one argument (`f(x)`, `f_x`); `f() = …` is an error. `y = b + c where b ∈ ℝ, c ∈ ℝ` defines `y`, not a function.
 * Not working yet, so avoid them:
   * `with initial`
   * `f[x] = …`

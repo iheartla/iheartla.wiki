@@ -17,7 +17,7 @@ For a one-page summary of the whole language (meant as context for an LLM), see 
 | Several names can be declared at once. | `i, j ∈ V` |
 | A declaration's description may follow a `:` (unchanged) and a `;` separates statements on one line. | `a ∈ ℝ: an angle; b ∈ ℝ` |
 | `+=` adds to an earlier definition, or, when nothing defines the name yet, defines it (adding to zero). A name defined this way is not a parameter, even if it is declared. | `L_i,j += { w_i,j if (i,j) ∈ E`<br>`a += 2` |
-| A `where` header may have its first declaration on the same line. (But right after `x = e`, such a line makes `x` a [local function](Functions) with its own declarations, as before: `y = b + c` / `where b ∈ ℝ` gives a function `y()`.) | `a += 2`<br>`where a ∈ ℝ` |
+| A `where` header may have its first declaration on the same line, and declarations may be separated by commas. `y = b + c` followed by `where b ∈ ℝ, c ∈ ℝ` (on the next line or the same one) defines `y` from the parameters `b` and `c`. Before, it made `y` a local function with no arguments. | `y = b + c`<br>`where b ∈ ℝ, c ∈ ℝ` |
 
 ## Local functions ([Functions](Functions))
 
@@ -40,6 +40,7 @@ y = f(3)
 * **Multiple return values**: `f(x) = tuple(x, 2x) where x ∈ ℝ`, and function types like `g ∈ ℝ → ℝ, ℝ`. Destructure them with `a, b = f(3)`.
 * A parameter can be declared as a member or subset of a set: `x ∈ S`, `U ⊂ V`.
 * Local functions become methods on the generated class or struct.
+* A local function has at least one argument: a parameter in `( )` or `[ ]`, or a subscript (`f(x)`, `f[x]`, `f_x`, `fᵢ`). `f() = …` is an error, and `y = e where …` is a definition, not a function.
 
 ## Scoped definitions in sums ([Summations](Summations))
 

@@ -8,6 +8,7 @@ y = f(3)
 ```
 
 A local function is defined with its parameters on the left and their types in a `where` clause on the same statement.
+It has at least one argument: a parameter in `( )` or `[ ]`, or a subscript (`f_x`, `fᵢ`; see [Subscript parameters](#subscript-parameters)). Without one, `y = b + c where b ∈ ℝ, c ∈ ℝ` is an ordinary definition of `y` with the parameters `b` and `c`, and `f() = …` is an error.
 After the parameter types, more comma-separated definitions may follow. They are local to the function and may be in any order:
 
 ```
@@ -128,11 +129,12 @@ h: scalar, scalar → ℝ : a function that takes two scalar parameters and retu
 
 ```
 local_func::LocalFunc
-    = name:identifier_alone {'_' subs+:identifier_alone {{','} subs+:identifier_alone}} {'(' params+:identifier_alone {params_separator params+:identifier_alone} ')'}
+    = name:identifier_alone '_' subs+:identifier_alone {{','} subs+:identifier_alone} {'(' params+:identifier_alone {params_separator params+:identifier_alone} ')'}
+    | name:identifier_alone '(' params+:identifier_alone {params_separator params+:identifier_alone} ')'
       '=' expr:right_hand_side [line] (WHERE | GIVEN) defs+:where_condition {',' defs+:where_condition} {',' [line] extra+:general_assign}
     ;
 ```
-(simplified; the name may also carry Unicode subscripts, as in `aₘ(x)`).
+(simplified: `[ ]` may replace `( )`, and the name may carry Unicode subscripts instead, as in `aₘ(x)`. Either subscripts or at least one parameter are required.)
 
 ### Calling a function
 
