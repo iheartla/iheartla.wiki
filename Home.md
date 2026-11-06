@@ -67,11 +67,11 @@ options:
   -o {numpy,eigen,latex,matlab}, --output {numpy,eigen,latex,matlab}
                         The output language
   --GUI                 Launch the GUI editor
-  --regenerate-grammar  Disabled: regenerate parser rules with python -m
-                        iheartla.la_grammar.update_parsers
+  --regenerate-grammar  Regenerate the parsers in la_local_parsers/ from the
+                        grammar (needs TatSu 5.8.3)
 ```
 
-`--regenerate-grammar` is disabled: regenerating the parsers whole would drop their hand-written rules. To change the grammar, see "Changing the grammar" in the repository's README.
+`--regenerate-grammar` is for changing the grammar: the parsers are TatSu's output for the EBNF in `iheartla/la_grammar/`. See "Changing the grammar" in the repository's README.
 
 The GUI will show up when the ```--GUI``` option is passed. In this case, if there's an input file, the GUI will load the file and compile the content automatically. On the command line, you can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen```, ```-o latex```, and ```-o matlab```. You can output more than one language using ```,``` as a separator; for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all output languages by default.
 
