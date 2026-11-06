@@ -3,7 +3,7 @@
 You can find releases on the GitHub [release page](https://github.com/iheartla/iheartla/releases). The following instructions are for running from source.
 The current language (with local functions, modules, derivatives, and meshes) is on the `mesh` branch.
 
-I❤️LA needs Python 3.9 or later and the modules listed in `pyproject.toml`: TatSu 5.8.3 through 5.14 (5.15 removed exceptions I❤️LA uses) and the third-party `regex` module, which `import iheartla` substitutes for `re` so that TatSu uses it.
+I❤️LA needs Python 3.10 or later and the modules listed in `pyproject.toml`: TatSu 5.15.1 exactly (its parsers are generated with it, and other TatSu versions generate different code) and the third-party `regex` module, which `import iheartla` substitutes for `re` so that TatSu uses it.
 
 ### uv
 

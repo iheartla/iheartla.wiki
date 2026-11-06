@@ -68,7 +68,7 @@ options:
                         The output language
   --GUI                 Launch the GUI editor
   --regenerate-grammar  Regenerate the parsers in la_local_parsers/ from the
-                        grammar (needs TatSu 5.8.3)
+                        grammar
 ```
 
 `--regenerate-grammar` is for changing the grammar: the parsers are TatSu's output for the EBNF in `iheartla/la_grammar/`. See "Changing the grammar" in the repository's README.
