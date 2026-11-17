@@ -42,7 +42,7 @@ The range after `∈` is a set, a set-valued call, or a builtin. The `if` condit
 | `∑_(i ∈ S) …`, `∑_(i, j ∈ E) …` | sum over the elements (or pairs) |
 | `sequence(U, s)` | a copy of the sequence of sets `U` with `s` appended |
 
-Inside a local function's `where` definitions, a set of vectors can fill a matrix row by row, in sorted order: `d = {x_v - p̄ for v ∈ N}, m_i,* = d_i` (I❤️MESH's `point_cloud` example).
+A set of vectors can fill a matrix row by row, in sorted order: `d = {x_i for i ∈ S}` then `m_i,* = d_i`, at the top level or in a local function's `where` definitions (`d = {x_v - p̄ for v ∈ N}, m_i,* = d_i` in I❤️MESH's `point_cloud` example).
 
 ## Example: geodesic level sets (I❤️MESH)
 

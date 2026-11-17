@@ -51,7 +51,7 @@ r ∈ ℝ
 
 * The compiler looks for `<name>.hlang` among the builtin modules, then `<name>.hlang` and `<name>.ihla` in the importing file's directory.
 * Every parameter of the imported module must be passed. Arguments are names (not expressions) defined or declared in the importing program.
-* Renaming with `as` currently works only for builtin packages. Renaming a symbol imported from a file compiles, but the generated code fails.
+* Symbols imported from a file can be renamed with `as`, as from a builtin package: `y as w, f as g from m(q, p)`, then `w` and `g(x)`.
 * [H❤️rtDown](https://github.com/iheartla/heartdown) compiles each *context* of a paper as one such module, so one section of a paper can import from another.
 
 ## Mesh modules

@@ -60,3 +60,5 @@ Unicode letter.
 A single character can also be decorated with zero or more Unicode [marks](https://www.regular-expressions.info/unicode.html).
 
 Alternatively, if you wrap an identifier in backticks, the identifier can include any symbol except a backtick itself.
+
+In generated code, a backtick name becomes a valid identifier in the target language: brackets and braces are dropped, and a minus in a subscript becomes `m`. So `` `b_{-1}` `` is `b_m1` and `` `D_{-k}` `` is `D_mk`, distinct from `` `b_1` `` (`b_1`) and `` `D_k` `` (`D_k`).

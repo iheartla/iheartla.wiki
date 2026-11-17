@@ -93,7 +93,7 @@ K = ∂²f(x)/∂x²     ← of a local function's value
 |---|---|
 | Import syntax is now `names from package` (the paper's `from package: names` is gone) | `sin, cos from trigonometry` |
 | Import everything | `* from trigonometry` |
-| Rename on import | `sin as s from trigonometry` |
+| Rename on import, from a package or an I❤️LA file | `sin as s from trigonometry`<br>`y as w, f as g from m(q, p)` |
 | The constant `e` is imported | `e from trigonometry`, then `e^x` |
 | Import from another I❤️LA file, passing it arguments for its parameters (positionally, in the order that file declares them) | `E_q from connection(q_g, q_h, m_g, m_h, ∠, λ_1, λ_2, t)` |
 | Built-in mesh modules ([Mesh Modules](Mesh-Modules)) | `ElementSets from MeshConnectivity`<br>`Faces, VertexOneRing from Neighborhoods(M)` |
@@ -158,4 +158,4 @@ piecewise `{ … if …` definitions of any value (not only matrix elements), wi
 ## Parsed but not working yet
 
 These are in the grammar, but the compiler currently rejects them or generates broken code. Don't rely on them:
-`with initial …` before an optimization, `f[x] = …` definitions, renaming (`as`) a symbol imported from an I❤️LA file (renaming builtin package functions works), and code for `∇` and `Δ`.
+`with initial …` before an optimization, `f[x] = …` definitions, and code for `∇` and `Δ`.

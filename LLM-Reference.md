@@ -104,7 +104,7 @@ A local function can use the program's parameters and definitions.
 ```
 sin, cos, atan2 from trigonometry     ← also asin/arcsin…, sinh…, cosh, tanh, cot, sec, csc
 * from trigonometry
-sin as s from trigonometry            ← rename (builtin packages only)
+sin as s from trigonometry            ← rename (also from files: f as g from m(q, p))
 tr, diag, vec, vec⁻¹, det, rank, inv, null, orth, svd from linearalgebra
 E, f from spring(a, b, s, r)          ← spring.ihla (or .hlang) in the same directory
 ```
@@ -147,6 +147,5 @@ j, k = NeighborVerticesInFace(f, i)
 * Not working yet, so avoid them:
   * `with initial`
   * `f[x] = …`
-  * renaming (`as`) symbols from file modules
   * code generation for `∇` and `Δ`
 * Generated code needs NumPy/SciPy (and autograd for derivatives), or Eigen (autodiff for derivatives, LBFGSpp for optimization). MATLAB output generates no code for derivatives or `svd`, and its mesh support is less tested.
